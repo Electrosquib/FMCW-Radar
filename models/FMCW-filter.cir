@@ -1,0 +1,24 @@
+FMCW Radar DAC-to-VCO control filter test
+.include "TLV9062.lib"
+XU8 /VCO_CTL Net-_U8A--_ Net-_U8A-+_ 0 unused_bias unused_out unused_out vdd TLV9062_DUAL
+C2 Net-_C2-Pad1_ 0 1n
+C1 Net-_C1-Pad1_ 0 1n
+R2 Net-_C1-Pad1_ Net-_C2-Pad1_ 1k
+R1 /DAC Net-_C1-Pad1_ 1k
+R4 /VCO_CTL Net-_U8A--_ 5.1k
+R5 Net-_U8A--_ 0 10k
+C3 Net-_U8A-+_ 0 1n
+R3 Net-_C2-Pad1_ Net-_U8A-+_ 1k
+* Test conditions: 3.3 V supply, DAC biased at 1 V, channel B parked as a follower.
+VDD vdd 0 3.3
+VDAC /DAC 0 DC 1 AC 1
+VBIAS unused_bias 0 1.65
+.control
+optran 0 0 0 100n 100u 0
+op
+print v(/vco_ctl)
+ac dec 100 100 100Meg
+meas ac gain_100hz find vdb(/vco_ctl) at=100
+meas ac gain_1mhz find vdb(/vco_ctl) at=1Meg
+.endc
+.end

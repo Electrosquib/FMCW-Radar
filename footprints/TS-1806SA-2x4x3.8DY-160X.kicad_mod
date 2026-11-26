@@ -1,0 +1,230 @@
+(footprint "TS-1806SA-2x4x3.8DY-160X"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "CAX TS-1806SA-2x4x3.8DY-160X right-angle tactile switch, LCSC C53431114; manufacturer recommended PCB pattern, datasheet page 2: https://datasheet.lcsc.com/datasheet/pdf/6800efb9b07ba4183995ad9ed4c19dc8.pdf")
+	(tags "switch tactile SPST SMD CAX C53431114")
+	(property "Reference" "SW**"
+		(at 0 -3.6 0)
+		(layer "F.SilkS")
+		(uuid "a6fad671-2a16-4618-8eb4-5b493089513f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TS-1806SA-2x4x3.8DY-160X"
+		(at 0 2.6 0)
+		(layer "F.Fab")
+		(uuid "88aa487c-d8a4-4299-b7e6-0591fb94c57d")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86b20c7f-bf7e-402d-92fc-2c53605fd713")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "91af5476-cd6f-4060-bd11-c864fd552cfc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.75 -1.35)
+		(end -1.05 -1.35)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "fd25e579-d221-400a-991c-a211f52eaccf")
+	)
+	(fp_line
+		(start -1.05 -2.85)
+		(end 1.05 -2.85)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "73e79914-2c49-4445-9cc4-daaa3e39703b")
+	)
+	(fp_line
+		(start -1.05 -1.35)
+		(end -1.05 -2.85)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2611a2f8-d558-412c-8f94-d8bc4fea296b")
+	)
+	(fp_line
+		(start -1 1.25)
+		(end 1 1.25)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "824719d8-5bce-41e7-ae1d-6e919c66e986")
+	)
+	(fp_line
+		(start 1.05 -2.85)
+		(end 1.05 -1.35)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c6aaebbe-cbb9-4c1b-b8f7-f0e1680e16b1")
+	)
+	(fp_line
+		(start 1.05 -1.35)
+		(end 1.75 -1.35)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cd785e62-9d1b-466d-8870-f0c40a7203fe")
+	)
+	(fp_circle
+		(center -2.45 1.4)
+		(end -2.35 1.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "6fb1c6f5-54e3-4f74-bda0-21d67cc6860f")
+	)
+	(fp_rect
+		(start -2.85 -2.95)
+		(end 2.85 2.05)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "aa15a07f-a17d-4cdb-9e24-193c70fd3d81")
+	)
+	(fp_rect
+		(start -2.3 -1.2)
+		(end -2 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "1375b6ec-bd85-4830-bff7-c72ae52d2e1b")
+	)
+	(fp_rect
+		(start -2 -1.2)
+		(end 2 1.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "aa450b78-90c9-4e3d-8e3a-dbbccc249911")
+	)
+	(fp_rect
+		(start -0.9 -2.7)
+		(end 0.9 -1.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "fc418ec5-980f-4ecb-a38d-47a92fcdbe5d")
+	)
+	(fp_rect
+		(start 2 -1.2)
+		(end 2.3 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3b218354-60cd-414d-85ca-de6d5820a45f")
+	)
+	(pad "" np_thru_hole circle
+		(at -0.85 0)
+		(size 0.7 0.7)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(uuid "f671e6a4-79ce-408b-b1ae-89c55bda7c03")
+	)
+	(pad "" np_thru_hole circle
+		(at 0.85 0)
+		(size 0.7 0.7)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(uuid "83e625ce-ac56-4f4d-9cdb-efcb34bb2482")
+	)
+	(pad "1" smd rect
+		(at -1.7 1.4)
+		(size 0.9 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f7992587-0054-46ad-bf0a-874c8e37d5db")
+	)
+	(pad "2" smd rect
+		(at 1.7 1.4)
+		(size 0.9 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d164ab63-e91e-4c78-8d94-70c1c20ff4a7")
+	)
+	(pad "MP" smd rect
+		(at -2.3 -0.6)
+		(size 0.6 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f4ed2810-c2a8-41fe-aafd-d4d4871bfe25")
+	)
+	(pad "MP" smd rect
+		(at 2.3 -0.6)
+		(size 0.6 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f04580e5-0934-4073-ac53-8ece13ce9aa2")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/TS-1806SA-2x4x3.8DY-160X.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
