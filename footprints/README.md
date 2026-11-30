@@ -32,6 +32,7 @@ All ground pads, including pad 4, are represented and connected.
 
 | Library ID | Source |
 |---|---|
+| `FMCW_Radar:Infineon_PG-TSNP-16-12` | [Infineon land pattern](https://www.infineon.com/package/PG-TSNP-16-12) and [BGAP2S20A datasheet](https://www.infineon.com/assets/row/public/documents/30/49/infineon-bgap2s20a-datasheet-en.pdf). Pad 17 is the exposed ground pad. |
 | `FMCW_Radar:DC2337J5010AHF` | [Anaren mounting footprint and configuration 1](https://www.lcsc.com/datasheet/C509396.pdf). Add ground vias at pads 3 and 4 in layout. |
 | `FMCW_Radar:Mini-Circuits_DZ885` | [MCA1-42+ datasheet, page 1](https://www.lcsc.com/datasheet/C34205268.pdf). Route the ground pads and 50 Ω traces per the reference layout. |
 | `FMCW_Radar:SKY67183-396LF` | [Skyworks Figure 35](https://www.lcsc.com/datasheet/C1870735.pdf). Pad 9 is ground; the two unnumbered shapes are paste openings. |

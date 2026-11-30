@@ -1,14 +1,15 @@
 References,Value,Manufacturer,MPN,LCSC Part Number,Description,KiCad Footprint,Fitted Qty (1 board),Minimum Order,Order Multiple,Order Qty,Stock at Check,Unit Price USD,Line Total USD,Purchase URL,Status
 C1,4.7u,Samsung Electro-Mechanics,CL21A475KAQNNNE,C1779,CAP CER 4.7uF 25V X5R 0805,Capacitor_SMD:C_0805_2012Metric,1,20,20,20,811460,0.0223,0.45,https://www.lcsc.com/product-detail/C1779.html,Fitted
-C2 C8 C32 C34 C37 C52 C53 C58,1u,Samsung Electro-Mechanics,CL10A105KB8NNNC,C15849,CAP CER 1uF 50V X5R 0603,Capacitor_SMD:C_0603_1608Metric,8,50,50,50,2840300,0.0137,0.69,https://www.lcsc.com/product-detail/C15849.html,Fitted
+C2 C8 C34 C52 C53 C58,1u,Samsung Electro-Mechanics,CL10A105KB8NNNC,C15849,CAP CER 1uF 50V X5R 0603,Capacitor_SMD:C_0603_1608Metric,6,50,50,50,2840300,0.0137,0.69,https://www.lcsc.com/product-detail/C15849.html,Fitted
 C3 C12 C23 C26 C27 C39,10u,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,CAP CER 10uF 25V X5R 0805,Capacitor_SMD:C_0805_2012Metric,6,20,20,20,1925460,0.0307,0.61,https://www.lcsc.com/product-detail/C15850.html,Fitted
+C32 C37,1u,Samsung Electro-Mechanics,CL05A105KP5NNNC,C14445,CAP CER 1uF 10V X5R 0402,Capacitor_SMD:C_0402_1005Metric,2,50,50,50,7246250,0.0028,0.14,https://www.lcsc.com/product-detail/C14445.html,Fitted
 C4 C6 C7 C9 C10 C11 C13 C14 C24 C25 C28 C38 C55 C57,100n,Samsung Electro-Mechanics,CL05B104KO5NNNC,C1525,CAP CER 100nF 16V X7R 0402,Capacitor_SMD:C_0402_1005Metric,14,100,100,100,51100,0.0049,0.49,https://www.lcsc.com/product-detail/C1525.html,Fitted
 C42,100n,Samsung Electro-Mechanics,CL05B104KO5NNNC,C1525,CAP CER 100nF 16V X7R 0402,Capacitor_SMD:C_0402_1005Metric,0,100,100,0,51100,,,https://www.lcsc.com/product-detail/C1525.html,DNP
-C5,10n,Samsung Electro-Mechanics,CL05B103KB5NNNC,C15195,CAP CER 10nF 50V X7R 0402,Capacitor_SMD:C_0402_1005Metric,1,100,100,100,5900,0.005,0.50,https://www.lcsc.com/product-detail/C15195.html,Fitted
+C5 C33 C35,10n,Samsung Electro-Mechanics,CL05B103KB5NNNC,C15195,CAP CER 10nF 50V X7R 0402,Capacitor_SMD:C_0402_1005Metric,3,100,100,100,5900,0.005,0.50,https://www.lcsc.com/product-detail/C15195.html,Fitted
 C15 C16,20p,FH,0402CG200J500NT,C1554,CAP CER 20pF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,2,100,100,100,82300,0.0021,0.21,https://www.lcsc.com/product-detail/C1554.html,Fitted
-C17 C18 C19 C20 C21 C22 C29 C35,1n,muRata,GRM1555C1H102JA01D,C76947,CAP CER 1nF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,8,100,100,100,319300,0.0068,0.68,https://www.lcsc.com/product-detail/C76947.html,Fitted
+C17 C18 C19 C20 C21 C22 C29,1n,muRata,GRM1555C1H102JA01D,C76947,CAP CER 1nF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,7,100,100,100,319300,0.0068,0.68,https://www.lcsc.com/product-detail/C76947.html,Fitted
 C30,560p,YAGEO,CC0603JRNPO9BN561,C107054,CAP CER 560pF 50V NP0 0603,Capacitor_SMD:C_0603_1608Metric,1,100,100,100,244900,0.0064,0.64,https://www.lcsc.com/product-detail/C107054.html,Fitted
-C31 C33 C36 C54 C56,100p,muRata,GRM1555C1H101JA01D,C77177,CAP CER 100pF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,5,50,50,50,654250,0.0063,0.32,https://www.lcsc.com/product-detail/C77177.html,Fitted
+C31 C36 C54 C56,100p,muRata,GRM1555C1H101JA01D,C77177,CAP CER 100pF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,4,50,50,50,654250,0.0063,0.32,https://www.lcsc.com/product-detail/C77177.html,Fitted
 C41,4.7u,muRata,GRM155C80J475MEAAD,C464981,CAP CER 4.7uF 6.3V X6S 0402,Capacitor_SMD:C_0402_1005Metric,1,20,20,20,18840,0.041,0.82,https://www.lcsc.com/product-detail/C464981.html,Fitted
 C43,22p,muRata,GRM1555C1H220JA01D,C76960,CAP CER 22pF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,1,100,100,100,205300,0.0052,0.52,https://www.lcsc.com/product-detail/C76960.html,Fitted
 C45,1.8p,FH,0402CG1R8C500NT,C1553,CAP CER 1.8pF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,1,100,100,100,118200,0.0027,0.27,https://www.lcsc.com/product-detail/C1553.html,Fitted
@@ -22,7 +23,7 @@ J5,LNA bias trim (optional),hanxia,HX PZ2.54-1x2P ZZ,C32713268,CONN HEADER 2POS 
 J4,SWD,hanxia,HX PZ2.54-1x5P ZZ,C32713271,CONN HEADER 5POS 2.54mm SINGLE ROW TH,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,1,10,10,10,44080,0.0374,0.37,https://www.lcsc.com/product-detail/C32713271.html,Fitted
 L1,5.6n,muRata,LQG15HS5N6S02D,C85670,FIXED IND 5.6nH 650mA 180mΩ 0402,Inductor_SMD:L_0402_1005Metric,1,50,50,50,317550,0.0191,0.96,https://www.lcsc.com/product-detail/C85670.html,Fitted
 L6,5.6n,muRata,LQG15HS5N6S02D,C85670,FIXED IND 5.6nH 650mA 180mΩ 0402,Inductor_SMD:L_0402_1005Metric,0,50,50,0,317550,,,https://www.lcsc.com/product-detail/C85670.html,DNP
-L2 L3,22n,muRata,LQW15AN22NG8ZD,C2044066,FIXED IND 22nH 780mA 202mΩ 0402,Inductor_SMD:L_0402_1005Metric,2,5,5,5,20350,0.1075,0.54,https://www.lcsc.com/product-detail/C2044066.html,Fitted
+L3,22n,muRata,LQW15AN22NG8ZD,C2044066,FIXED IND 22nH 780mA 202mΩ 0402,Inductor_SMD:L_0402_1005Metric,1,5,5,5,20350,0.1075,0.54,https://www.lcsc.com/product-detail/C2044066.html,Fitted
 L4,2.7n,muRata,LQG15HS2N7S02D,C77108,FIXED IND 2.7nH 800mA 120mΩ 0402,Inductor_SMD:L_0402_1005Metric,1,50,50,50,4150,0.0208,1.04,https://www.lcsc.com/product-detail/C77108.html,Fitted
 L5,3.3n,muRata,LQG15HS3N3S02D,C86064,FIXED IND 3.3nH 800mA 125mΩ 0402,Inductor_SMD:L_0402_1005Metric,1,50,50,50,25600,0.0213,1.07,https://www.lcsc.com/product-detail/C86064.html,Fitted
 R1 R9 R10 R12 R18 R22 R27 R36,10k,UNI-ROYAL,0402WGF1002TCE,C25744,RES 10kΩ ±1% 62.5mW 0402,Resistor_SMD:R_0402_1005Metric,8,100,100,100,6997400,0.0009,0.09,https://www.lcsc.com/product-detail/C25744.html,Fitted
@@ -39,12 +40,11 @@ U2,AP2112K-2.5TRG1,DIODES,AP2112K-2.5TRG1,C176945,600mA CMOS LDO REGULATOR WITH 
 U3 U4 U6,GS8626-SR,Gainsil,GS8626-SR,C5179660,20MHz CMOS Rail-to-Rail IO Opamps,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,3,5,5,5,1875,0.1958,0.98,https://www.lcsc.com/product-detail/C5179660.html,Fitted
 U5 U7 U9,CAT5171TBI-50GT3,onsemi,CAT5171TBI-50GT3,C154777,256-position I2C Compatible Digital Potentiometer,Package_TO_SOT_SMD:SOT-23-8,3,1,1,3,1004,0.7402,2.22,https://www.lcsc.com/product-detail/C154777.html,Fitted
 U8,YSGM233008,INNOTION,YSGM233008,C52043363,SMD9070-8P VCOs (Voltage Controlled Oscillators),FMCW_Radar:VCO97S8,1,1,1,1,1830,1.5881,1.59,https://www.lcsc.com/product-detail/C52043363.html,Fitted
-U10,YG602020,INNOTION,YG602020,C52043253,26.9dB 5V 50MHz~4GHz 4dB 22.2dBm 72mA SOT-89-3 RF Amplifiers,Package_TO_SOT_SMD:SOT-89-3,1,5,5,5,1570,0.2875,1.44,https://www.lcsc.com/product-detail/C52043253.html,Fitted
+U10,BGAP2S20AE6327XTSA1,Infineon,BGAP2S20AE6327XTSA1,,"2.3–2.7 GHz RF pre-driver, PG-TSNP-16 with exposed ground pad",FMCW_Radar:Infineon_PG-TSNP-16-12,1,,,,,,,https://www.infineon.com/part/BGAP2S20A,External sourcing required — price and stock unverified
 U11,MCA1-42+,Mini-Circuits,MCA1-42+,C34205268,-6.1dB SMD-10P RF Mixers RoHS,FMCW_Radar:Mini-Circuits_DZ885,1,1,1,1,2,11.2112,11.21,https://www.lcsc.com/product-detail/C34205268.html,Fitted
 U12,SKY67183-396LF,SKYWORKS,SKY67183-396LF,C1870735,400 to 6000 MHz Broadband Low-Noise Amplifier,FMCW_Radar:SKY67183-396LF,1,1,1,1,11,3.0174,3.02,https://www.lcsc.com/product-detail/C1870735.html,Fitted
-U13,TPS22918DBVR,TI,TPS22918DBVR,C131941,"Load switch with 5.5V, 2A, and on-resistance of 52 mΩ",Package_TO_SOT_SMD:SOT-23-6,1,5,5,5,45880,0.3443,1.72,https://www.lcsc.com/product-detail/C131941.html,Fitted
 U14,STM32G474CBT6,ST,STM32G474CBT6,C730123,"Arm Cortex-M4 32-bit MCU+FPU, 170 MHz / 213 DMIPS, 128 KB SRAM, rich analog, math acc, 184 ps 12 chan Hi-res timer",Package_QFP:LQFP-48_7x7mm_P0.5mm,1,1,1,1,67,4.646,4.65,https://www.lcsc.com/product-detail/C730123.html,Fitted
 U15,DC2337J5010AHF,Anaren,DC2337J5010AHF,C509396,Ultra Low Profile 0805 10dB Directional Coupler,FMCW_Radar:DC2337J5010AHF,1,1,1,1,1,1.5012,1.50,https://www.lcsc.com/product-detail/C509396.html,Fitted
 U16,TCA9546APWR,TI,TCA9546APWR,C201653,Low-voltage 4-channel I²C and System Management Bus (SMBus) switch with reset function,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,1,1,1,1,14572,1.1298,1.13,https://www.lcsc.com/product-detail/C201653.html,Fitted
 Y1,8MHz,HCI,XC32M4-8.000-F20NJDT,C2916927,CRYSTAL 8MHz 20pF SMD,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,1,5,5,5,22070,0.1706,0.85,https://www.lcsc.com/product-detail/C2916927.html,Fitted
-TOTAL,,,,,"USD, parts only",,,,,,,,46.77,,
+TOTAL,,,,,"USD, LCSC subtotal only; excludes U10",,,,,,,,43.75,,

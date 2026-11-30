@@ -4099,42 +4099,395 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Symbols:TPS22918DBVR"
-			(pin_names (offset 0.508))
-			(in_bom yes) (on_board yes)
-			(property "Reference" "U" (at 0 8.08 0)  (effects (font (size 1.27 1.27))))
-			(property "Value" "TPS22918DBVR" (at 0 6.58 0)  (effects (font (size 1.27 1.27))))
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C131941.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-			(property "Description" "2 A load switch with programmable slew rate" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-			(symbol "TPS22918DBVR_0_1"
-				(rectangle (start -7.62 5.08) (end 7.62 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		(symbol "Symbols:BGAP2S20AE6327XTSA1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
-			(symbol "TPS22918DBVR_1_1"
-				(pin power_in line (at -10.16 2.54 0) (length 2.54) (name "VIN" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))
-				(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))
-				(pin input line (at -10.16 -2.54 0) (length 2.54) (name "ON" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1)))))
-				(pin passive line (at 2.54 -10.16 90) (length 2.54) (name "CT" (effects (font (size 1 1)))) (number "4" (effects (font (size 1 1)))))
-				(pin passive line (at 10.16 -2.54 180) (length 2.54) (name "QOD" (effects (font (size 1 1)))) (number "5" (effects (font (size 1 1)))))
-				(pin power_out line (at 10.16 2.54 180) (length 2.54) (name "VOUT" (effects (font (size 1 1)))) (number "6" (effects (font (size 1 1)))))
+			(property "Value" "BGAP2S20AE6327XTSA1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
-		)
-		(symbol "Symbols:YG602020"
-			(pin_names (offset 0.508))
-			(in_bom yes) (on_board yes)
-			(property "Reference" "U" (at 0 8.08 0)  (effects (font (size 1.27 1.27))))
-			(property "Value" "YG602020" (at 0 6.58 0)  (effects (font (size 1.27 1.27))))
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-89-3" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C52043253.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-			(property "Description" "50 MHz-4 GHz 5 V RF gain block" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-			(symbol "YG602020_0_1"
-				(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+			(property "Footprint" "FMCW_Radar:Infineon_PG-TSNP-16-12"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
-			(symbol "YG602020_1_1"
-				(pin passive line (at -7.62 0 0) (length 2.54) (name "RF_IN" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))
-				(pin passive line (at 7.62 0 180) (length 2.54) (name "RF_OUT/VCC" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1)))))
-				(pin passive line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))
+			(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/30/49/infineon-bgap2s20a-datasheet-en.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
+			(property "Description" "2.3–2.7 GHz RF pre-driver, PG-TSNP-16 with exposed ground pad"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BGAP2S20AE6327XTSA1_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -20.32)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BGAP2S20AE6327XTSA1_1_1"
+				(text "BGAP2S20A"
+					(at -0.254 -9.906 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 -6.35 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 -8.89 0)
+					(length 2.54)
+					(name "RFIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -15.24 -11.43 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 -13.97 0)
+					(length 2.54)
+					(name "VCC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -1.27 -22.86 90)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 1.27 2.54 270)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 1.27 -22.86 90)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 3.81 -22.86 90)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 -11.43 180)
+					(length 2.54)
+					(name "RFOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 15.24 -8.89 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 15.24 -6.35 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 5.08 2.54 270)
+					(length 2.54)
+					(name "VCC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -1.27 2.54 270)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -3.81 -22.86 90)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 2.54 270)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -16.51 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -16.51 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
 		)
 		(symbol "Symbols:YSGM233008"
 			(exclude_from_sim no)
@@ -17740,31 +18093,15 @@
 	(label "GAIN_U9" (at 194.31 165.1 180) (effects (font (size 1.05 1.05)) (justify right bottom)) (uuid "66d2d0ec-d4f5-41f4-a545-cc90d452c6df"))
 	(wire (pts (xy 240.03 57.15) (xy 246.38 57.15)) (stroke (width 0) (type default)) (uuid "b4c75c9f-73cc-49b1-8546-ba0ca1e295aa"))
 	(label "TX_SAMPLE" (at 246.38 57.15 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "d726500f-083a-40cb-9ae5-1295a705ac3e"))
-	(symbol (lib_id "Symbols:YG602020") (at 298.45 46.99 0) (unit 1)
+	(symbol (lib_id "Symbols:BGAP2S20AE6327XTSA1") (at 298.45 35.56 0) (unit 1)
 		(in_bom yes) (on_board yes) (dnp no) (uuid "fc258c5c-16fb-4411-a886-76f1fb370121")
-		(property "Reference" "U10" (at 298.45 42.49 0)  (effects (font (size 1.27 1.27))))
-		(property "Value" "YG602020" (at 298.45 44.19 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-89-3" (at 298.45 46.99 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C52043253.pdf" (at 298.45 46.99 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "50 MHz-4 GHz 5 V RF gain block" (at 298.45 46.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Reference" "U10" (at 298.45 38.1 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BGAP2S20AE6327XTSA1" (at 298.45 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "FMCW_Radar:Infineon_PG-TSNP-16-12" (at 298.45 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/30/49/infineon-bgap2s20a-datasheet-en.pdf" (at 298.45 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "2.3–2.7 GHz RF pre-driver, PG-TSNP-16 with exposed ground pad" (at 298.45 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "BGAP2S20AE6327XTSA1" (at 298.45 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "U10") (unit 1))))
-		(property "MPN" "YG602020" (at 298.45 46.99 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C52043253" (at 298.45 46.99 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "https://www.lcsc.com/product-detail/C52043253.html" (at 298.45 46.99 0) (hide yes) (effects (font (size 1.27 1.27))))
-	)
-	(wire (pts (xy 290.83 46.99) (xy 285.75 46.99)) (stroke (width 0) (type default)) (uuid "08232553-55ea-47b5-a62d-8d3faa775f7a"))
-	(label "PA_IN" (at 285.75 46.99 180) (effects (font (size 1.05 1.05)) (justify right bottom)) (uuid "32a2eb5b-a8e7-4d07-9951-b995abade313"))
-	(wire (pts (xy 306.07 46.99) (xy 311.15 46.99)) (stroke (width 0) (type default)) (uuid "b12a84f8-a71b-4047-8d4b-b72bc74ba39a"))
-	(label "PA_OUT_BIAS" (at 311.15 46.99 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "71bc997b-d7de-4b87-bc1b-763703376b2c"))
-	(wire (pts (xy 298.45 54.61) (xy 298.45 59.69)) (stroke (width 0) (type default)) (uuid "31bd2df4-5974-4b35-a677-3541fd406066"))
-	(symbol (lib_id "power:GND") (at 298.45 59.69 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no) (uuid "f72207f3-3d81-45eb-9571-ebf151a06536")
-		(property "Reference" "#PWR084" (at 298.45 64.69 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 298.45 63.09 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 298.45 59.69 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 298.45 59.69 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 298.45 59.69 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR084") (unit 1))))
 	)
 	(symbol (lib_id "Device:C") (at 269.24 46.99 90) (unit 1)
 		(in_bom yes) (on_board yes) (dnp no) (uuid "68f0d3e3-2dae-43a6-b20e-cd2ade05c843")
@@ -17778,10 +18115,6 @@
 		(property "LCSC Part Number" "C77177" (at 269.24 46.99 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "LCSC" "https://www.lcsc.com/product-detail/C77177.html" (at 269.24 46.99 0) (hide yes) (effects (font (size 1.27 1.27))))
 	)
-	(wire (pts (xy 265.43 46.99) (xy 260.35 46.99)) (stroke (width 0) (type default)) (uuid "0bbec6e3-cd21-448d-ba2a-4e1ebf32b6df"))
-	(label "TX_SAMPLE" (at 260.35 46.99 180) (effects (font (size 1.05 1.05)) (justify right bottom)) (uuid "c4874be5-b7d1-4d20-8e1e-4891ef5cacf2"))
-	(wire (pts (xy 273.05 46.99) (xy 278.13 46.99)) (stroke (width 0) (type default)) (uuid "8046bf5c-1d82-4583-b2a7-01ef906046ed"))
-	(label "PA_IN" (at 278.13 46.99 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "d15390cb-b1fa-4e2d-bebd-bc45a6b373f7"))
 	(symbol (lib_id "Device:C") (at 330.2 46.99 90) (unit 1)
 		(in_bom yes) (on_board yes) (dnp no) (uuid "425d1323-67f0-478d-92f9-e7907eb6fd5d")
 		(property "Reference" "C36" (at 330.2 42.49 0)  (effects (font (size 1.27 1.27))))
@@ -17794,116 +18127,6 @@
 		(property "LCSC Part Number" "C77177" (at 330.2 46.99 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "LCSC" "https://www.lcsc.com/product-detail/C77177.html" (at 330.2 46.99 0) (hide yes) (effects (font (size 1.27 1.27))))
 	)
-	(wire (pts (xy 326.39 46.99) (xy 321.31 46.99)) (stroke (width 0) (type default)) (uuid "8dcad343-9138-4912-b8a6-d16ab566e88b"))
-	(label "PA_OUT_BIAS" (at 321.31 46.99 180) (effects (font (size 1.05 1.05)) (justify right bottom)) (uuid "a724b6b4-546a-4eca-8764-2055af5a6a03"))
-	(wire (pts (xy 334.01 46.99) (xy 339.09 46.99)) (stroke (width 0) (type default)) (uuid "03455b5f-6b7b-4bff-a12d-b5ac6164b2e3"))
-	(label "TX" (at 339.09 46.99 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "8a38dedd-3af6-4e4e-8edb-cd3a41898442"))
-	(wire (pts (xy 344.17 46.99) (xy 341.63 46.99)) (stroke (width 0) (type default)) (uuid "832b7646-5111-4c0b-9d37-3f9addf98d4a"))
-	(label "TX" (at 341.63 46.99 180) (effects (font (size 1.05 1.05)) (justify right bottom)) (uuid "1668a4f5-2dc7-49a1-828e-242affff0aa5"))
-	(symbol (lib_id "Device:L") (at 316.23 26.67 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no) (uuid "7bf4c239-6e62-49a5-9b18-25a4a8f71745")
-		(property "Reference" "L2" (at 320.23 25.22 0)  (effects (font (size 1.27 1.27))))
-		(property "Value" "22n" (at 320.23 27.02 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric" (at 316.23 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 316.23 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Inductor" (at 316.23 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "L2") (unit 1))))
-		(property "MPN" "LQW15AN22NG8ZD" (at 316.23 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C2044066" (at 316.23 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "https://www.lcsc.com/product-detail/C2044066.html" (at 316.23 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-	)
-	(wire (pts (xy 316.23 22.86) (xy 316.23 19.05)) (stroke (width 0) (type default)) (uuid "13211e24-daea-461b-8ed6-d6da88dcf15f"))
-	(label "PA_5V" (at 316.23 19.05 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "fd415370-14a3-4dc0-aa1b-89298a6c9d4d"))
-	(wire (pts (xy 316.23 30.48) (xy 316.23 34.29)) (stroke (width 0) (type default)) (uuid "aa69181b-e64b-4a21-8c81-7c05de32f733"))
-	(label "PA_OUT_BIAS" (at 316.23 34.29 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "58be6ae4-6562-4c4c-b2be-d29027a52e80"))
-	(symbol (lib_id "Device:C") (at 327.66 26.67 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no) (uuid "45126cec-cad4-45cd-b489-16cfc123e11f")
-		(property "Reference" "C32" (at 331.66 25.22 0)  (effects (font (size 1.27 1.27))))
-		(property "Value" "1u" (at 331.66 27.02 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 327.66 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 327.66 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Unpolarized capacitor" (at 327.66 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "C32") (unit 1))))
-		(property "MPN" "CL10A105KB8NNNC" (at 327.66 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C15849" (at 327.66 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "https://www.lcsc.com/product-detail/C15849.html" (at 327.66 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-	)
-	(wire (pts (xy 327.66 22.86) (xy 327.66 19.05)) (stroke (width 0) (type default)) (uuid "8cda01ac-8881-463c-bf0d-502ec8be1e5c"))
-	(label "PA_5V" (at 327.66 19.05 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "ba69e1e3-1bfe-4635-a1d6-72c8e4c51b22"))
-	(wire (pts (xy 327.66 30.48) (xy 327.66 34.29)) (stroke (width 0) (type default)) (uuid "7a8aef50-72dd-413e-8060-2f5bfb1727cc"))
-	(symbol (lib_id "power:GND") (at 327.66 34.29 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no) (uuid "279f3150-0df8-4c7c-b5bb-23704af65240")
-		(property "Reference" "#PWR085" (at 327.66 39.29 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 327.66 37.69 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 327.66 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 327.66 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 327.66 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR085") (unit 1))))
-	)
-	(symbol (lib_id "Device:C") (at 339.09 26.67 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no) (uuid "8b16306a-595f-49dd-88c3-188225b729dd")
-		(property "Reference" "C33" (at 343.09 25.22 0)  (effects (font (size 1.27 1.27))))
-		(property "Value" "100p" (at 343.09 27.02 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 339.09 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 339.09 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Unpolarized capacitor" (at 339.09 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "C33") (unit 1))))
-		(property "MPN" "GRM1555C1H101JA01D" (at 339.09 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C77177" (at 339.09 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "https://www.lcsc.com/product-detail/C77177.html" (at 339.09 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
-	)
-	(wire (pts (xy 339.09 22.86) (xy 339.09 19.05)) (stroke (width 0) (type default)) (uuid "05afc1a8-6eb3-49b3-ae05-c0e1da5f7af5"))
-	(label "PA_5V" (at 339.09 19.05 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "0449282b-fc0f-4898-b6aa-7ac0ed4b29a4"))
-	(wire (pts (xy 339.09 30.48) (xy 339.09 34.29)) (stroke (width 0) (type default)) (uuid "3ae130da-21d2-472a-bf5f-ee81018044ed"))
-	(symbol (lib_id "power:GND") (at 339.09 34.29 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no) (uuid "43dff29a-359e-4a12-b10a-dc2c2b0ab64f")
-		(property "Reference" "#PWR086" (at 339.09 39.29 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 339.09 37.69 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 339.09 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 339.09 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 339.09 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR086") (unit 1))))
-	)
-	(symbol (lib_id "Symbols:TPS22918DBVR") (at 298.45 255.27 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no) (uuid "368e31e6-d3a4-4f00-8a2b-bf6fb1bcd93e")
-		(property "Reference" "U13" (at 298.45 241.77 0)  (effects (font (size 1.27 1.27))))
-		(property "Value" "TPS22918DBVR" (at 298.45 243.47 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 298.45 255.27 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C131941.pdf" (at 298.45 255.27 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "2 A load switch with programmable slew rate" (at 298.45 255.27 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "U13") (unit 1))))
-		(property "MPN" "TPS22918DBVR" (at 298.45 255.27 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C131941" (at 298.45 255.27 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "https://www.lcsc.com/product-detail/C131941.html" (at 298.45 255.27 0) (hide yes) (effects (font (size 1.27 1.27))))
-	)
-	(wire (pts (xy 288.29 252.73) (xy 283.21 252.73)) (stroke (width 0) (type default)) (uuid "13bf0236-9f87-4eae-b362-d000fa3046fd"))
-	(symbol (lib_id "power:+5V") (at 283.21 252.73 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no) (uuid "24dd6389-a7a0-4332-bd76-253af87bc12a")
-		(property "Reference" "#PWR087" (at 283.21 257.73 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "+5V" (at 283.21 249.33 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 283.21 252.73 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 283.21 252.73 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Power symbol creates a global label with name \"+5V\"" (at 283.21 252.73 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR087") (unit 1))))
-	)
-	(wire (pts (xy 298.45 265.43) (xy 298.45 270.51)) (stroke (width 0) (type default)) (uuid "31c25454-9e90-48b0-af97-baaa8b2e03fc"))
-	(symbol (lib_id "power:GND") (at 298.45 270.51 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no) (uuid "e49b2e76-bde0-4395-b86f-81b2c6791a12")
-		(property "Reference" "#PWR088" (at 298.45 275.51 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 298.45 273.91 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 298.45 270.51 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 298.45 270.51 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 298.45 270.51 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR088") (unit 1))))
-	)
-	(wire (pts (xy 288.29 257.81) (xy 283.21 257.81)) (stroke (width 0) (type default)) (uuid "360cbf6e-634b-4c7c-9f5d-5cb92e3db6c5"))
-	(label "PA_EN" (at 283.21 257.81 180) (effects (font (size 1.05 1.05)) (justify right bottom)) (uuid "e0e12f83-7813-415f-8628-2135085bea3b"))
-	(wire (pts (xy 300.99 265.43) (xy 300.99 270.51)) (stroke (width 0) (type default)) (uuid "179d1cfa-fdc5-491f-818d-61f152b903e6"))
-	(label "PA_CT" (at 300.99 270.51 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "c02479c6-d203-4605-a867-d6e9874e8d56"))
-	(wire (pts (xy 308.61 257.81) (xy 313.69 257.81)) (stroke (width 0) (type default)) (uuid "f9548060-ff32-4fc6-aad2-1e0d5a184989"))
-	(label "PA_5V" (at 313.69 257.81 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "a8107c5f-f0a3-46f3-a83f-c60d59cbeed9"))
-	(wire (pts (xy 308.61 252.73) (xy 313.69 252.73)) (stroke (width 0) (type default)) (uuid "d2e48803-8f9e-4ddf-a8e3-ac4209fd9406"))
-	(label "PA_5V" (at 313.69 252.73 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "51f1338d-707e-41ac-ba1b-a0e225b965df"))
 	(symbol (lib_id "Device:R") (at 266.7 269.24 0) (unit 1)
 		(in_bom yes) (on_board yes) (dnp no) (uuid "6500be0d-81d3-4488-8c13-f8b4fb40a15b")
 		(property "Reference" "R22" (at 270.7 267.79 0)  (effects (font (size 1.27 1.27))))
@@ -17928,55 +18151,140 @@
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 266.7 276.86 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR089") (unit 1))))
 	)
-	(symbol (lib_id "Device:C") (at 327.66 269.24 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no) (uuid "eebf2131-6906-478c-b61d-59b993f6d78f")
-		(property "Reference" "C35" (at 331.66 267.79 0)  (effects (font (size 1.27 1.27))))
-		(property "Value" "1n" (at 331.66 269.59 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 327.66 269.24 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 327.66 269.24 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Unpolarized capacitor" (at 327.66 269.24 0) (hide yes) (effects (font (size 1.27 1.27))))
+	(text "PA sequencing: apply 5 V before asserting PA_EN; deassert PA_EN before shutting 5 V off." (at 321.31 69.85 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "77c94986-687d-4a96-9019-94dd31deab2c"))
+	(wire (pts (xy 265.43 46.99) (xy 260.35 46.99)) (stroke (width 0) (type default)) (uuid "f5189aec-c15b-4e2c-8d01-4bfbdddcf443"))
+	(label "TX_SAMPLE" (at 260.35 46.99 180) (effects (font (size 1.05 1.05)) (justify right bottom)) (uuid "825e0f0c-430e-4354-9933-b0d865d43555"))
+	(wire (pts (xy 273.05 46.99) (xy 279.4 46.99)) (stroke (width 0) (type default)) (uuid "fad6c5c5-efb7-411e-9aee-7db1c8eb2c42"))
+	(wire (pts (xy 279.4 46.99) (xy 279.4 44.45)) (stroke (width 0) (type default)) (uuid "2e060d64-c802-4b26-980f-9b067f1543dd"))
+	(wire (pts (xy 279.4 44.45) (xy 283.21 44.45)) (stroke (width 0) (type default)) (uuid "8efb2482-fa22-412d-9510-fcd080834952"))
+	(wire (pts (xy 313.69 46.99) (xy 326.39 46.99)) (stroke (width 0) (type default)) (uuid "1441c27f-2259-4e27-8d8d-e4b67403bb92"))
+	(wire (pts (xy 334.01 46.99) (xy 344.17 46.99)) (stroke (width 0) (type default)) (uuid "168b6a5a-67fb-43c5-b447-38bdcf4bd019"))
+	(wire (pts (xy 293.37 33.02) (xy 293.37 26.67)) (stroke (width 0) (type default)) (uuid "463eb9b1-f247-42c2-8e26-51b92a618ba8"))
+	(label "PA_EN" (at 293.37 26.67 180) (effects (font (size 1.05 1.05)) (justify right bottom)) (uuid "37a3c24c-40ad-41aa-8475-696f0cdce342"))
+	(wire (pts (xy 303.53 33.02) (xy 303.53 26.67)) (stroke (width 0) (type default)) (uuid "adeefa4a-f8ea-4acd-aebd-8a7614940476"))
+	(symbol (lib_id "power:+5V") (at 303.53 26.67 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "a9a6c6c1-f6a9-4bff-bba1-b01c98dbfd9b")
+		(property "Reference" "#PWR084" (at 303.53 26.67 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "+5V" (at 303.53 23.27 0) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR084") (unit 1))))
+	)
+	(wire (pts (xy 283.21 49.53) (xy 279.4 49.53)) (stroke (width 0) (type default)) (uuid "3cc180c8-cd59-4ccc-80c1-bb07a64f13b0"))
+	(symbol (lib_id "power:+5V") (at 279.4 49.53 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "ba6c4c96-b742-49b5-887f-35ee17b47716")
+		(property "Reference" "#PWR085" (at 279.4 49.53 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "+5V" (at 279.4 46.13 0) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR085") (unit 1))))
+	)
+	(wire (pts (xy 283.21 41.91) (xy 279.4 41.91)) (stroke (width 0) (type default)) (uuid "42a36bc0-f6a0-414b-b2ad-7b0e5e513f1d"))
+	(symbol (lib_id "power:GND") (at 279.4 41.91 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "3310fd46-0b7a-4372-97e4-3b7696d7f826")
+		(property "Reference" "#PWR086" (at 279.4 41.91 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 279.4 45.31 0) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR086") (unit 1))))
+	)
+	(wire (pts (xy 313.69 52.07) (xy 317.5 52.07)) (stroke (width 0) (type default)) (uuid "18734865-6716-4d36-94b8-862cd861b39e"))
+	(symbol (lib_id "power:GND") (at 317.5 52.07 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "c4064184-b19a-4528-8f62-f04f54b70df6")
+		(property "Reference" "#PWR087" (at 317.5 52.07 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 317.5 55.47 0) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR087") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 271.78 60.96 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "87aca7e8-91aa-4373-b7bc-a9e983ec66e7")
+		(property "Reference" "C32" (at 275.78 59.51 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "1u" (at 275.78 61.31 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 271.78 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL05A105KP5NNNC" (at 271.78 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C14445" (at 271.78 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "https://www.lcsc.com/product-detail/C14445.html" (at 271.78 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "C32") (unit 1))))
+	)
+	(symbol (lib_id "power:+5V") (at 271.78 53.34 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "cbe75613-6e30-4efb-832b-e4d0f6ae5d3d")
+		(property "Reference" "#PWR0160" (at 271.78 53.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "+5V" (at 271.78 49.94 0) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR0160") (unit 1))))
+	)
+	(wire (pts (xy 271.78 53.34) (xy 271.78 57.15)) (stroke (width 0) (type default)) (uuid "f7fc9d74-1052-4a07-8ba1-994ba22fe758"))
+	(symbol (lib_id "power:GND") (at 271.78 68.58 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "ac761d93-aca8-43aa-acce-121688a819e7")
+		(property "Reference" "#PWR0161" (at 271.78 68.58 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 271.78 71.98 0) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR0161") (unit 1))))
+	)
+	(wire (pts (xy 271.78 64.77) (xy 271.78 68.58)) (stroke (width 0) (type default)) (uuid "7ed343a6-16b3-4724-901d-b5fa343f3bfe"))
+	(symbol (lib_id "Device:C") (at 283.21 60.96 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "8158d3a6-cf96-4a6d-b63f-5b77f77b4200")
+		(property "Reference" "C33" (at 287.21 59.51 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "10n" (at 287.21 61.31 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 283.21 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL05B103KB5NNNC" (at 283.21 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C15195" (at 283.21 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "https://www.lcsc.com/product-detail/C15195.html" (at 283.21 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "C33") (unit 1))))
+	)
+	(symbol (lib_id "power:+5V") (at 283.21 53.34 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "3e9b9202-2d83-4a4f-950c-dac5be1d8c7f")
+		(property "Reference" "#PWR0162" (at 283.21 53.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "+5V" (at 283.21 49.94 0) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR0162") (unit 1))))
+	)
+	(wire (pts (xy 283.21 53.34) (xy 283.21 57.15)) (stroke (width 0) (type default)) (uuid "9d6b2718-25f1-4a27-8c85-5b53ede49ce1"))
+	(symbol (lib_id "power:GND") (at 283.21 68.58 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "68784fd2-c6f0-4173-a411-bb0a4a349888")
+		(property "Reference" "#PWR0163" (at 283.21 68.58 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 283.21 71.98 0) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR0163") (unit 1))))
+	)
+	(wire (pts (xy 283.21 64.77) (xy 283.21 68.58)) (stroke (width 0) (type default)) (uuid "309ecc3b-fcb2-4ef9-bae0-afa22a8bde03"))
+	(symbol (lib_id "Device:C") (at 318.77 29.21 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "b993e5e2-5777-4a5b-b0a8-5fd4c8f5b20f")
+		(property "Reference" "C35" (at 322.77 27.76 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "10n" (at 322.77 29.56 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 318.77 29.21 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL05B103KB5NNNC" (at 318.77 29.21 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C15195" (at 318.77 29.21 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "https://www.lcsc.com/product-detail/C15195.html" (at 318.77 29.21 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "C35") (unit 1))))
-		(property "MPN" "GRM1555C1H102JA01D" (at 327.66 269.24 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C76947" (at 327.66 269.24 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "https://www.lcsc.com/product-detail/C76947.html" (at 327.66 269.24 0) (hide yes) (effects (font (size 1.27 1.27))))
 	)
-	(wire (pts (xy 327.66 265.43) (xy 327.66 261.62)) (stroke (width 0) (type default)) (uuid "327505da-cd0b-4bd0-8f1f-1f6dc5249331"))
-	(label "PA_CT" (at 327.66 261.62 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "e7464735-6e9a-474e-92c3-1d9a776b9274"))
-	(wire (pts (xy 327.66 273.05) (xy 327.66 276.86)) (stroke (width 0) (type default)) (uuid "25c7d1b7-a485-4bca-94c9-845972bdb865"))
-	(symbol (lib_id "power:GND") (at 327.66 276.86 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no) (uuid "bb9abd7e-f01f-4d8b-a420-764ec0650bfa")
-		(property "Reference" "#PWR090" (at 327.66 281.86 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 327.66 280.26 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 327.66 276.86 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 327.66 276.86 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 327.66 276.86 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR090") (unit 1))))
+	(symbol (lib_id "power:+5V") (at 318.77 21.59 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "a510dd22-1b87-466d-a45e-12c1cca1f2c5")
+		(property "Reference" "#PWR0164" (at 318.77 21.59 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "+5V" (at 318.77 18.19 0) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR0164") (unit 1))))
 	)
-	(symbol (lib_id "Device:C") (at 340.36 269.24 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no) (uuid "04baf426-ff92-431c-9b16-aadbd535239f")
-		(property "Reference" "C37" (at 344.36 267.79 0)  (effects (font (size 1.27 1.27))))
-		(property "Value" "1u" (at 344.36 269.59 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 340.36 269.24 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 340.36 269.24 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Unpolarized capacitor" (at 340.36 269.24 0) (hide yes) (effects (font (size 1.27 1.27))))
+	(wire (pts (xy 318.77 21.59) (xy 318.77 25.4)) (stroke (width 0) (type default)) (uuid "4e3f4c43-b04e-42d2-b2a1-859713e55394"))
+	(symbol (lib_id "power:GND") (at 318.77 36.83 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "09bb1d2e-5f20-4c23-9bc1-18950173ce82")
+		(property "Reference" "#PWR0165" (at 318.77 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 318.77 40.23 0) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR0165") (unit 1))))
+	)
+	(wire (pts (xy 318.77 33.02) (xy 318.77 36.83)) (stroke (width 0) (type default)) (uuid "fe3b02e7-faac-4eee-b7ae-aaac9d09f003"))
+	(symbol (lib_id "Device:C") (at 330.2 29.21 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "4024cdac-f05b-48b5-a6a8-e7c042674ad3")
+		(property "Reference" "C37" (at 334.2 27.76 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "1u" (at 334.2 29.56 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 330.2 29.21 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL05A105KP5NNNC" (at 330.2 29.21 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C14445" (at 330.2 29.21 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "https://www.lcsc.com/product-detail/C14445.html" (at 330.2 29.21 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "C37") (unit 1))))
-		(property "MPN" "CL10A105KB8NNNC" (at 340.36 269.24 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C15849" (at 340.36 269.24 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "https://www.lcsc.com/product-detail/C15849.html" (at 340.36 269.24 0) (hide yes) (effects (font (size 1.27 1.27))))
 	)
-	(wire (pts (xy 340.36 265.43) (xy 340.36 261.62)) (stroke (width 0) (type default)) (uuid "90f6d020-195e-4f8c-8b9d-98a8a2feb2a3"))
-	(label "PA_5V" (at 340.36 261.62 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "37a17f08-8e2c-463e-b33d-7e83136dec87"))
-	(wire (pts (xy 340.36 273.05) (xy 340.36 276.86)) (stroke (width 0) (type default)) (uuid "2d1def4f-131f-4a02-ba48-53d1030c546d"))
-	(symbol (lib_id "power:GND") (at 340.36 276.86 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no) (uuid "de1435d4-a77a-4cb9-8dd8-b0ae52d9bc21")
-		(property "Reference" "#PWR091" (at 340.36 281.86 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 340.36 280.26 0)  (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 340.36 276.86 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 340.36 276.86 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 340.36 276.86 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR091") (unit 1))))
+	(symbol (lib_id "power:+5V") (at 330.2 21.59 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "678e5deb-6a20-4a9e-938a-13a02d1eecce")
+		(property "Reference" "#PWR0166" (at 330.2 21.59 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "+5V" (at 330.2 18.19 0) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR0166") (unit 1))))
 	)
-	(text "TX bias is off until PA_EN is asserted." (at 266.7 284.48 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "77c94986-687d-4a96-9019-94dd31deab2c"))
+	(wire (pts (xy 330.2 21.59) (xy 330.2 25.4)) (stroke (width 0) (type default)) (uuid "2da5472c-e9d4-4716-a21d-448ba0c4e29c"))
+	(symbol (lib_id "power:GND") (at 330.2 36.83 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "aeaa26a9-7385-41cb-a04f-1f916dad9634")
+		(property "Reference" "#PWR0167" (at 330.2 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 330.2 40.23 0) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec" (reference "#PWR0167") (unit 1))))
+	)
+	(wire (pts (xy 330.2 33.02) (xy 330.2 36.83)) (stroke (width 0) (type default)) (uuid "a27377f2-b2d8-481c-8bc9-a89da9af031c"))
 	(label "GAIN_U5" (at 120.65 165.1 270) (effects (font (size 1.05 1.05)) (justify right bottom)) (uuid "b65770cd-c01a-4481-abb5-826022f5e008"))
 	(label "GAIN_U9" (at 180.34 165.1 270) (effects (font (size 1.05 1.05)) (justify right bottom)) (uuid "dd86be1f-3023-4091-bd5f-d3d321de1c3b"))
 	(label "GAIN_U7" (at 213.36 106.68 270) (effects (font (size 1.05 1.05)) (justify right bottom)) (uuid "d78806ac-6a78-4f52-a8d7-7037b6183350"))

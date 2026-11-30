@@ -8,7 +8,7 @@ The KiCad 10 production schematic is `FMCW Radar.kicad_sch`, including `Coupler.
 kicad-cli sch erc --severity-all --exit-code-violations -o ERC.rpt "FMCW Radar.kicad_sch"
 ```
 
-[ERC.rpt](ERC.rpt) records **0 errors and 0 warnings**, with the existing project rules and exclusions unchanged. All 117 physical references (112 fitted, 5 DNP) have a footprint; the exported symbol pin numbers were checked against their footprint pad numbers.
+[ERC.rpt](ERC.rpt) records **0 errors and 0 warnings**, with the existing project rules and exclusions unchanged. All 115 physical references (110 fitted, 5 DNP) have a footprint; the exported symbol pin numbers were checked against their footprint pad numbers.
 
 ## Order parts
 
@@ -16,11 +16,11 @@ kicad-cli sch erc --severity-all --exit-code-violations -o ERC.rpt "FMCW Radar.k
 2. Map **LCSC Part Number** and **Quantity**, then click **Create BOM**. Verify exact matches.
 3. Select the matched lines and click **Add to Cart**. No live cart was created and no order was placed.
 
-[BOM.csv](BOM.csv) includes designators, manufacturer part numbers, links, board quantities, order minimums and multiples, unit prices at the order quantity, and line totals. The **$46.77 USD** parts subtotal was checked on **2026-11-30** for one board and 43 order lines, including required extra pieces from cut-tape minimums. It excludes shipping, tax, PCB fabrication, cables, and antennas. Recheck availability at checkout; LCSC displayed only one coupler (C509396) and two mixers (C34205268).
+[BOM.csv](BOM.csv) lists all fitted parts, including the restored Infineon BGAP2S20A (U10). The **$43.75 USD** LCSC subtotal for 42 order lines uses the **2026-11-30** price snapshot and includes cut-tape minimums. U10 has no verified LCSC SKU, price, or stock and must be sourced separately. The subtotal excludes U10, shipping, tax, PCB fabrication, cables, and antennas. Recheck availability at checkout; LCSC displayed only one coupler (C509396) and two mixers (C34205268).
 
 ## Before fabrication
 
 - The existing PCB is a draft and was not changed. It has no board outline and still has unrouted connections. Update it from the schematic, route it, and run PCB DRC before ordering boards.
-- `PA_EN` defaults off. The stocked YG602020 is a lower-output substitute for the originally drawn PA; the old transmit-power estimate does not apply. Confirm RF output, LO drive, matching, harmonics, and tuning range on the prototype. Calibrate the sweep and set firmware limits to the band authorized for the intended use.
+- `PA_EN` defaults off. The BGAP2S20A requires both 5 V supply pins to be powered before enabling it, and `PA_EN` must go low before removing 5 V. Confirm sequencing on the prototype, including unexpected supply loss. Verify RF performance and set firmware sweep limits to the authorized band.
 - Firmware must configure PB8/PB9 for I²C, select one TCA9546A channel at a time (U7, U5, U9 on channels 0–2), program the CAT5171s at 7-bit address `0x2C`, and calibrate DAC2 for baseband offset. Verify 8 MHz crystal startup/load and ADC settling.
 - The separate filter simulation and its TLV9062 model were left intact. They do not validate GS8626-SR behavior in the production schematic.
