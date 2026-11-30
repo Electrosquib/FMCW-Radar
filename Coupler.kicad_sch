@@ -4,10 +4,286 @@
 	(generator_version "10.0")
 	(uuid "9f130c7b-815f-4847-8384-bc53e6101cb9")
 	(paper "A4")
-	(lib_symbols)
+	(lib_symbols
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Symbols:DC2337J5010AHF"
+			(pin_names (offset 0.508))
+			(in_bom yes) (on_board yes)
+			(property "Reference" "U" (at 0 8.08 0)  (effects (font (size 1.27 1.27))))
+			(property "Value" "DC2337J5010AHF" (at 0 6.58 0)  (effects (font (size 1.27 1.27))))
+			(property "Footprint" "FMCW_Radar:DC2337J5010AHF" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C509396.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "Description" "2.3-3.7 GHz 10 dB RF directional coupler" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+			(symbol "DC2337J5010AHF_0_1"
+				(rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+			)
+			(symbol "DC2337J5010AHF_1_1"
+				(pin passive line (at -10.16 0 0) (length 2.54) (name "INPUT" (effects (font (size 1 1)))) (number "6" (effects (font (size 1 1)))))
+				(pin passive line (at 10.16 0 180) (length 2.54) (name "DIRECT" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))
+				(pin passive line (at 10.16 -2.54 180) (length 2.54) (name "COUPLED" (effects (font (size 1 1)))) (number "5" (effects (font (size 1 1)))))
+				(pin passive line (at -10.16 -2.54 0) (length 2.54) (name "ISO" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))
+				(pin passive line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1)))))
+				(pin passive line (at 2.54 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1 1)))) (number "4" (effects (font (size 1 1)))))
+			)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
 	(hierarchical_label "IN"
 		(shape input)
-		(at 147.32 82.55 0)
+		(at 63.5 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17,25 +293,70 @@
 		(uuid "2d5597d3-1b8a-4237-b7e9-e9e56b489bb2")
 	)
 	(hierarchical_label "OUT"
-		(shape input)
-		(at 147.32 82.55 0)
+		(shape output)
+		(at 116.84 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "7be07391-4638-498e-b9c4-7f4ad0b218b4")
 	)
 	(hierarchical_label "INC"
-		(shape input)
-		(at 147.32 82.55 0)
+		(shape output)
+		(at 116.84 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "e8a6b619-1f7f-4e73-af9c-550c593cd5cd")
 	)
+	(symbol (lib_id "Symbols:DC2337J5010AHF") (at 88.9 76.2 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "d793dbaf-8928-4954-ba05-6f330cffc5e8")
+		(property "Reference" "U15" (at 88.9 65.7 0)  (effects (font (size 1.27 1.27))))
+		(property "Value" "DC2337J5010AHF" (at 88.9 67.4 0)  (effects (font (size 1.27 1.27))))
+		(property "Footprint" "FMCW_Radar:DC2337J5010AHF" (at 88.9 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C509396.pdf" (at 88.9 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "2.3-3.7 GHz 10 dB RF directional coupler" (at 88.9 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec/cab14ec9-7c07-4cf8-b024-a8beb8ecd765" (reference "U15") (unit 1))))
+		(property "MPN" "DC2337J5010AHF" (at 88.9 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C509396" (at 88.9 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "https://www.lcsc.com/product-detail/C509396.html" (at 88.9 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
+	)
+	(wire (pts (xy 63.5 76.2) (xy 78.74 76.2)) (stroke (width 0) (type default)) (uuid "ef8ac78a-921b-4e14-ab89-e698e6ba3652"))
+	(wire (pts (xy 99.06 76.2) (xy 116.84 76.2)) (stroke (width 0) (type default)) (uuid "0b1a91ff-1ac2-47ed-8da0-d96cce7c8fcf"))
+	(wire (pts (xy 99.06 78.74) (xy 116.84 78.74)) (stroke (width 0) (type default)) (uuid "2ccb1446-c5d6-4c6c-acc6-8b6c478fd8e9"))
+	(wire (pts (xy 78.74 78.74) (xy 71.12 78.74)) (stroke (width 0) (type default)) (uuid "fbceb261-5616-4e2b-b0ed-9d08da8f425a"))
+	(wire (pts (xy 71.12 78.74) (xy 71.12 85.09)) (stroke (width 0) (type default)) (uuid "96986082-0ada-4e48-ba5f-264d0c2588a5"))
+	(symbol (lib_id "Device:R") (at 71.12 88.9 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "99312a42-3ea3-4a75-9a12-acf3afabcbb7")
+		(property "Reference" "R23" (at 75.12 87.45 0)  (effects (font (size 1.27 1.27))))
+		(property "Value" "49.9" (at 75.12 89.25 0)  (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 71.12 88.9 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 71.12 88.9 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Resistor" (at 71.12 88.9 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec/cab14ec9-7c07-4cf8-b024-a8beb8ecd765" (reference "R23") (unit 1))))
+		(property "MPN" "0603WAF499JT5E" (at 71.12 88.9 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C23185" (at 71.12 88.9 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "https://www.lcsc.com/product-detail/C23185.html" (at 71.12 88.9 0) (hide yes) (effects (font (size 1.27 1.27))))
+	)
+	(wire (pts (xy 71.12 92.71) (xy 71.12 96.52)) (stroke (width 0) (type default)) (uuid "573183f5-4a30-4f1c-a4f6-572e05b57417"))
+	(wire (pts (xy 71.12 96.52) (xy 88.9 96.52)) (stroke (width 0) (type default)) (uuid "2cdeb548-287b-4b06-ae24-3a3a3a722128"))
+	(wire (pts (xy 88.9 96.52) (xy 91.44 96.52)) (stroke (width 0) (type default)) (uuid "579f6326-9c8f-48d1-94c5-de8577189829"))
+	(wire (pts (xy 88.9 83.82) (xy 88.9 96.52)) (stroke (width 0) (type default)) (uuid "035a78b3-bc4a-4b93-ad10-836d7592bd0e"))
+	(wire (pts (xy 91.44 83.82) (xy 91.44 96.52)) (stroke (width 0) (type default)) (uuid "48786c58-9129-478e-ba35-29e931495662"))
+	(junction (at 88.9 96.52) (diameter 0) (color 0 0 0 0) (uuid "c8e8571e-0a14-46d2-9211-ac30c2f5928f"))
+	(symbol (lib_id "power:GND") (at 88.9 96.52 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "49dac5d1-b2d5-45f6-b8e1-43d6eeb1dcf7")
+		(property "Reference" "#PWR092" (at 88.9 101.52 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 88.9 99.92 0)  (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 88.9 96.52 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 88.9 96.52 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 88.9 96.52 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(instances (project "FMCW Radar" (path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec/cab14ec9-7c07-4cf8-b024-a8beb8ecd765" (reference "#PWR092") (unit 1))))
+	)
+	(text "Through (INC) drives the mixer LO; coupled (OUT) feeds the TX stage." (at 65 110 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1f669875-a76c-4be5-97d8-f19b765d6e85"))
 )

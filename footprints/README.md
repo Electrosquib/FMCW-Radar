@@ -24,6 +24,14 @@ The 0.9 mm vertical gap yields corner Y centers +/-3.0 mm.
 The 0.5 mm offset yields end-pad Y centers +/-4.05 mm.
 Courtyard clearance is 0.25 mm beyond the body and lands.
 
-Assign the library ID above to the schematic symbol in KiCad.
-The existing VCO97S8 symbol lacks ground pin 4; add it and connect
-it to GND before updating the PCB. The symbol was not modified.
+The schematic uses the same land pattern for the Innotion YSGM233008,
+verified against [its datasheet, page 4](https://www.lcsc.com/datasheet/C52043363.pdf).
+All ground pads, including pad 4, are represented and connected.
+
+## Other project footprints
+
+| Library ID | Source |
+|---|---|
+| `FMCW_Radar:DC2337J5010AHF` | [Anaren mounting footprint and configuration 1](https://www.lcsc.com/datasheet/C509396.pdf). Add ground vias at pads 3 and 4 in layout. |
+| `FMCW_Radar:Mini-Circuits_DZ885` | [MCA1-42+ datasheet, page 1](https://www.lcsc.com/datasheet/C34205268.pdf). Route the ground pads and 50 Ω traces per the reference layout. |
+| `FMCW_Radar:SKY67183-396LF` | [Skyworks Figure 35](https://www.lcsc.com/datasheet/C1870735.pdf). Pad 9 is ground; the two unnumbered shapes are paste openings. |
