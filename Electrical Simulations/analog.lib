@@ -1,0 +1,28 @@
+* Datasheet-informed behavioral models, not manufacturer macromodels.
+* GS8626: typical 20 MHz GBW with assumed output resistance/headroom.
+* ponytail: linear dominant pole and rail clamp, no slew/current limit or overdrive recovery.
+.subckt GS8626 plus minus out vp
+.param aol=100k gbw=20Meg cp=10p headroom=20m
+Gm 0 pole plus minus {2*3.141592654*gbw*cp}
+Rdom pole 0 {aol/(2*3.141592654*gbw*cp)}
+Cdom pole 0 {cp}
+Bclip drive 0 V={min(max(headroom,V(vp)/2+V(pole)),max(headroom,V(vp)-headroom))}
+Rout drive out 15
+.ends GS8626
+
+* CAT5171: code 0 at B; W and B are strapped in the production circuit.
+.subckt CAT5171 a b w params: code=128 rab=50k rw=50
+Ra a tap {max(1m,rab*(256-code)/256)}
+Rb tap b {max(1m,rab*code/256)}
+Rw tap w {rw}
+Ca a 0 45p
+Cb b 0 45p
+Cw w 0 60p
+.ends CAT5171
+
+* AP2112K with EN tied to IN, as drawn. Output impedance and dropout are estimates.
+* ponytail: no loop dynamics, PSRR, reverse current or startup timing; use a vendor model to sign off rails.
+.subckt AP2112 vin out params: nominal=3.3 rdyn=0.15 drop=0.25
+Breg vin drive V={V(vin)-max(0,min(nominal,V(vin)-drop))}
+Rout drive out {rdyn}
+.ends AP2112

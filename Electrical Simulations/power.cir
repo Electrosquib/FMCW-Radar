@@ -1,0 +1,80 @@
+FMCW J3 power, AP2112 rails, YG602020 load switch and SKY67183 DC bias
+.include analog.lib
+.param rsource=0.10 c35=1n pa_iq=72m lna_iq=56m lna_ctrl_i=1m
+.param trise={2.54m*(c35/1n)} tdelay=690u
+Vj3 jack 0 PWL(0 0 100u 5 5m 5 5.05m 4.2 5.5m 4.2 5.55m 5 11m 5)
+Rsource jack v5 {rsource}
+R22 pa_en 0 10k
+Vgpio gpio 0 PWL(0 0 1m 0 1.0001m 3.3 8m 3.3 8.0001m 0 11m 0)
+Rgpio gpio pa_en 30
+
+* Input bypass groups: U1/2/3/4/5/6/7/8/9/12/13 and J3.
+C3_23_26_27 v5 0 40u
+C6_24_25_28_57 v5 0 500n
+C52_58 v5 0 2u
+Rvco_load v5 0 {5/18m}
+Ropamp_load v5 0 {5/(6*2.2m)}
+
+XU1 v5 v33 AP2112 nominal=3.3
+XU2 v5 v25 AP2112 nominal=2.5
+* U14 digital and VDDA/VREF+ are tied to the same 3.3 V net.
+C1 v33 0 4.7u
+C2_8 v33 0 2u
+C4_7_9_10_11_13_14_55 v33 0 800n
+C5 v33 0 10n
+C12 v33 0 10u
+R33load v33 0 165
+I33step v33 0 PULSE(0 20m 6m 100n 100n 500u 20m)
+C34 v25 mixer_if 1u
+R37 mixer_if 0 49.9
+C38 v25 0 100n
+C39 v25 0 10u
+C53 v25 0 1u
+R18 v25 0 10k
+
+* U12: total nominal load split into RF drain (L1) and controller (R20).
+* Actual controller current is not specified separately; sweep lna_ctrl_i if available.
+R20 v5 lna_vdd 100
+Rlna_ctrl lna_vdd 0 {4.9/lna_ctrl_i}
+L1 v5 lna_drain 5.6n
+Rlna_drain lna_drain 0 {5/(lna_iq-lna_ctrl_i)}
+R19 lna_rset 0 8.2k
+Blna_set lna_rset 0 V={0.2*V(lna_vdd)}
+
+* U13 CT timing derived from C35=1 nF datasheet 5 V rise/delay; QOD tied to VOUT.
+* ponytail: first-order ramp and pulldown; no reverse-current or UVLO model.
+Bct 0 pa_ct I={V(pa_en)>1 ? 0.8*c35/trise : -V(pa_ct)*c35/100n}
+C35 pa_ct 0 {c35}
+Bswitch sw_on 0 V={V(pa_en)>1 && V(pa_ct)>0.8*tdelay/trise ? 1 : 0}
+Bdrop v5 src_pa V={V(v5)*(1-max(0,min(1,V(pa_ct)-0.8*tdelay/trise)))}
+Smain src_pa pa_5v sw_on 0 MAIN
+Bqod discharge 0 V={V(pa_en)<1 && V(v5)>1 ? 1 : 0}
+Sqod pa_5v 0 discharge 0 QOD
+.model MAIN SW(Ron=0.052 Roff=1e9 Vt=0.5 Vh=0)
+.model QOD SW(Ron=25 Roff=1e9 Vt=0.5 Vh=0)
+C32 pa_5v 0 1u
+C33 pa_5v 0 100p
+C37 pa_5v 0 1u
+L2 pa_5v pa_out_bias 22n
+Rpa_load pa_out_bias 0 {5/pa_iq}
+
+.control
+tran 1u 10m 0 1u
+let src_ma = -i(vj3)*1000
+meas tran supply_off_ma find src_ma at=500u
+meas tran supply_on_ma find src_ma at=4.9m
+meas tran pa_on_v find v(pa_out_bias) at=4.9m
+meas tran lna_vdd_v find v(lna_vdd) at=4.9m
+meas tran lna_drain_v find v(lna_drain) at=4.9m
+meas tran pa_off_before_v find v(pa_5v) at=500u
+meas tran pa_rise_s trig v(pa_5v) val=0.5 rise=1 targ v(pa_5v) val=4.5 rise=1
+meas tran pa_fall_s trig v(pa_5v) val=4.5 fall=1 td=8m targ v(pa_5v) val=0.5 fall=1 td=8m
+meas tran pa_dip_v min v(pa_5v) from=5m to=5.55m
+meas tran v33_min_v min v(v33) from=4m to=7m
+meas tran v25_min_v min v(v25) from=4m to=7m
+if pa_off_before_v > 0.05 | pa_on_v < 4.9 | pa_rise_s < 2m | pa_rise_s > 3m | pa_fall_s > 200u
+  quit 1
+end
+quit
+.endc
+.end

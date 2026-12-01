@@ -36,3 +36,13 @@ All ground pads, including pad 4, are represented and connected.
 | `FMCW_Radar:DC2337J5010AHF` | [Anaren mounting footprint and configuration 1](https://www.lcsc.com/datasheet/C509396.pdf). Add ground vias at pads 3 and 4 in layout. |
 | `FMCW_Radar:Mini-Circuits_DZ885` | [MCA1-42+ datasheet, page 1](https://www.lcsc.com/datasheet/C34205268.pdf). Route the ground pads and 50 Ω traces per the reference layout. |
 | `FMCW_Radar:SKY67183-396LF` | [Skyworks Figure 35](https://www.lcsc.com/datasheet/C1870735.pdf). Pad 9 is ground; the two unnumbered shapes are paste openings. |
+
+## Board outlines
+
+| Footprint | Board size | Mounting |
+|---|---|---|
+| `FMCW_Radar:BoardOutline_30.5x30.5_M3` | 40 × 40 mm | Four holes on a 30.5 × 30.5 mm square |
+| `FMCW_Radar:BoardOutline_2x3_30.5mm_M3` | 70.5 × 40 mm | Six holes on a 30.5 mm grid, two rows by three columns (61 × 30.5 mm across the outer hole centers) |
+| `FMCW_Radar:BoardOutline_Dual_30.5x30.5_M3` | 80 × 40 mm | Eight holes: two 30.5 × 30.5 mm squares, 40 mm center-to-center (9.5 mm between the inner columns) |
+
+All have Ø3.2 mm non-plated M3 clearance holes, 3 × 3 mm corner chamfers, and a centered origin. Place **one** outline in PCB Editor: its `Edge.Cuts` lines are the actual board perimeter.

@@ -1,0 +1,33 @@
+FMCW STM32 HSE passive load and critical transconductance screen
+* Y1 specified at 8 MHz with 20 pF load. ESR and motional capacitance need verification.
+.param fload=8Meg cl_spec=20p cm=10f c0=3p rm=200 cpin=5p cext=20p
+.param cl={(cext+cpin)/2}
+.param lm={(1+cm/(c0+cl_spec))/((2*3.141592654*fload)^2*cm)}
+.param gmcrit={4*rm*(2*3.141592654*fload)^2*(c0+cl)^2}
+Iprobe hse_out hse_in DC 0 AC 1
+Rdc hse_out 0 1Gig
+Rfb hse_in hse_out 200k
+C15 hse_in 0 {cext}
+C16 hse_out 0 {cext}
+Cpin_in hse_in 0 {cpin}
+Cpin_out hse_out 0 {cpin}
+Cy0 hse_in hse_out {c0}
+Ry hse_in mot_r {rm}
+Ly mot_r mot_l {lm}
+Cy mot_l hse_out {cm}
+Bload load_pf 0 V={cl*1e12}
+Bcrit crit_ms 0 V={gmcrit*1000}
+
+.control
+op
+print v(load_pf) v(crit_ms)
+ac lin 4001 7.99Meg 8.01Meg
+let z_db = db(v(hse_in)-v(hse_out))
+meas ac z_peak_db max z_db from=8Meg to=8.01Meg
+meas ac loaded_peak_hz max_at z_db from=8Meg to=8.01Meg
+if loaded_peak_hz < 8Meg | loaded_peak_hz > 8.005Meg
+  quit 1
+end
+quit
+.endc
+.end
