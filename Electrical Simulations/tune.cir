@@ -1,0 +1,45 @@
+FMCW DAC1 reconstruction and YSGM233008 tuning
+.include analog.lib
+* U14 DAC1: enabled buffered output represented by an ideal voltage source.
+Vdac1 dac1 0 DC 0.8 AC 1 PWL(0 0.3 10u 0.3 110u 1.0 120u 1.0 120.01u 0.3 150u 0.3)
+V5 v5 0 5
+R2 dac1 d1 1k
+C17 d1 0 1n
+R4 d1 d2 1k
+C19 d2 0 1n
+R7 d2 u6ap 1k
+C21 u6ap 0 1n
+XU6A u6ap u6am vco_ctl v5 GS8626
+R11 vco_ctl u6am 5.1k
+R12 u6am 0 10k
+* Approximate worst-case DC tuning-port loading at 5 V. Tuning capacitance is assumed.
+Rvt vco_ctl 0 500k
+Cvt vco_ctl 0 10p
+* ponytail: 25 C linear endpoint interpolation; replace with measured VT-to-frequency curve.
+Bfreq freq_mhz 0 V={2360+122*V(vco_ctl)}
+
+.control
+dc Vdac1 0 3.302 0.002
+meas dc vt_min find v(vco_ctl) at=0
+meas dc vt_max find v(vco_ctl) at=3.3
+meas dc dac_at_2450 find v(dac1) when v(freq_mhz)=2450
+ac dec 120 100 10Meg
+let tune_db = vdb(vco_ctl)
+meas ac tune_dc_db find tune_db at=100
+let edge = tune_dc_db - 3
+meas ac tune_bw when tune_db=$&edge fall=1
+meas ac tune_1mhz_db find tune_db at=1Meg
+tran 20n 150u 0 20n
+meas tran ramp_start_mhz find v(freq_mhz) at=10u
+meas tran ramp_end_mhz find v(freq_mhz) at=110u
+meas tran held_mhz find v(freq_mhz) at=120u
+meas tran ramp_half_time when v(dac1)=0.65 rise=1
+meas tran tune_half_time when v(vco_ctl)=0.9815 rise=1
+let ramp_lag_us = (tune_half_time-ramp_half_time)*1e6
+print ramp_lag_us
+if ramp_lag_us < 5 | ramp_lag_us > 7
+  quit 1
+end
+quit
+.endc
+.end
