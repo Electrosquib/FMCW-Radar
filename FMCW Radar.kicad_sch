@@ -5054,6 +5054,16 @@
 		)
 		(uuid "80fb2b35-386a-4222-a6d7-4a149c71ff21")
 	)
+	(text "+34.8dB"
+		(exclude_from_sim no)
+		(at 298.196 61.468 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8976ab54-c974-4b6c-a9e7-ad789bec28a9")
+	)
 	(text "VCO97S8-2300-2900K"
 		(exclude_from_sim no)
 		(at 200.152 47.244 0)
