@@ -1,0 +1,125 @@
+FMCW mixer difference-frequency equivalent, IF gain, DAC2 trim and ADC
+.include analog.lib
+.param code7=128 code5=128 code9=128 dac_bias=2.499667 probe_mode=0
+.param loss_db=6.1 adc_cap=5p rail_r=0.15
+V5 v5 0 5
+XU2 v5 v25 AP2112 nominal=2.5 rdyn={rail_r}
+C38 v25 0 100n
+C39 v25 0 10u
+C53 v25 0 1u
+R18 v25 0 10k
+Vdac2 dac2 0 {dac_bias}
+* RF tone referred to the matched mixer RF port, represented at the difference frequency.
+* ponytail: ideal LO at +7 dBm and fixed conversion loss; use measured conversion for LO drive, leakage or blockers.
+Vbeat rf_beat 0 DC 0 AC 1 SIN(0 100u 10k 50u)
+Eu11 if_src 0 rf_beat 0 {2*10^(-loss_db/20)*(1-probe_mode)}
+Rmixer if_src mixer_if 50
+R37 mixer_if 0 49.9
+C34 v25 mixer_if 1u
+* Zero volts in the as-wired case; series injection tests the gain stages independently.
+Vprobe test 0 DC 0 AC 1 SIN(0 1m 10k 50u)
+Eprobe u3ap filter_fb test 0 {probe_mode}
+XU3A u3ap gain_u7 if_gain1 v5 GS8626
+XU7 if_gain1 gain_u7 gain_u7 CAT5171 code={code7}
+R14 v25 gain_u7 1k
+
+* U6B unity-gain Sallen-Key filters the 2V5 reference into U3A+; not in the IF signal path.
+R16 v25 filter_rc 1k
+R15 filter_rc u6bp 1k
+C29 filter_fb filter_rc 1n
+C56 filter_fb filter_rc 100p
+C30 u6bp 0 560p
+XU6B u6bp filter_fb filter_fb v5 GS8626
+
+R3 dac2 d1 470
+C18 d1 0 1n
+R5 d1 d2 470
+C20 d2 0 1n
+R8 d2 d3 470
+C22 d3 0 1n
+R9 d3 u3bm 10k
+R10 if_gain1 u3bm 10k
+R1 shifter u3bm 10k
+XU3B v25 u3bm shifter v5 GS8626
+
+XU4A shifter gain_u5 gain2 v5 GS8626
+XU5 gain2 gain_u5 gain_u5 CAT5171 code={code5}
+R6 v25 gain_u5 1k
+XU4B gain2 gain_u9 bb v5 GS8626
+XU9 bb gain_u9 gain_u9 CAT5171 code={code9}
+R13 v25 gain_u9 1k
+R25 bb adc_bb 5.1k
+R26 adc_bb 0 8.2k
+C54 adc_bb 0 100p
+
+* One ADC acquisition from a hold capacitor precharged to 0 V for a midscale input.
+Vsample sample 0 PULSE(0 1 2u 1n 1n 2.5u 1m)
+Bpre pre 0 V={1-V(sample)}
+Spre hold 0 pre 0 ADCRESET
+Sadc adc_bb hold sample 0 ADCSW
+.model ADCRESET SW(Ron=1 Roff=1e12 Vt=0.5 Vh=0)
+.model ADCSW SW(Ron=1k Roff=1e12 Vt=0.5 Vh=0)
+Chold hold 0 {adc_cap}
+Berr settle_err 0 V={abs(V(hold)-V(bb)*8.2/13.3)}
+
+.control
+op
+print v(if_gain1) v(bb) v(adc_bb)
+alter Vdac2 0
+op
+let dac2_zero = v(adc_bb)
+print dac2_zero
+dc Vdac2 2.498 2.501 0.00001
+meas dc dac2_reset_center find v(dac2) when v(adc_bb)=1.65 cross=1
+meas dc dac2_reset_at_155 find v(dac2) when v(adc_bb)=1.55 cross=1
+meas dc dac2_reset_at_175 find v(dac2) when v(adc_bb)=1.75 cross=1
+alter Vdac2 $&dac2_reset_center
+ac dec 160 1 10Meg
+let adc_db = vdb(adc_bb)
+meas ac as_wired_rf_to_adc_10k_db find adc_db at=10k
+meas ac mixer_if_10k_db find vdb(mixer_if) at=10k
+meas ac rail_feed_10k_db find vdb(v25) at=10k
+tran 25n 500u 0 25n
+meas tran as_wired_adc_10k_vpp pp v(adc_bb) from=200u to=500u
+if as_wired_adc_10k_vpp < 0.0002 | as_wired_adc_10k_vpp > 0.0006
+  quit 1
+end
+alterparam rail_r=1u
+reset
+ac dec 80 1k 100k
+meas ac stiff_rail_rf_to_adc_10k_db find vdb(adc_bb) at=10k
+if stiff_rail_rf_to_adc_10k_db > -80
+  quit 1
+end
+
+* Diagnostic: reduce the three gains and inject directly ahead of U3A (no board modification).
+alterparam rail_r=0.15
+alterparam code7=240
+alterparam code5=240
+alterparam code9=240
+alterparam probe_mode=1
+reset
+dc Vdac2 2.48 2.50 0.0001
+meas dc dac2_probe_center find v(dac2) when v(adc_bb)=1.65 cross=1
+alter Vdac2 $&dac2_probe_center
+ac dec 160 10 10Meg
+let probe_db = vdb(adc_bb)
+meas ac probe_1k_db find probe_db at=1k
+meas ac probe_10k_db find probe_db at=10k
+meas ac probe_100k_db find probe_db at=100k
+let edge = probe_1k_db - 3
+meas ac probe_bw_hz when probe_db=$&edge fall=1
+if probe_10k_db < 30 | probe_10k_db > 36
+  quit 1
+end
+tran 25n 500u 0 25n
+meas tran adc_settle_s trig v(sample) val=0.5 rise=1 targ v(settle_err) val=0.000402832 fall=1
+meas tran adc_err_end_v find v(settle_err) at=4.49u
+meas tran probe_adc_10k_vpp pp v(adc_bb) from=200u to=500u
+meas tran probe_adc_10k_avg_v avg v(adc_bb) from=200u to=500u
+if probe_adc_10k_vpp < 0.05 | probe_adc_10k_vpp > 0.15 | adc_err_end_v > 0.000402832
+  quit 1
+end
+quit
+.endc
+.end

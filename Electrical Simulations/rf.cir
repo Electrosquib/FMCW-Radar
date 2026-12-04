@@ -1,0 +1,78 @@
+FMCW nominal 50-ohm RF AC: VCO split, transmit gain block and receive matching
+.param pvco_dbm=8 coupling_db=10.5 excess_db=0.15 directivity_db=25.2
+.param sample={10^(-coupling_db/20)} iso={10^(-(coupling_db+directivity_db)/20)}
+.param through={sqrt(10^(-excess_db/10)-sample*sample-iso*iso)}
+.param pa_gain_db=15.4 lna_gain_db=21.4
+* Sources of 2 V AC into matched 50 ohms give a 1 V matched reference.
+* U8 carrier and J2 test stimulus independent; ports are matched nominal surrogates.
+Vvco gen 0 DC 0 AC 2
+Rvco gen coupler_in 50
+Vrx rxgen 0 DC 0 AC 2
+Rrx rxgen rx 50
+
+* U15 configuration 1: pins 6 IN, 1 direct to mixer LO, 5 coupled to PA, 2 isolated.
+* ponytail: forward coefficients only; use mounted S-parameters for phase, reverse coupling and return loss.
+Rcp_in coupler_in 0 50
+Ecp_lo lo_src 0 coupler_in 0 {2*through}
+Rcp_lo lo_src mixer_lo 50
+Ecp_sample tap_src 0 coupler_in 0 {2*sample}
+Rcp_sample tap_src tx_sample 50
+Ecp_iso iso_src 0 coupler_in 0 {2*iso}
+Rcp_iso iso_src isolated 50
+R23 isolated 0 49.9
+Ru11_lo mixer_lo 0 50
+
+* U10 YG602020; 15.4 dB typical at 2.45 GHz, modeled flat here.
+C31 tx_sample pa_in 100p
+Rpa_in pa_in 0 50
+Epa pa_src pa_5v pa_in 0 {2*10^(pa_gain_db/20)}
+Rpa_out pa_src pa_out_bias 50
+L2 pa_5v pa_out_bias 22n
+Rpa_bias pa_5v 0 10m
+C32 pa_5v 0 1u
+C33 pa_5v 0 100p
+C37 pa_5v 0 1u
+C36 pa_out_bias tx 100p
+Rj1 tx 0 50
+
+* U12 reference-style matching with 50-ohm device ports; indicative, not a measured match.
+C49 rx rx_match 5p
+C48 rx_match 0 0.4p
+L4 rx_match lna_in 2.7n
+L3 lna_in lna_vbias 22n
+C46 lna_vbias 0 10p
+Rbias_return lna_vbias 0 1Meg
+Rlna_in lna_in 0 50
+Elna lna_src 0 lna_in 0 {2*10^(lna_gain_db/20)}
+Rlna_out lna_src lna_out 50
+L1 lna_out 0 5.6n
+C43 lna_out out_match 22p
+L5 out_match out_shunt 3.3n
+C41 out_shunt 0 4.7u
+Rdc_out out_shunt 0 1Meg
+C45 out_match mixer_rf 1.8p
+Ru11_rf mixer_rf 0 50
+* C42, C50, L6, R21 and J5 are DNP. DC bias is in power.cir; IF conversion is in baseband.cir.
+
+.control
+ac lin 601 2.3G 2.9G
+let lo_dbm = 8 + vdb(mixer_lo)
+let pa_in_dbm = 8 + vdb(pa_in)
+let tx_dbm = 8 + vdb(tx)
+let iso_db = vdb(isolated)
+let rx_path_db = vdb(mixer_rf)
+let rx_rtn_db = -20*log10(mag(v(rx)-1))
+meas ac mixer_lo_2450_dbm find lo_dbm at=2.45G
+meas ac pa_in_2450_dbm find pa_in_dbm at=2.45G
+meas ac tx_2450_dbm find tx_dbm at=2.45G
+meas ac iso_2450_db find iso_db at=2.45G
+meas ac rx_2450_db find rx_path_db at=2.45G
+meas ac rx_model_rl_2450_db find rx_rtn_db at=2.45G
+meas ac rx_2400_db find rx_path_db at=2.4G
+meas ac rx_2500_db find rx_path_db at=2.5G
+if mixer_lo_2450_dbm < 7 | mixer_lo_2450_dbm > 8 | pa_in_2450_dbm > -1
+  quit 1
+end
+quit
+.endc
+.end
