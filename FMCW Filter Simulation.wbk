@@ -18,21 +18,34 @@
         "right": 70,
         "top": 30
       },
-      "measurements": [],
+      "measurements": [
+        {
+          "expr": "AVG vdb(/MIXER_LO)",
+          "format": "3~dB"
+        },
+        {
+          "expr": "AVG vdb(/TX_OUT)",
+          "format": "3~dB"
+        },
+        {
+          "expr": "AVG vdb(/TX_OUT) + 13.0103",
+          "format": "3~dB"
+        },
+        {
+          "expr": "AVG vdb(/MIXER_LO) + 13.0103",
+          "format": "3~dB"
+        }
+      ],
       "showGrid": true,
       "traces": [
         {
-          "color": "rgb(77, 175, 74)",
-          "cursor1": {
-            "position": 160.1195808042983,
-            "x_format": "3~s",
-            "y_format": "3~V"
-          },
-          "cursorD": {
-            "x_format": "3~s",
-            "y_format": "3~V"
-          },
-          "signal": "V(/VCO_CTL) (gain)",
+          "color": "rgb(228, 26, 28)",
+          "signal": "V(/MIXER_LO) (gain)",
+          "trace_type": 521
+        },
+        {
+          "color": "rgb(55, 126, 184)",
+          "signal": "V(/TX_OUT) (gain)",
           "trace_type": 521
         }
       ]
