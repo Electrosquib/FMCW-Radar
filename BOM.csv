@@ -1,50 +1,70 @@
 References,Value,Manufacturer,MPN,LCSC Part Number,Description,KiCad Footprint,Fitted Qty (1 board),Minimum Order,Order Multiple,Order Qty,Stock at Check,Unit Price USD,Line Total USD,Purchase URL,Status
-C1,4.7u,Samsung Electro-Mechanics,CL21A475KAQNNNE,C1779,CAP CER 4.7uF 25V X5R 0805,Capacitor_SMD:C_0805_2012Metric,1,20,20,20,811460,0.0223,0.45,https://www.lcsc.com/product-detail/C1779.html,Fitted
-C2 C8 C34 C52 C53 C58,1u,Samsung Electro-Mechanics,CL10A105KB8NNNC,C15849,CAP CER 1uF 50V X5R 0603,Capacitor_SMD:C_0603_1608Metric,6,50,50,50,2840300,0.0137,0.69,https://www.lcsc.com/product-detail/C15849.html,Fitted
-C3 C12 C23 C26 C27 C39,10u,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,CAP CER 10uF 25V X5R 0805,Capacitor_SMD:C_0805_2012Metric,6,20,20,20,1925460,0.0307,0.61,https://www.lcsc.com/product-detail/C15850.html,Fitted
-C32 C37,1u,Samsung Electro-Mechanics,CL05A105KP5NNNC,C14445,CAP CER 1uF 10V X5R 0402,Capacitor_SMD:C_0402_1005Metric,2,50,50,50,7246250,0.0028,0.14,https://www.lcsc.com/product-detail/C14445.html,Fitted
-C4 C6 C7 C9 C10 C11 C13 C14 C24 C25 C28 C38 C55 C57,100n,Samsung Electro-Mechanics,CL05B104KO5NNNC,C1525,CAP CER 100nF 16V X7R 0402,Capacitor_SMD:C_0402_1005Metric,14,100,100,100,51100,0.0049,0.49,https://www.lcsc.com/product-detail/C1525.html,Fitted
-C42,100n,Samsung Electro-Mechanics,CL05B104KO5NNNC,C1525,CAP CER 100nF 16V X7R 0402,Capacitor_SMD:C_0402_1005Metric,0,100,100,0,51100,,,https://www.lcsc.com/product-detail/C1525.html,DNP
-C5 C33 C35,10n,Samsung Electro-Mechanics,CL05B103KB5NNNC,C15195,CAP CER 10nF 50V X7R 0402,Capacitor_SMD:C_0402_1005Metric,3,100,100,100,5900,0.005,0.50,https://www.lcsc.com/product-detail/C15195.html,Fitted
-C15 C16,20p,FH,0402CG200J500NT,C1554,CAP CER 20pF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,2,100,100,100,82300,0.0021,0.21,https://www.lcsc.com/product-detail/C1554.html,Fitted
-C17 C18 C19 C20 C21 C22 C29,1n,muRata,GRM1555C1H102JA01D,C76947,CAP CER 1nF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,7,100,100,100,319300,0.0068,0.68,https://www.lcsc.com/product-detail/C76947.html,Fitted
-C30,560p,YAGEO,CC0603JRNPO9BN561,C107054,CAP CER 560pF 50V NP0 0603,Capacitor_SMD:C_0603_1608Metric,1,100,100,100,244900,0.0064,0.64,https://www.lcsc.com/product-detail/C107054.html,Fitted
-C31 C36 C54 C56,100p,muRata,GRM1555C1H101JA01D,C77177,CAP CER 100pF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,4,50,50,50,654250,0.0063,0.32,https://www.lcsc.com/product-detail/C77177.html,Fitted
-C41,4.7u,muRata,GRM155C80J475MEAAD,C464981,CAP CER 4.7uF 6.3V X6S 0402,Capacitor_SMD:C_0402_1005Metric,1,20,20,20,18840,0.041,0.82,https://www.lcsc.com/product-detail/C464981.html,Fitted
-C43,22p,muRata,GRM1555C1H220JA01D,C76960,CAP CER 22pF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,1,100,100,100,205300,0.0052,0.52,https://www.lcsc.com/product-detail/C76960.html,Fitted
-C45,1.8p,FH,0402CG1R8C500NT,C1553,CAP CER 1.8pF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,1,100,100,100,118200,0.0027,0.27,https://www.lcsc.com/product-detail/C1553.html,Fitted
-C50,1.8p,FH,0402CG1R8C500NT,C1553,CAP CER 1.8pF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,0,100,100,0,118200,,,https://www.lcsc.com/product-detail/C1553.html,DNP
-C46,10p,muRata,GRM1555C1H100JA01D,C76946,CAP CER 10pF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,1,100,100,100,296800,0.0077,0.77,https://www.lcsc.com/product-detail/C76946.html,Fitted
-C48,.4p,muRata,GJM1555C1HR40WB01D,C88900,CAP CER 0.4pF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,1,10,10,10,9830,0.0826,0.83,https://www.lcsc.com/product-detail/C88900.html,Fitted
-C49,5p,muRata,GJM1555C1H5R0BB01D,C161328,CAP CER 5pF 50V C0G 0402,Capacitor_SMD:C_0402_1005Metric,1,50,50,50,11150,0.019,0.95,https://www.lcsc.com/product-detail/C161328.html,Fitted
-J1 J2,TX / RX,HRS,U.FL-R-SMT-1(80),C88374,CONN RCPT IPEX 50Ω SMD,Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical,2,5,5,5,431270,0.1016,0.51,https://www.lcsc.com/product-detail/C88374.html,Fitted
-J3,5 V input,hanxia,HX PZ2.54-1x2P ZZ,C32713268,CONN HEADER 2POS 2.54mm SINGLE ROW TH,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,1,5,5,5,138405,0.0150,0.08,https://www.lcsc.com/product-detail/C32713268.html,Fitted
-J5,LNA bias trim (optional),hanxia,HX PZ2.54-1x2P ZZ,C32713268,CONN HEADER 2POS 2.54mm SINGLE ROW TH,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,0,5,5,0,138405,,,https://www.lcsc.com/product-detail/C32713268.html,DNP
-J4,SWD,hanxia,HX PZ2.54-1x5P ZZ,C32713271,CONN HEADER 5POS 2.54mm SINGLE ROW TH,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,1,10,10,10,44080,0.0374,0.37,https://www.lcsc.com/product-detail/C32713271.html,Fitted
-L1,5.6n,muRata,LQG15HS5N6S02D,C85670,FIXED IND 5.6nH 650mA 180mΩ 0402,Inductor_SMD:L_0402_1005Metric,1,50,50,50,317550,0.0191,0.96,https://www.lcsc.com/product-detail/C85670.html,Fitted
-L6,5.6n,muRata,LQG15HS5N6S02D,C85670,FIXED IND 5.6nH 650mA 180mΩ 0402,Inductor_SMD:L_0402_1005Metric,0,50,50,0,317550,,,https://www.lcsc.com/product-detail/C85670.html,DNP
-L3,22n,muRata,LQW15AN22NG8ZD,C2044066,FIXED IND 22nH 780mA 202mΩ 0402,Inductor_SMD:L_0402_1005Metric,1,5,5,5,20350,0.1075,0.54,https://www.lcsc.com/product-detail/C2044066.html,Fitted
-L4,2.7n,muRata,LQG15HS2N7S02D,C77108,FIXED IND 2.7nH 800mA 120mΩ 0402,Inductor_SMD:L_0402_1005Metric,1,50,50,50,4150,0.0208,1.04,https://www.lcsc.com/product-detail/C77108.html,Fitted
-L5,3.3n,muRata,LQG15HS3N3S02D,C86064,FIXED IND 3.3nH 800mA 125mΩ 0402,Inductor_SMD:L_0402_1005Metric,1,50,50,50,25600,0.0213,1.07,https://www.lcsc.com/product-detail/C86064.html,Fitted
-R1 R9 R10 R12 R18 R22 R27 R36,10k,UNI-ROYAL,0402WGF1002TCE,C25744,RES 10kΩ ±1% 62.5mW 0402,Resistor_SMD:R_0402_1005Metric,8,100,100,100,6997400,0.0009,0.09,https://www.lcsc.com/product-detail/C25744.html,Fitted
-R2 R4 R6 R7 R13 R14 R15 R16,1k,UNI-ROYAL,0402WGF1001TCE,C11702,RES 1kΩ ±1% 62.5mW 0402,Resistor_SMD:R_0402_1005Metric,8,100,100,100,11273100,0.0011,0.11,https://www.lcsc.com/product-detail/C11702.html,Fitted
-R3 R5 R8,470,UNI-ROYAL,0402WGF4700TCE,C25117,RES 470Ω ±1% 62.5mW 0402,Resistor_SMD:R_0402_1005Metric,3,100,100,100,535500,0.001,0.10,https://www.lcsc.com/product-detail/C25117.html,Fitted
-R11 R25,5.1k,UNI-ROYAL,0402WGF5101TCE,C25905,RES 5.1kΩ ±1% 62.5mW 0402,Resistor_SMD:R_0402_1005Metric,2,100,100,100,1511000,0.0008,0.08,https://www.lcsc.com/product-detail/C25905.html,Fitted
-R19 R26,8k2,UNI-ROYAL,0603WAF8201T5E,C25981,RES 8.2kΩ ±1% 100mW 0603,Resistor_SMD:R_0603_1608Metric,2,100,100,100,151600,0.0035,0.35,https://www.lcsc.com/product-detail/C25981.html,Fitted
-R20,100,UNI-ROYAL,0402WGF1000TCE,C25076,RES 100Ω ±1% 62.5mW 0402,Resistor_SMD:R_0402_1005Metric,1,100,100,100,3756000,0.0011,0.11,https://www.lcsc.com/product-detail/C25076.html,Fitted
-R21,0,UNI-ROYAL,0402WGF0000TCE,C17168,RES 0Ω ±1% 62.5mW 0402,Resistor_SMD:R_0402_1005Metric,0,100,100,0,2819900,,,https://www.lcsc.com/product-detail/C17168.html,DNP
-R28 R29 R30 R31 R32 R33 R34 R35,4.7k,UNI-ROYAL,0402WGF4701TCE,C25900,RES 4.7kΩ ±1% 62.5mW 0402,Resistor_SMD:R_0402_1005Metric,8,100,100,100,3136100,0.0016,0.16,https://www.lcsc.com/product-detail/C25900.html,Fitted
-R23 R37,49.9,UNI-ROYAL,0603WAF499JT5E,C23185,RES 49.9Ω ±1% 100mW 0603,Resistor_SMD:R_0603_1608Metric,2,100,100,100,300,0.002,0.20,https://www.lcsc.com/product-detail/C23185.html,Fitted
-U1,AP2112K-3.3TRG1,DIODES,AP2112K-3.3TRG1,C51118,600mA CMOS LDO REGULATOR WITH ENABLE,Package_TO_SOT_SMD:SOT-23-5,1,5,5,5,32560,0.1685,0.84,https://www.lcsc.com/product-detail/C51118.html,Fitted
-U2,AP2112K-2.5TRG1,DIODES,AP2112K-2.5TRG1,C176945,600mA CMOS LDO REGULATOR WITH ENABLE,Package_TO_SOT_SMD:SOT-23-5,1,5,5,5,2055,0.2207,1.10,https://www.lcsc.com/product-detail/C176945.html,Fitted
-U3 U4 U6,GS8626-SR,Gainsil,GS8626-SR,C5179660,20MHz CMOS Rail-to-Rail IO Opamps,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,3,5,5,5,1875,0.1958,0.98,https://www.lcsc.com/product-detail/C5179660.html,Fitted
-U5 U7 U9,CAT5171TBI-50GT3,onsemi,CAT5171TBI-50GT3,C154777,256-position I2C Compatible Digital Potentiometer,Package_TO_SOT_SMD:SOT-23-8,3,1,1,3,1004,0.7402,2.22,https://www.lcsc.com/product-detail/C154777.html,Fitted
-U8,YSGM233008,INNOTION,YSGM233008,C52043363,SMD9070-8P VCOs (Voltage Controlled Oscillators),FMCW_Radar:VCO97S8,1,1,1,1,1830,1.5881,1.59,https://www.lcsc.com/product-detail/C52043363.html,Fitted
-U10,BGAP2S20AE6327XTSA1,Infineon,BGAP2S20AE6327XTSA1,,"2.3–2.7 GHz RF pre-driver, PG-TSNP-16 with exposed ground pad",FMCW_Radar:Infineon_PG-TSNP-16-12,1,,,,,,,https://www.infineon.com/part/BGAP2S20A,External sourcing required — price and stock unverified
-U11,MCA1-42+,Mini-Circuits,MCA1-42+,C34205268,-6.1dB SMD-10P RF Mixers RoHS,FMCW_Radar:Mini-Circuits_DZ885,1,1,1,1,2,11.2112,11.21,https://www.lcsc.com/product-detail/C34205268.html,Fitted
-U12,SKY67183-396LF,SKYWORKS,SKY67183-396LF,C1870735,400 to 6000 MHz Broadband Low-Noise Amplifier,FMCW_Radar:SKY67183-396LF,1,1,1,1,11,3.0174,3.02,https://www.lcsc.com/product-detail/C1870735.html,Fitted
-U14,STM32G474CBT6,ST,STM32G474CBT6,C730123,"Arm Cortex-M4 32-bit MCU+FPU, 170 MHz / 213 DMIPS, 128 KB SRAM, rich analog, math acc, 184 ps 12 chan Hi-res timer",Package_QFP:LQFP-48_7x7mm_P0.5mm,1,1,1,1,67,4.646,4.65,https://www.lcsc.com/product-detail/C730123.html,Fitted
-U15,DC2337J5010AHF,Anaren,DC2337J5010AHF,C509396,Ultra Low Profile 0805 10dB Directional Coupler,FMCW_Radar:DC2337J5010AHF,1,1,1,1,1,1.5012,1.50,https://www.lcsc.com/product-detail/C509396.html,Fitted
-U16,TCA9546APWR,TI,TCA9546APWR,C201653,Low-voltage 4-channel I²C and System Management Bus (SMBus) switch with reset function,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,1,1,1,1,14572,1.1298,1.13,https://www.lcsc.com/product-detail/C201653.html,Fitted
-Y1,8MHz,HCI,XC32M4-8.000-F20NJDT,C2916927,CRYSTAL 8MHz 20pF SMD,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,1,5,5,5,22070,0.1706,0.85,https://www.lcsc.com/product-detail/C2916927.html,Fitted
-TOTAL,,,,,"USD, LCSC subtotal only; excludes U10",,,,,,,,43.75,,
+C1 C8 C34,1u,Samsung Electro-Mechanics,CL10A105KB8NNNC,C15849,1 uF 50 V X5R,Capacitor_SMD:C_0603_1608Metric,3,50,50,50,1214250,0.0088,0.44,https://www.lcsc.com/product-detail/C15849.html,Fitted; stock verified
+C2 C7,10n,Samsung Electro-Mechanics,CL05B103KB5NNNC,C15195,10 nF 50 V X7R,Capacitor_SMD:C_0402_1005Metric,2,100,100,100,1963700,0.0039,0.39,https://www.lcsc.com/product-detail/C15195.html,Fitted; stock verified
+C3 C12 C23 C26 C28 C44 C51 C52 C53 C57 C59 C65,10u,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,10 uF 25 V X5R,Capacitor_SMD:C_0805_2012Metric,12,20,20,20,1774240,0.0224,0.45,https://www.lcsc.com/product-detail/C15850.html,Fitted; stock verified
+C4,680u,KEMET,ESL687M063AK3AA,C22072917,"680 uF 63 V electrolytic, D12.5 mm P5 mm",Capacitor_THT:CP_Radial_D12.5mm_P5.00mm,1,1,1,1,40,1.2849,1.28,https://www.lcsc.com/product-detail/C22072917.html,Fitted; stock verified
+C5,220u,Rubycon,25YXF220MFFCT78X11.5,C330939,"220 uF 25 V electrolytic, D8 mm P3.5 mm",Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,1,5,5,5,1290,0.0939,0.47,https://www.lcsc.com/product-detail/C330939.html,Fitted; stock verified
+C6 C9 C14 C24 C25 C27 C31 C38 C39 C40 C47 C55 C58 C62 C64,100n,Samsung Electro-Mechanics,CL05B104KO5NNNC,C1525,100 nF 16 V X7R,Capacitor_SMD:C_0402_1005Metric,15,100,100,100,12895700,0.0021,0.21,https://www.lcsc.com/product-detail/C1525.html,Fitted; stock verified
+C10 C11 C13 C32 C33,100p,FH,0402CG101J500NT,C1546,100 pF 50 V C0G,Capacitor_SMD:C_0402_1005Metric,5,100,100,100,1661700,0.0016,0.16,https://www.lcsc.com/product-detail/C1546.html,Fitted; stock verified
+C15 C16,20p,FH,0402CG200J500NT,C1554,20 pF 50 V C0G,Capacitor_SMD:C_0402_1005Metric,2,100,100,100,399500,0.0019,0.19,https://www.lcsc.com/product-detail/C1554.html,Fitted; stock verified
+C17 C18 C19 C20 C21 C22 C29,1n,Murata,GRM1555C1H102JA01D,C76947,1 nF 50 V C0G,Capacitor_SMD:C_0402_1005Metric,7,100,100,100,454100,0.0068,0.68,https://www.lcsc.com/product-detail/C76947.html,Fitted; stock verified
+C30,560p,Yageo,CC0603JRNPO9BN561,C107054,560 pF 50 V C0G,Capacitor_SMD:C_0603_1608Metric,1,100,100,100,222900,0.0064,0.64,https://www.lcsc.com/product-detail/C107054.html,Fitted; stock verified
+C35,DNP,,,,Unpopulated tuning capacitor,Capacitor_SMD:C_0402_1005Metric,0,,,0,,,,,DNP
+C36,DNP,,,,Unpopulated tuning capacitor,Capacitor_SMD:C_0402_1005Metric,0,,,0,,,,,DNP
+C37,33p,FH,0402CG330J500NT,C1562,33 pF 50 V C0G,Capacitor_SMD:C_0402_1005Metric,1,100,100,100,509100,0.0017,0.17,https://www.lcsc.com/product-detail/C1562.html,Fitted; stock verified
+C41,4.7u,Murata,GRM155C80J475MEAAD,C464981,4.7 uF 6.3 V X6S,Capacitor_SMD:C_0402_1005Metric,1,20,20,20,40,0.0411,0.82,https://www.lcsc.com/product-detail/C464981.html,Fitted; stock verified
+C42,100n,Samsung Electro-Mechanics,CL05B104KO5NNNC,C1525,100 nF 16 V X7R,Capacitor_SMD:C_0402_1005Metric,0,100,100,0,12895700,,,https://www.lcsc.com/product-detail/C1525.html,DNP
+C43,22p,Murata,GRM1555C1H220JA01D,C76960,22 pF 50 V C0G,Capacitor_SMD:C_0402_1005Metric,1,100,100,100,197800,0.0049,0.49,https://www.lcsc.com/product-detail/C76960.html,Fitted; stock verified
+C45,1.8p,FH,0402CG1R8C500NT,C1553,1.8 pF 50 V C0G,Capacitor_SMD:C_0402_1005Metric,1,100,100,100,107900,0.0027,0.27,https://www.lcsc.com/product-detail/C1553.html,Fitted; stock verified
+C46,10p,Murata,GRM1555C1H100JA01D,C76946,10 pF 50 V C0G,Capacitor_SMD:C_0402_1005Metric,1,100,100,100,11700,0.0077,0.77,https://www.lcsc.com/product-detail/C76946.html,Fitted; stock verified
+C48,.4p,Murata,GJM1555C1HR40WB01D,C88900,0.4 pF 50 V high-Q C0G,Capacitor_SMD:C_0402_1005Metric,1,5,5,5,7790,0.0910,0.46,https://www.lcsc.com/product-detail/C88900.html,Fitted; stock verified
+C49,5p,Murata,GJM1555C1H5R0BB01D,C161328,5 pF 50 V high-Q C0G,Capacitor_SMD:C_0402_1005Metric,1,50,50,50,10300,0.0207,1.04,https://www.lcsc.com/product-detail/C161328.html,Fitted; stock verified
+C50,1.8p,FH,0402CG1R8C500NT,C1553,1.8 pF 50 V C0G,Capacitor_SMD:C_0402_1005Metric,0,100,100,0,107900,,,https://www.lcsc.com/product-detail/C1553.html,DNP
+C54 C56 C60 C61 C63,100p,Murata,GRM1555C1H101JA01D,C77177,100 pF 50 V C0G,Capacitor_SMD:C_0402_1005Metric,5,50,50,50,598200,0.0063,0.32,https://www.lcsc.com/product-detail/C77177.html,Fitted; stock verified
+D1,D,MDD,SS56,C65009,60 V 5 A SMA Schottky catch diode,Diode_SMD:D_SMA,1,10,10,10,106640,0.0515,0.52,https://www.lcsc.com/product-detail/C65009.html,Fitted; stock verified; 60 V alternate to schematic link
+D2 D4,PESD24VF1BLYL,Nexperia,PESD24VF1BLYL,C2443373,Low-capacitance ESD diode,Diode_SMD:D_SOD-882,2,20,20,20,458600,0.0348,0.70,https://www.lcsc.com/product-detail/C2443373.html,Fitted; stock verified
+D10,ESDR0502BT1G,onsemi,ESDR0502BT1G,C461789,Low-capacitance dual ESD diode,Package_TO_SOT_SMD:SOT-416,1,5,5,5,1165,0.2963,1.48,https://www.lcsc.com/product-detail/C461789.html,Fitted; stock verified
+J2 J6,RX / TX,Hirose,U.FL-R-SMT-1(80),C88374,50 ohm U.FL receptacle,Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical,2,5,5,5,397975,0.1016,0.51,https://www.lcsc.com/product-detail/C88374.html,Fitted; stock verified
+J3 J7,5v / 6.5v-40v,hanxia,HX PZ2.54-1x2P ZZ,C32713268,Two-position 2.54 mm header,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,2,5,5,5,131275,0.0157,0.08,https://www.lcsc.com/product-detail/C32713268.html,Fitted; stock verified
+J4,SWD,hanxia,HX PZ2.54-1x5P ZZ,C32713271,Five-position 2.54 mm header,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,1,10,10,10,43090,0.0393,0.39,https://www.lcsc.com/product-detail/C32713271.html,Fitted; stock verified
+J5,LNA bias trim (optional),hanxia,HX PZ2.54-1x2P ZZ,C32713268,Two-position 2.54 mm header,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,0,5,5,0,131275,,,https://www.lcsc.com/product-detail/C32713268.html,DNP
+J8,GNSS Antenna,Molex,0734150961,,50 ohm edge-mount MMCX jack for 1.0 mm PCB,Connector_Coaxial:MMCX_Molex_73415-0961_Horizontal_1.0mm-PCB,1,,,,,,,https://www.digikey.com/en/products/detail/molex/0734150961/1465172,External source lead; confirm stock
+L1,5.6n,Murata,LQG15HS5N6S02D,C85670,5.6 nH RF inductor,Inductor_SMD:L_0402_1005Metric,1,50,50,50,316700,0.0203,1.02,https://www.lcsc.com/product-detail/C85670.html,Fitted; stock verified
+L2,68nH,Coilank,AHWC1005J68ND,C54534563,"68 nH GNSS antenna bias choke, 1.62 GHz listed SRF",Inductor_SMD:L_0402_1005Metric,1,5,5,5,500,0.1032,0.52,https://www.lcsc.com/product-detail/C54534563.html,Fitted; stock verified
+L3 L7,22n,Murata,LQW15AN22NG8ZD,C2044066,22 nH wirewound RF inductor,Inductor_SMD:L_0402_1005Metric,2,5,5,5,20220,0.1075,0.54,https://www.lcsc.com/product-detail/C2044066.html,Fitted; stock verified
+L4,2.7n,Murata,LQG15HS2N7C02D,C2043511,2.7 nH RF inductor,Inductor_SMD:L_0402_1005Metric,1,20,20,20,5340,0.0233,0.47,https://www.lcsc.com/product-detail/C2043511.html,"Fitted; stock verified; compatible-series alternate, verify RF tuning"
+L5,3.3n,Murata,LQG15HS3N3S02D,C86064,3.3 nH RF inductor,Inductor_SMD:L_0402_1005Metric,1,50,50,50,25450,0.0215,1.08,https://www.lcsc.com/product-detail/C86064.html,Fitted; stock verified
+L6,5.6n,Murata,LQG15HS5N6S02D,C85670,5.6 nH RF inductor,Inductor_SMD:L_0402_1005Metric,0,50,50,0,316700,,,https://www.lcsc.com/product-detail/C85670.html,DNP
+L8,33u,Sumida,CDRH127/LDNP-330MC,C2452956,33 uH 3.9 A shielded inductor,FMCW_Radar:L_Sumida_CDRH127-LD,1,1,1,1,4087,0.7246,0.72,https://www.lcsc.com/product-detail/C2452956.html,Fitted; stock verified
+Q1,SI2300,KUU,SI2300,C2985622,"Logic-level N-MOSFET, G1 S2 D3",Package_TO_SOT_SMD:SOT-23,1,10,10,10,1510,0.0376,0.38,https://www.lcsc.com/product-detail/C2985622.html,Fitted; stock verified
+R1 R9 R10 R12 R18 R27 R36,10k,UNI-ROYAL,0402WGF1002TCE,C25744,10 kohm 1%,Resistor_SMD:R_0402_1005Metric,7,100,100,100,3087700,0.0010,0.10,https://www.lcsc.com/product-detail/C25744.html,Fitted; stock verified
+R2 R4 R7 R14 R15 R16 R17 R24 R30,1k,UNI-ROYAL,0402WGF1001TCE,C11702,1 kohm 1%,Resistor_SMD:R_0402_1005Metric,9,100,100,100,12143500,0.0010,0.10,https://www.lcsc.com/product-detail/C11702.html,Fitted; stock verified
+R3 R5 R8,470,UNI-ROYAL,0402WGF4700TCE,C25117,470 ohm 1%,Resistor_SMD:R_0402_1005Metric,3,100,100,100,959500,0.0009,0.09,https://www.lcsc.com/product-detail/C25117.html,Fitted; stock verified
+R6,150,UNI-ROYAL,0402WGF1500TCE,C25082,150 ohm 1%,Resistor_SMD:R_0402_1005Metric,1,100,100,100,372700,0.0012,0.12,https://www.lcsc.com/product-detail/C25082.html,Fitted; stock verified
+R11 R25,5.1k,UNI-ROYAL,0402WGF5101TCE,C25905,5.1 kohm 1%,Resistor_SMD:R_0402_1005Metric,2,100,100,100,2941000,0.0008,0.08,https://www.lcsc.com/product-detail/C25905.html,Fitted; stock verified
+R13,2k,UNI-ROYAL,0402WGF2001TCE,C4109,2 kohm 1%,Resistor_SMD:R_0402_1005Metric,1,100,100,100,6460700,0.0019,0.19,https://www.lcsc.com/product-detail/C4109.html,Fitted; stock verified
+R19 R26,8k2,UNI-ROYAL,0603WAF8201T5E,C25981,8.2 kohm 1%,Resistor_SMD:R_0603_1608Metric,2,100,100,100,126500,0.0029,0.29,https://www.lcsc.com/product-detail/C25981.html,Fitted; stock verified
+R20,100,UNI-ROYAL,0402WGF1000TCE,C25076,100 ohm 1%,Resistor_SMD:R_0402_1005Metric,1,100,100,100,3155900,0.0011,0.11,https://www.lcsc.com/product-detail/C25076.html,Fitted; stock verified
+R21,0,UNI-ROYAL,0402WGF0000TCE,C17168,0 ohm jumper,Resistor_SMD:R_0402_1005Metric,0,100,100,0,1656100,,,https://www.lcsc.com/product-detail/C17168.html,DNP
+R22 R31 R38 R39 R40 R41 R42 R43 R44 R45,4.7k,UNI-ROYAL,0402WGF4701TCE,C25900,4.7 kohm 1%,Resistor_SMD:R_0402_1005Metric,10,100,100,100,5456700,0.0012,0.12,https://www.lcsc.com/product-detail/C25900.html,Fitted; stock verified
+R23,47k,UNI-ROYAL,CQ02WGF4702TCE,C2759783,47 kohm 1%,Resistor_SMD:R_0402_1005Metric,1,100,100,100,9500,0.0015,0.15,https://www.lcsc.com/product-detail/C2759783.html,Fitted; stock verified
+R28,10,UNI-ROYAL,PS02W8F100JTCE,C2784788,"10 ohm 1%, 125 mW",Resistor_SMD:R_0402_1005Metric,1,10,10,10,55470,0.0034,0.03,https://www.lcsc.com/product-detail/C2784788.html,Fitted; stock verified
+R29,0,UNI-ROYAL,0402WGF0000TCE,C17168,0 ohm jumper,Resistor_SMD:R_0402_1005Metric,1,100,100,100,1656100,0.0012,0.12,https://www.lcsc.com/product-detail/C17168.html,Fitted; stock verified
+R37,49.9,UNI-ROYAL,0603WAF499JT5E,C23185,49.9 ohm 1%,Resistor_SMD:R_0603_1608Metric,1,100,100,100,659700,0.0019,0.19,https://www.lcsc.com/product-detail/C23185.html,Fitted; stock verified
+U1,AP2112K-3.3TRG1,Diodes Inc.,AP2112K-3.3TRG1,C51118,Fixed 3.3 V 600 mA LDO,Package_TO_SOT_SMD:SOT-23-5,1,5,5,5,24805,0.1685,0.84,https://www.lcsc.com/product-detail/C51118.html,Fitted; stock verified
+U2,BGAP2S20AE6327XTSA1,Infineon,BGAP2S20AE6327XTSA1,,RF pre-driver,FMCW_Radar:Infineon_PG-TSNP-16-12,1,,,,,,,https://www.digikey.com/en/products/detail/infineon-technologies/BGAP2S20AE6327XTSA1/20841908,External source lead; confirm stock
+U3 U4 U6,GS8626-SR,Gainsil,GS8626-SR,C5179660,Dual rail-to-rail op amp,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,3,5,5,5,1865,0.2061,1.03,https://www.lcsc.com/product-detail/C5179660.html,Fitted; stock verified
+U5,AP2112K-2.5TRG1,Diodes Inc.,AP2112K-2.5TRG1,C176945,Fixed 2.5 V 600 mA LDO,Package_TO_SOT_SMD:SOT-23-5,1,5,5,5,2425,0.2209,1.10,https://www.lcsc.com/product-detail/C176945.html,"Fitted; stock verified; order by 2.5 V symbol value, not schematic SKU field"
+U7 U9 U18,CAT5171TBI-50GT3,onsemi,CAT5171TBI-50GT3,C154777,50 kohm digital potentiometer,Package_TO_SOT_SMD:SOT-23-8,3,1,1,3,899,0.7402,2.22,https://www.lcsc.com/product-detail/C154777.html,Fitted; stock verified
+U8,YSGM233008,Innotion,YSGM233008,C52043363,Voltage-controlled oscillator,FMCW_Radar:VCO97S8,1,1,1,1,1830,1.5460,1.55,https://www.lcsc.com/product-detail/C52043363.html,Fitted; stock verified
+U11,MCA1-42+,Mini-Circuits,MCA1-42+,C34205268,RF mixer,FMCW_Radar:Mini-Circuits_DZ885,1,1,1,1,2,11.2112,11.21,https://www.lcsc.com/product-detail/C34205268.html,Fitted; stock verified
+U12,SKY67183-396LF,Skyworks,SKY67183-396LF,C1870735,RF low-noise amplifier,FMCW_Radar:SKY67183-396LF,1,1,1,1,8,3.0174,3.02,https://www.lcsc.com/product-detail/C1870735.html,Fitted; stock verified
+U13,LC29HEA,Quectel,LC29HEAMD,,"Bare LC29H(EA) dual-band GNSS, 24 LCC; not an evaluation board",FMCW_Radar:Quectel_LC29H_12.2x16.0mm_24LCC,1,,,,,,,https://www.quectel.com/product/gnss-lc29h,No exact LCSC listing found; source and stock unverified
+U14,STM32G474CBT6,STMicroelectronics,STM32G474CBT6,C730123,STM32G4 MCU,Package_QFP:LQFP-48_7x7mm_P0.5mm,1,1,1,1,370,4.6560,4.66,https://www.lcsc.com/product-detail/C730123.html,Fitted; stock verified
+U15 U20,FM8625H,FM,FM8625H,C2857391,RF SPDT switch,FMCW_Radar:FM8625H_DFN-6_0.7x1.1mm_P0.4mm,2,10,10,10,46800,0.0832,0.83,https://www.lcsc.com/product-detail/C2857391.html,Fitted; stock verified
+U16,TCA9546APWR,Texas Instruments,TCA9546APWR,C201653,Four-channel I2C switch,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,1,1,1,1,14057,1.0440,1.04,https://www.lcsc.com/product-detail/C201653.html,Fitted; stock verified
+U19,LM2596S-5,Texas Instruments,LM2596S-5.0/NOPB,C116713,Fixed 5 V buck regulator,Package_TO_SOT_SMD:TO-263-5_TabPin3,1,1,1,1,2989,1.7538,1.75,https://www.lcsc.com/product-detail/C116713.html,Fitted; stock verified
+U21,PGA-102,Mini-Circuits,PGA-102+,,RF gain block,Package_TO_SOT_SMD:SOT-89-3,1,,,,,,,https://www.mouser.com/ProductDetail/Mini-Circuits/PGA-102%2B,External source lead; confirm stock
+U22,ARW621A,Archiwave,ARW621A,C49842520,RF digital step attenuator,FMCW_Radar:ARW621A_QFN-20-1EP_4x4mm_P0.5mm_EP2.2x2.2mm,1,1,1,1,2885,1.0608,1.06,https://www.lcsc.com/product-detail/C49842520.html,Fitted; stock verified
+Y1,8MHz,HCI,XC32M4-8.000-F20NJDT,C2916927,"8 MHz crystal, 20 pF load",Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,1,5,5,5,21905,0.1983,0.99,https://www.lcsc.com/product-detail/C2916927.html,Fitted; stock verified
+TOTAL,,,,,"USD LCSC parts subtotal, excludes external items, shipping and tax",,,,,,,,50.65,,2026-12-06 snapshot; quote only
