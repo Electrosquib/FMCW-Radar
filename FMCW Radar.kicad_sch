@@ -9270,157 +9270,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:Earth"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Earth"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"Earth\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global ground gnd"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Earth_0_1"
-				(polyline
-					(pts
-						(xy -0.635 -1.905) (xy 0.635 -1.905)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.127 -2.54) (xy 0.127 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Earth_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -10569,12 +10418,6 @@
 		(uuid "235d9993-f058-4770-8282-45d1c01ffbe3")
 	)
 	(junction
-		(at 43.688 346.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "251f64e5-d73c-4821-bf0b-0468624140df")
-	)
-	(junction
 		(at 298.45 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10875,6 +10718,12 @@
 		(uuid "6f665e6e-8f3d-4d1d-b055-db328d84b76e")
 	)
 	(junction
+		(at 43.688 346.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6fc4a954-35cc-4b50-a171-6e00949c6824")
+	)
+	(junction
 		(at 480.06 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11023,6 +10872,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9b76a451-ebcb-4fbd-8bf6-a17d27e93144")
+	)
+	(junction
+		(at 191.77 285.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c876180-b58d-4b57-bfc7-abde11dbc742")
 	)
 	(junction
 		(at 254 48.26)
@@ -13256,6 +13111,16 @@
 	)
 	(wire
 		(pts
+			(xy 191.77 285.75) (xy 191.77 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5240abc6-0c9e-4559-9d8a-e9647532d137")
+	)
+	(wire
+		(pts
 			(xy 149.86 250.19) (xy 149.86 254)
 		)
 		(stroke
@@ -13553,6 +13418,16 @@
 			(type default)
 		)
 		(uuid "64b97c89-9742-47b1-95a8-81b1abc997fe")
+	)
+	(wire
+		(pts
+			(xy 40.64 346.71) (xy 43.688 346.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64c69da8-02e8-4a66-ba57-c291db042764")
 	)
 	(wire
 		(pts
@@ -14743,16 +14618,6 @@
 			(type default)
 		)
 		(uuid "a3cbc793-fbf9-456c-b24e-74516ea41aaf")
-	)
-	(wire
-		(pts
-			(xy 41.148 346.71) (xy 43.688 346.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a53374ce-b8c9-4ceb-8732-0707aefbaed9")
 	)
 	(wire
 		(pts
@@ -16554,6 +16419,16 @@
 		)
 		(uuid "0392f470-ad01-4295-a47d-528e3e06f8f6")
 	)
+	(label "RAM_CE#"
+		(at 40.64 346.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0632072d-3432-4d66-92e2-9550d8fe677c")
+	)
 	(label "GPS_RST"
 		(at 416.56 184.15 180)
 		(effects
@@ -16573,16 +16448,6 @@
 			(justify left bottom)
 		)
 		(uuid "0cb475cd-003d-48fd-8fa8-014706f5ca83")
-	)
-	(label "RAM_CS"
-		(at 41.148 346.71 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "103313d6-691a-4cad-8b7f-384e9fcfc49f")
 	)
 	(label "I2C_SDA"
 		(at 39.37 260.35 180)
@@ -16734,6 +16599,16 @@
 		)
 		(uuid "3145ddb0-a371-49e4-b3d0-b4490dd629d3")
 	)
+	(label "SD_DET"
+		(at 288.29 186.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3238260a-4e49-4caa-9ade-4eaea4b383db")
+	)
 	(label "PA12"
 		(at 326.39 194.31 0)
 		(effects
@@ -16854,7 +16729,7 @@
 		)
 		(uuid "41eb7982-6fab-4484-917f-fe22c9b7cade")
 	)
-	(label "SPI_2_MOSI"
+	(label "SPI2_MOSI"
 		(at 288.29 229.87 180)
 		(effects
 			(font
@@ -16873,16 +16748,6 @@
 			(justify right bottom)
 		)
 		(uuid "46ce9e0e-fd32-44b9-a644-6e4fe3e65373")
-	)
-	(label "PC15"
-		(at 288.29 186.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "474a2aa0-7673-4615-81f9-df7d4ab1b5d2")
 	)
 	(label "SWCLK"
 		(at 349.25 227.33 180)
@@ -16943,16 +16808,6 @@
 			(justify left bottom)
 		)
 		(uuid "742a9d09-04c6-4a52-98ce-ab3ec13a9a7f")
-	)
-	(label "PC15"
-		(at 191.77 288.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "77b559ef-9699-484d-b0e4-9072149235e9")
 	)
 	(label "SWCLK"
 		(at 326.39 199.39 0)
@@ -29428,6 +29283,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 516.89 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7f8195e7-1815-4316-a8b6-375bcdd14208")
+		(property "Reference" "#PWR060"
+			(at 516.89 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 520.7 155.448 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 516.89 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 516.89 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 516.89 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60950161-34be-4dc5-b7ab-c466877c96ac")
+		)
+		(instances
+			(project "FMCW Radar"
+				(path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 132.08 76.2 90)
 		(unit 1)
@@ -39721,85 +39653,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:Earth")
-		(at 516.89 153.67 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "eb271cb1-0811-4129-ba8d-8eb74d1913bf")
-		(property "Reference" "#PWR060"
-			(at 523.24 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Earth"
-			(at 520.7 153.6699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 516.89 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 516.89 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 516.89 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8a952687-8e8f-43c8-bca7-00f64c6e0a27")
-		)
-		(instances
-			(project "FMCW Radar"
-				(path "/fa59e978-81fe-435a-8dcc-5000ef2f3bec"
-					(reference "#PWR060")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Symbols:GS8626-SR")
 		(at 124.46 162.56 0)
 		(unit 1)
@@ -42805,16 +42658,16 @@
 		(uuid "4d461f9f-308c-4f54-9f35-9d94d80cb93d")
 		(members "1ef0bbb7-29b3-4db0-ae7f-8fe0bb28e233" "29dc5ae4-7b65-4e2c-97df-cfbd3c131fe2"
 			"2be81600-6ba8-487f-bf68-56ee12626c9c" "2ca08d4c-b7f7-4580-9f4e-0dd21b3d2290"
-			"321930ec-582a-410c-b2e4-4c810b19129b" "55cedd47-8dd6-4a78-9216-9bec869e9772"
-			"5ac29866-0ac9-4204-b728-545055c64fc3" "77b559ef-9699-484d-b0e4-9072149235e9"
+			"321930ec-582a-410c-b2e4-4c810b19129b" "5240abc6-0c9e-4559-9d8a-e9647532d137"
+			"55cedd47-8dd6-4a78-9216-9bec869e9772" "5ac29866-0ac9-4204-b728-545055c64fc3"
 			"7d57c3e9-4c45-4942-8ad4-d61c1ab55246" "7df90145-b73d-4ebf-b0d9-c3bad8005748"
 			"89c24048-3fd2-43d6-83f7-37da4fcfb385" "904ba7c8-4cb0-49f8-a9d8-d620b4a805d2"
-			"96bf7f20-8dee-4b2a-8c50-6c52f8ef1851" "a1b8ec7f-756c-4940-8511-f3f53c9f34a9"
-			"aec4ddde-a8dc-4295-bfb7-0c5acc1f923f" "ba3b725c-0443-41e4-9976-6eff457eb05f"
-			"bce078b8-ddb3-420c-9f7d-aa63fc148f3a" "bf09fd29-6093-4a37-bbfc-9d67a4057c02"
-			"db7a2433-7596-4a58-ad24-39224ac189b3" "e3f9c89e-8630-4f47-83ba-fff2c290a73a"
-			"f46162b7-b308-40ca-ac50-aa377d6e7cf9" "f6648785-1e42-4c32-89e4-8004219a8b61"
-			"f8d9188f-2b86-49b8-9daa-68c7722686b5"
+			"96bf7f20-8dee-4b2a-8c50-6c52f8ef1851" "9c876180-b58d-4b57-bfc7-abde11dbc742"
+			"a1b8ec7f-756c-4940-8511-f3f53c9f34a9" "aec4ddde-a8dc-4295-bfb7-0c5acc1f923f"
+			"ba3b725c-0443-41e4-9976-6eff457eb05f" "bce078b8-ddb3-420c-9f7d-aa63fc148f3a"
+			"bf09fd29-6093-4a37-bbfc-9d67a4057c02" "db7a2433-7596-4a58-ad24-39224ac189b3"
+			"e3f9c89e-8630-4f47-83ba-fff2c290a73a" "f46162b7-b308-40ca-ac50-aa377d6e7cf9"
+			"f6648785-1e42-4c32-89e4-8004219a8b61" "f8d9188f-2b86-49b8-9daa-68c7722686b5"
 		)
 	)
 	(group ""
@@ -42896,15 +42749,15 @@
 	)
 	(group ""
 		(uuid "d5b58a47-d631-4c47-af04-e8c4cc055d4b")
-		(members "103313d6-691a-4cad-8b7f-384e9fcfc49f" "1a8e76b3-4f29-42cd-8e97-00023baeae9b"
-			"251f64e5-d73c-4821-bf0b-0468624140df" "27bdd8ec-00ec-44db-bdff-b7b7f1e8bb6d"
-			"3fbaf964-800b-4f9d-9323-67550c0d04d8" "505dae66-1af8-4f45-a8dd-95e978cf163f"
-			"5c79c9a1-1165-46c2-abd7-0393323dbfdf" "737c5263-4a6e-4184-b7e0-849f8bbb1cd8"
-			"7e001e03-3bf0-49d1-bd14-cbc8e30c5f5d" "828e8d6d-8dd0-4689-8c9f-c908c610849b"
-			"83dd1de2-27ab-4293-81b0-a94d94054281" "94b99949-1c7a-430b-b6c6-2aacaf442b53"
-			"9975bed7-2a71-4ae5-80f4-fc5b329be8e7" "9a92a78b-5b4e-4823-a888-5dd777b06152"
-			"a32ec147-416e-4d3c-8dab-bb4ad346ff5a" "a49585d4-dc22-4e67-8c7a-36676216ac5e"
-			"a53374ce-b8c9-4ceb-8732-0707aefbaed9" "a7d6ad70-24e4-4ced-b934-e25327ab88c6"
+		(members "0632072d-3432-4d66-92e2-9550d8fe677c" "1a8e76b3-4f29-42cd-8e97-00023baeae9b"
+			"27bdd8ec-00ec-44db-bdff-b7b7f1e8bb6d" "3fbaf964-800b-4f9d-9323-67550c0d04d8"
+			"505dae66-1af8-4f45-a8dd-95e978cf163f" "5c79c9a1-1165-46c2-abd7-0393323dbfdf"
+			"64c69da8-02e8-4a66-ba57-c291db042764" "6fc4a954-35cc-4b50-a171-6e00949c6824"
+			"737c5263-4a6e-4184-b7e0-849f8bbb1cd8" "7e001e03-3bf0-49d1-bd14-cbc8e30c5f5d"
+			"828e8d6d-8dd0-4689-8c9f-c908c610849b" "83dd1de2-27ab-4293-81b0-a94d94054281"
+			"94b99949-1c7a-430b-b6c6-2aacaf442b53" "9975bed7-2a71-4ae5-80f4-fc5b329be8e7"
+			"9a92a78b-5b4e-4823-a888-5dd777b06152" "a32ec147-416e-4d3c-8dab-bb4ad346ff5a"
+			"a49585d4-dc22-4e67-8c7a-36676216ac5e" "a7d6ad70-24e4-4ced-b934-e25327ab88c6"
 			"aa196591-c027-425d-ad52-30bed0fe18eb" "b2ee922b-c2b0-4671-869b-e49bf9f87bb5"
 			"b5db3ab9-134a-49d5-84ce-6b75389e429d" "b6212ab2-88aa-413d-a17c-abfefea7084c"
 			"b67f5d67-1474-4086-afa1-c8255a4f2e95" "b8e77c9c-726d-4d7b-9db6-f1e0d1777efc"
