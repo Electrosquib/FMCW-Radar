@@ -2,6 +2,15 @@
 
 `FMCW Radar.kicad_sch` is the current KiCad 10 main sheet, including the LC29H(EA) GNSS section at U13. The saved design is **not ready for fabrication or purchase**.
 
+## Fabrication and design rules
+
+JLCPCB 4-layer, 1.6 mm, `JLC04161H-7628` stackup (1 oz outer / 0.5 oz inner): L1 signal, **L2 solid GND**, L3 power, L4 signal.
+
+- Board-wide limits, net classes and track/via presets live in `FMCW Radar.kicad_pro` (Board Setup).
+- JLCPCB-specific rules live in `FMCW Radar.kicad_dru`.
+- Track presets: 0.15 mm escape, 0.20 mm signal, 0.35 mm RF, 0.50 mm power.
+- Net class `RF` routes at 0.35 mm, about 49 ohm microstrip over the L2 ground plane.
+
 ## Validate
 
 ```powershell

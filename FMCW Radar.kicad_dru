@@ -1,9 +1,25 @@
 (version 1)
 
-# JLCPCB rigid FR-4: 1 oz outer copper, standard-color solder mask, routed edges.
+# JLCPCB rigid FR-4, 4-layer, 1 oz outer / 0.5 oz inner copper, HASL.
+# Stackup: JLC04161H-7628, 1.6 mm (see Board Setup > Board Stackup).
 # https://jlcpcb.com/capabilities/pcb-capabilities
-# Board Setup holds the general fabrication limits. The Default net class keeps
-# 0.20 mm routing clearance; the rule below applies only between SMD pads.
+#
+# Board-wide limits live in Board Setup (.kicad_pro). These rules cover the
+# cases JLCPCB measures differently from KiCad's defaults, using the
+# "Multilayer" column of the capabilities page:
+#   track width / spacing ............ 0.09 mm
+#   via hole / via diameter .......... 0.15 / 0.25 mm  (diameter >= hole + 0.10)
+#   PTH annular ring ................. 0.15 mm absolute, 0.20 mm recommended
+#   via hole to hole ................. 0.20 mm
+#   pad hole to hole ................. 0.45 mm
+#   via hole to track ................ 0.20 mm
+#   PTH to track ..................... 0.28 mm, 0.35 mm recommended
+#   SMD pad to pad ................... 0.15 mm
+#   copper to routed edge ............ 0.20 mm
+#   NPTH ............................. 0.50 mm
+#
+# RF: 0.35 mm microstrip on L1 over L2 (0.2104 mm 7628 prepreg, Er 4.43)
+# is ~49 ohm. Net class "RF" carries that width; keep L2 a solid ground plane.
 
 (rule "JLCPCB SMD pad-to-pad clearance"
 	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'")
@@ -16,14 +32,29 @@
 	(constraint hole_to_hole (min 0.45mm))
 )
 
+(rule "JLCPCB via hole spacing"
+	(condition "A.Type == 'Via' && B.Type == 'Via'")
+	(constraint hole_to_hole (min 0.20mm))
+)
+
 (rule "JLCPCB plated component hole to track"
 	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && B.Type == 'Track'")
 	(constraint hole_clearance (min 0.28mm))
 )
 
+(rule "JLCPCB via hole to track"
+	(condition "A.Type == 'Via' && B.Type == 'Track'")
+	(constraint hole_clearance (min 0.20mm))
+)
+
 (rule "JLCPCB plated component pad annular ring"
 	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
-	(constraint annular_width (min 0.18mm))
+	(constraint annular_width (min 0.15mm))
+)
+
+(rule "JLCPCB via annular ring"
+	(condition "A.Type == 'Via'")
+	(constraint annular_width (min 0.05mm))
 )
 
 (rule "JLCPCB non-plated hole size"
