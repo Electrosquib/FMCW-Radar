@@ -1,0 +1,19 @@
+# KiCad per-user and transient files (never share between machines)
+*.kicad_prl
+*.kicad_prl.lck
+~*.lck
+_autosave-*
+*.bak
+*.wbk
+fp-info-cache
+
+# Generated reports
+*.rpt
+
+# VS Code local history (contains a nested git repo)
+.history/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
