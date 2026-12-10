@@ -1,7 +1,7 @@
 References,Value,Manufacturer,MPN,LCSC Part Number,KiCad Footprint,Design Qty,Fitted Qty (1 board),BOM Qty (1 board),DNP,Exclude From BOM,Purchase URL
-C1 C30 C36 C38 C40 C51 C54 C68 C71,10u,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,Capacitor_SMD:C_0805_2012Metric,9,9,9,No,No,https://www.lcsc.com/product-detail/C15850.html
-C2 C6 C29 C35 C39 C41 C47 C52 C53 C57 C59 C60 C62 C64 C66 C67 C70 C73,100n,Samsung Electro-Mechanics,CL05B104KO5NNNC,C1525,Capacitor_SMD:C_0402_1005Metric,18,18,18,No,No,https://www.lcsc.com/product-detail/C1525.html
-C3 C4 C5 C9 C10 C13 C20 C37 C44 C56,100p,Murata,GRM1555C1H101JA01D,C77177,Capacitor_SMD:C_0402_1005Metric,10,10,10,No,No,https://www.lcsc.com/product-detail/C77177.html
+C1 C30 C36 C38 C40 C51 C54 C61 C63 C65 C68 C71,10u,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,Capacitor_SMD:C_0805_2012Metric,12,12,12,No,No,https://www.lcsc.com/product-detail/C15850.html
+C2 C6 C29 C35 C39 C41 C47 C52 C53 C57 C59 C60 C62 C64 C66 C67 C70 C73 C74 C75 C76 C78 C80,100n,Samsung Electro-Mechanics,CL05B104KO5NNNC,C1525,Capacitor_SMD:C_0402_1005Metric,23,23,23,No,No,https://www.lcsc.com/product-detail/C1525.html
+C3 C4 C5 C9 C10 C13 C20 C37 C44 C56 C82,100p,Murata,GRM1555C1H101JA01D,C77177,Capacitor_SMD:C_0402_1005Metric,11,11,11,No,No,https://www.lcsc.com/product-detail/C77177.html
 C7 C11,10n,Samsung Electro-Mechanics,CL05B103KB5NNNC,C15195,Capacitor_SMD:C_0402_1005Metric,2,2,2,No,No,https://www.lcsc.com/product-detail/C15195.html
 C8 C12 C22 C69 C72,1u,Yageo,CC0603KRX5R9BB105,C128624,Capacitor_SMD:C_0603_1608Metric,5,5,5,No,No,https://www.lcsc.com/product-detail/C128624.html
 C14 C15 C16 C17 C18 C19 C21,1n,CCTC,TCC0402COG102J500AT,C18164599,Capacitor_SMD:C_0402_1005Metric,7,7,7,No,No,https://www.lcsc.com/product-detail/C18164599.html
@@ -19,9 +19,10 @@ C42 C43,20p,FH,0402CG200J500NT,C1554,Capacitor_SMD:C_0402_1005Metric,2,2,2,No,No
 C45 C46,DNP,,,,Capacitor_SMD:C_0402_1005Metric,2,0,0,Yes,Yes,
 C48,10u,Chinocera,HGC1206R7106K500NSPJ,C33546013,Capacitor_SMD:C_1206_3216Metric,1,1,1,No,No,https://www.lcsc.com/product-detail/C33546013.html
 C49 C50,22u,Samsung Electro-Mechanics,CL31B226KPHNNNE,C87996,Capacitor_SMD:C_1206_3216Metric,2,2,2,No,No,https://www.lcsc.com/product-detail/C87996.html
-C55,680u,KEMET,ESL687M063AK3AA,C22072917,Capacitor_THT:CP_Radial_D12.5mm_P5.00mm,1,1,1,No,No,https://www.lcsc.com/product-detail/C22072917.html
-C58,220u,Rubycon,25YXF220MFFCT78X11.5,C330939,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,1,1,1,No,No,https://www.lcsc.com/product-detail/C330939.html
-C61 C63 C65,10u,AISHI,ERS1HM100D11OT,C106654,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,3,3,3,No,No,https://www.lcsc.com/product-detail/C106654.html
+C55,680u,Panasonic Industry,EEE-FT1V681UP,,Capacitor_SMD:CP_Elec_10x10.5,1,1,1,No,No,
+C58,220u,Panasonic Industry,EEE-FT1C221AL,,Capacitor_SMD:CP_Elec_6.3x5.8,1,1,1,No,No,
+C77,4.7u,Samsung Electro-Mechanics,CL21B475KAFNNNE,C98195,Capacitor_SMD:C_0805_2012Metric,1,1,1,No,No,https://www.lcsc.com/product-detail/C98195.html
+C79 C81,1u,Samsung Electro-Mechanics,CL10B105KA8NNNC,C29936,Capacitor_SMD:C_0603_1608Metric,2,2,2,No,No,https://www.lcsc.com/product-detail/C29936.html
 D1 D2,PESD24VF1BLYL,Nexperia,PESD24VF1BLYL,C2443373,Diode_SMD:D_SOD-882,2,2,2,No,No,https://www.lcsc.com/product-detail/C2443373.html
 D3,ESDR0502BT1G,onsemi,ESDR0502BT1G,C461789,Package_TO_SOT_SMD:SOT-416,1,1,1,No,No,https://www.lcsc.com/product-detail/C461789.html
 D4,SS56,MDD,SS56,C65009,Diode_SMD:D_SMA,1,1,1,No,No,https://www.lcsc.com/product-detail/C65009.html
@@ -44,7 +45,7 @@ L3,5.6n,Murata,LQG15HS5N6S02D,C85670,Inductor_SMD:L_0402_1005Metric,1,1,1,No,No,
 L5,5.6n,Murata,LQG15HS5N6S02D,C85670,Inductor_SMD:L_0402_1005Metric,1,0,0,Yes,No,https://www.lcsc.com/product-detail/C85670.html
 L6,3.3n,Murata,LQG15HS3N3S02D,C86064,Inductor_SMD:L_0402_1005Metric,1,1,1,No,No,https://www.lcsc.com/product-detail/C86064.html
 L7,68nH,Coilank,AHWC1005J68ND,C54534563,Inductor_SMD:L_0402_1005Metric,1,1,1,No,No,https://www.lcsc.com/product-detail/C54534563.html
-L8,4.7u,cjiang,FNR4030S4R7MT,C167874,Inductor_SMD:L_Changjiang_FNR4030S,1,1,1,No,No,https://www.lcsc.com/product-detail/C167874.html
+L8,6.8u,Bourns,SRN6045TA-6R8M,C2041457,Inductor_SMD:L_Bourns_SRN6045TA,1,1,1,No,No,https://www.lcsc.com/product-detail/C2041457.html
 L9,33u,Sumida,CDRH127/LDNP-330MC,C2452956,FMCW_Radar:L_Sumida_CDRH127-LD,1,1,1,No,No,https://www.lcsc.com/product-detail/C2452956.html
 Q1,SI2300,KUU,SI2300,C2985622,Package_TO_SOT_SMD:SOT-23,1,1,1,No,No,https://www.lcsc.com/product-detail/C2985622.html
 R1 R7 R11 R14 R15 R19 R23 R32 R41 R44 R46 R48 R49 R52 R53 R54 R55 R56 R57,10k,UNI-ROYAL,0402WGF1002TCE,C25744,Resistor_SMD:R_0402_1005Metric,19,19,19,No,No,https://www.lcsc.com/product-detail/C25744.html
@@ -62,6 +63,8 @@ R31,47k,UNI-ROYAL,CQ02WGF4702TCE,C2759783,Resistor_SMD:R_0402_1005Metric,1,1,1,N
 R33,0,UNI-ROYAL,0402WGF0000TCE,C17168,Resistor_SMD:R_0402_1005Metric,1,1,1,No,No,https://www.lcsc.com/product-detail/C17168.html
 R34,10,UNI-ROYAL,PS02W8F100JTCE,C2784788,Resistor_SMD:R_0402_1005Metric,1,1,1,No,No,https://www.lcsc.com/product-detail/C2784788.html
 R45 R47 R50 R51,220,UNI-ROYAL,HP02WAF2200TCE,C2759506,Resistor_SMD:R_0402_1005Metric,4,4,4,No,No,https://www.lcsc.com/product-detail/C2759506.html
+R58,196k,FOJAN,FRC0402F1963TS,C3013157,Resistor_SMD:R_0402_1005Metric,1,1,1,No,No,https://www.lcsc.com/product-detail/C3013157.html
+R59,62k,FOJAN,FRC0402F6202TS,C2909375,Resistor_SMD:R_0402_1005Metric,1,1,1,No,No,https://www.lcsc.com/product-detail/C2909375.html
 U1,BGAP2S20AE6327XTSA1,Infineon,BGAP2S20AE6327XTSA1,,FMCW_Radar:Infineon_PG-TSNP-16-12,1,1,1,No,No,
 U2,ARW621A,Archiwave,ARW621A,C49842520,FMCW_Radar:ARW621A_QFN-20-1EP_4x4mm_P0.5mm_EP2.2x2.2mm,1,1,1,No,No,https://www.lcsc.com/product-detail/C49842520.html
 U3 U4 U6,GS8626-SR,Gainsil,GS8626-SR,C5179660,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,3,3,3,No,No,https://www.lcsc.com/product-detail/C5179660.html
@@ -73,7 +76,7 @@ U11 U14 U15,CAT5171TBI-50GT3,onsemi,CAT5171TBI-50GT3,C154777,Package_TO_SOT_SMD:
 U12,ADE-30+,Mini-Circuits,ADE-30+,C258836,RF_Mini-Circuits:Mini-Circuits_CD542_LandPatternPL-052,1,1,1,No,No,https://www.lcsc.com/product-detail/C258836.html
 U13,LC29HEA,Quectel,LC29HEAMD,,FMCW_Radar:Quectel_LC29H_12.2x16.0mm_24LCC,1,1,1,No,No,
 U16,STM32G474CBT6,STMicroelectronics,STM32G474CBT6,C730123,Package_QFP:LQFP-48_7x7mm_P0.5mm,1,1,1,No,No,https://www.lcsc.com/product-detail/C730123.html
-U17,AP63203WU,Diodes Inc.,AP63203WU-7,C780769,Package_TO_SOT_SMD:TSOT-23-6,1,1,1,No,No,https://www.lcsc.com/product-detail/C780769.html
+U17,AP63200WU,Diodes Inc.,AP63200WU-7,C2071868,Package_TO_SOT_SMD:TSOT-23-6,1,1,1,No,No,https://www.lcsc.com/product-detail/C2071868.html
 U18,AP2112K-2.5TRG1,Diodes Inc.,AP2112K-2.5TRG1,C176945,Package_TO_SOT_SMD:SOT-23-5,1,1,1,No,No,https://www.lcsc.com/product-detail/C176945.html
 U19,LM2596S-5,Texas Instruments,LM2596S-5.0/NOPB,C116713,Package_TO_SOT_SMD:TO-263-5_TabPin3,1,1,1,No,No,https://www.lcsc.com/product-detail/C116713.html
 U20,TCA9546APWR,Texas Instruments,TCA9546APWR,C201653,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,1,1,1,No,No,https://www.lcsc.com/product-detail/C201653.html

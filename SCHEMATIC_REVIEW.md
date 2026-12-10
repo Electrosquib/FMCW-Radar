@@ -1,6 +1,12 @@
 # FMCW Radar — schematic review before layout
 
-## Current recheck — 2026-12-08, AP63203 and new reference designators
+## 3.3 V buck update — 2026-12-10
+
+U17 is now the adjustable **AP63200WU-7** (LCSC **C2071868**). The [datasheet](https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf) Table 1 parts are R58 = 196 kΩ, R59 = 62 kΩ, C82 = 100 pF across R58, and L8 = 6.8 µH. Nominal output is 3.329 V. L8 is Bourns SRN6045TA-6R8M (3.6 A current rating, 5.7 A saturation); its footprint differs from the old inductor. J8 remains 7–24 V DC. Verify rail ripple, load transients, and temperature on hardware.
+
+The exported KiCad netlist confirms FB reaches only the divider midpoint and C82, and all other existing pin connections are unchanged. KiCad 10.0.3 ERC found **0 errors**, 76 library-symbol mismatch warnings, and the existing unused `SPI3_MISO` label warning.
+
+## Archived recheck — 2026-12-08, AP63203 and new reference designators
 
 **Power:** J8 (formerly J7) is the **7–24 V DC input** to both bucks. U17, the fixed 2 A AP63203WU-7, now connects its filtered output directly to `+3V3`. Pin 3 VIN and pin 2 EN are on VBUS; C47 spans BST–SW; L8 runs from SW to the output; pin 1 FB senses plus at C49/C50, not SW. C48 is 10 µF/50 V X7R; C49/C50 are each 22 µF/10 V X7R. J6 is 5 V **output**. Do not use the former 40 V input rating. A power flag on the *filtered output* identifies the driver for ERC.
 

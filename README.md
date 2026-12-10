@@ -8,13 +8,13 @@
 kicad-cli sch erc --severity-all --exit-code-violations -o ERC.rpt "FMCW Radar.kicad_sch"
 ```
 
-[ERC.rpt](ERC.rpt) records **0 errors and 1 warning** (`SPI3_MISO` is unused). See the [current schematic review](SCHEMATIC_REVIEW.md) and [old-to-new reference map](Refdes-map.csv). All 180 references have resolvable footprints with matching numbered pads. U3/U4/U6 each retain their two amplifier units and their power unit. Input J8 now accepts 7–24 V DC and feeds both U17 (3.3 V) and U19 (5 V).
+[ERC.rpt](ERC.rpt) is the December 8 report. See the [current schematic review](SCHEMATIC_REVIEW.md) and [old-to-new reference map](Refdes-map.csv). Input J8 accepts 7–24 V DC and feeds both U17 (AP63200WU-7, nominal 3.3 V) and U19 (5 V).
 
 ## Bill of materials
 
-[BOM.csv](BOM.csv) is regenerated from the saved main sheet by running `python generate_bom.py` from this directory: 180 positions, 173 fitted, 172 to procure as flagged. J4, the fitted GNSS U.FL connector, is excluded from procurement; the minimum buy for the identical J1/J2 covers it.
+[BOM.csv](BOM.csv) is regenerated from the saved main sheet by running `python generate_bom.py` from this directory: 191 positions, 184 fitted, 183 to procure as flagged. J4, the fitted GNSS U.FL connector, is excluded from procurement; the minimum buy for the identical J1/J2 covers it.
 
-[LCSC-quote.csv](LCSC-quote.csv) is the 2026-12-08 USD snapshot for one prototype; [LCSC-order.csv](LCSC-order.csv) is the corresponding upload. The **$53.91** subtotal is for 67 in-stock SKUs (168 procurement positions), after aggregating each SKU and applying minimum buys and multiples. Shipping, tax and unavailable items are excluded. The comparison prioritized total buy cost among checked compatible parts; unit prices at reel quantity were not used. Example: seven 1 nF C0G capacitors require a 10-piece buy at $0.0043/pc instead of 100 at $0.0068/pc. Preserve RF-critical parts where GHz equivalence is unproven. U12 and U17 were out of stock; U1 and U13 need another supplier.
+[LCSC-quote.csv](LCSC-quote.csv) and [LCSC-order.csv](LCSC-order.csv) are the December 8 pricing and order snapshots. They predate the STM32 bypass capacitors, the low-profile capacitor changes, and the AP63200 buck. Use [BOM.csv](BOM.csv) for current part numbers and quantities.
 
 ## Historical review notes — pre-ESP32 revision, superseded
 
