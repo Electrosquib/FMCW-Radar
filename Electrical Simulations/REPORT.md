@@ -1,5 +1,7 @@
 # FMCW radar analog SPICE report
 
+**Revision note:** The decks/results below describe the older hardware. For the ADE-30+ mixer, resistor-biased IF input and STM32 PA0 response, use [if-to-adc.cir](if-to-adc.cir) and the [current schematic recheck](../SCHEMATIC_REVIEW.md). The old C34 fault is fixed; device names in the decks predate the [reference reassignment](../Refdes-map.csv).
+
 [Open the visual report](Schematics%20and%20Signal%20Levels.pdf) for zoomable KiCad schematics, simulation plots, and a final page previewing the PCB mounting outlines. To regenerate it, run `python build_visual_report.py` from this directory with KiCad CLI, ngspice, Matplotlib, NumPy, and pypdf available.
 
 **Fabrication blocker: the mixer IF has no signal connection to an amplifier input.** KiCad's exported netlist puts U11 pin 3, R37 and C34 on `/MIXER_IF`; the other end of C34 is on `+2V5`. U3A+ is driven by the filtered 2.5 V reference, and U3A− only sees its gain network. Any simulated beat at the ADC with the circuit wired this way comes through the reference rail, not a dedicated IF path.

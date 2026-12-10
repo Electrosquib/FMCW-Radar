@@ -1,18 +1,16 @@
-ERC report (2026-12-06T12:45:37, Encoding UTF8)
+ERC report (2026-12-08T12:10:41, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
-[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
-    ; error
-    @(516.89 mm, 153.67 mm): Symbol #PWR060 Pin 1 [Power input, Line]
-[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
-    ; error
-    @(516.89 mm, 161.29 mm): Symbol #PWR061 Pin 1 [Power input, Line]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(288.29 mm, 201.93 mm): Label 'SPI3_MISO'
 
- ** ERC messages: 2  Errors 2  Warnings 0
+ ** ERC messages: 1  Errors 0  Warnings 1
 
  ** Ignored checks:
     - Global label only appears once in the schematic
+    - Symbol pin or wire end off connection grid
     - Four connection points are joined together
     - SPICE model issue
     - Assigned footprint doesn't match footprint filters

@@ -1,0 +1,82 @@
+ADE-30+ loaded IF pin 2 to STM32 PA0; pre-renumbering device names (see ../Refdes-map.csv)
+.include analog.lib
+* ponytail: behavioral GS8626/CAT5171 models, stiff supplies, nominal components,
+* continuous high-impedance ADC input; no mixer conversion or sampled ADC model.
+.param code=128 amp=50u
+V5 v5 0 5
+Vref ref 0 2.5
+Vdac dac 0 2.5
+* 2x Thevenin generator amplitude is approximately amp on the terminated IF pin.
+Vin src 0 DC 0 AC 2 SIN(0 {2*amp} 10k)
+Rmix src mif 50
+R37 mif 0 49.9
+C34 mif biased 1u
+R57 biased ref 10k
+R16 biased f1 1k
+R15 f1 f2 1k
+C29 f1 filt 1n
+C56 f1 filt 100p
+C30 f2 0 560p
+X6b f2 filt filt v5 GS8626
+X3a filt n1 g1 v5 GS8626
+R14 n1 ref 1k
+X7 g1 n1 n1 CAT5171 code={code}
+R3 dac d1 470
+R5 d1 d2 470
+R8 d2 d3 470
+C18 d1 0 1n
+C20 d2 0 1n
+C22 d3 0 1n
+R9 d3 ns 10k
+R10 g1 ns 10k
+R1 sum ns 10k
+X3b ref ns sum v5 GS8626
+X4a sum n2 g2 v5 GS8626
+R24 n2 ref 1k
+X18 g2 n2 n2 CAT5171 code={code}
+X4b g2 n3 bb v5 GS8626
+R17 n3 ref 1k
+X9 bb n3 n3 CAT5171 code={code}
+R25 bb adc 5.1k
+R26 adc 0 8.2k
+C54 adc 0 100p
+.control
+set noaskquit
+foreach setting 255 240 128 0
+  alterparam code=$setting
+  reset
+  ac dec 100 1 10Meg
+  let gain_if = db(v(adc)/v(mif))
+  meas ac g10k find gain_if at=10k
+  meas ac g200k find gain_if at=200k
+  meas ac g250k find gain_if at=250k
+  meas ac g500k find gain_if at=500k
+  meas ac g1m find gain_if at=1Meg
+  meas ac peak_db max gain_if
+  let edge = g10k-3.0103
+  meas ac low_hz when gain_if=$&edge rise=1
+  meas ac high_hz when gain_if=$&edge fall=1
+  echo CAT5171 code $setting (all three)
+end
+alterparam code=128
+foreach amplitude 50u 500u
+  alterparam amp=$amplitude
+  reset
+  tran 0.4u 1m
+  meas tran if_pp pp v(mif) from=0.6m to=1m
+  meas tran adc_lo min v(adc) from=0.6m to=1m
+  meas tran adc_hi max v(adc) from=0.6m to=1m
+  meas tran bb_lo min v(bb) from=0.6m to=1m
+  meas tran bb_hi max v(bb) from=0.6m to=1m
+  if $amplitude = 50u
+    if adc_hi-adc_lo < 0.8 | adc_hi-adc_lo > 1.4
+      echo ERROR: mixer pin to PA0 small-signal transfer changed
+      quit 1
+    end
+  end
+end
+alter Vdac 0
+op
+print v(adc) v(bb)
+.endc
+.end

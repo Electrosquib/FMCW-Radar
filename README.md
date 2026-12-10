@@ -8,15 +8,15 @@
 kicad-cli sch erc --severity-all --exit-code-violations -o ERC.rpt "FMCW Radar.kicad_sch"
 ```
 
-[ERC.rpt](ERC.rpt) records **2 errors and 0 warnings**, with the project rules unchanged. All 147 board references (140 fitted, 7 DNP) have a resolvable footprint and matching symbol pin/footprint pad numbers. The before/after netlists match; only footprint fields changed on the sheet.
+[ERC.rpt](ERC.rpt) records **0 errors and 1 warning** (`SPI3_MISO` is unused). See the [current schematic review](SCHEMATIC_REVIEW.md) and [old-to-new reference map](Refdes-map.csv). All 180 references have resolvable footprints with matching numbered pads. U3/U4/U6 each retain their two amplifier units and their power unit. Input J8 now accepts 7–24 V DC and feeds both U17 (3.3 V) and U19 (5 V).
 
-## Price and stock snapshot — 2026-12-06
+## Bill of materials
 
-[BOM.csv](BOM.csv) reflects the saved main sheet and includes DNP and external-source items. [LCSC-order.csv](LCSC-order.csv) contains 57 in-stock LCSC lines with minimum quantities and order multiples applied for one prototype. The quoted subtotal is **$50.65 USD**, excluding external parts, shipping, and taxes. It prioritizes low checkout cost and low minimums among compatible parts checked; it is not a market-wide lowest-price guarantee. Recheck stock, especially U11 (2 units at check), before placing an order.
+[BOM.csv](BOM.csv) is regenerated from the saved main sheet by running `python generate_bom.py` from this directory: 180 positions, 173 fitted, 172 to procure as flagged. J4, the fitted GNSS U.FL connector, is excluded from procurement; the minimum buy for the identical J1/J2 covers it.
 
-No matching LCSC listing was verified for the bare GNSS module (U13, Quectel LC29HEAMD), U2, U21, or the exact 1.0 mm edge-mount MMCX jack (J8). They are not in the upload CSV. The BOM selects the 2.5 V AP2112K for U5; its schematic purchasing field still points to the 3.3 V SKU. It also specifies a 60 V SMA catch diode for D1 rather than the 40 V part in the schematic link. No cart or order was created.
+[LCSC-quote.csv](LCSC-quote.csv) is the 2026-12-08 USD snapshot for one prototype; [LCSC-order.csv](LCSC-order.csv) is the corresponding upload. The **$53.91** subtotal is for 67 in-stock SKUs (168 procurement positions), after aggregating each SKU and applying minimum buys and multiples. Shipping, tax and unavailable items are excluded. The comparison prioritized total buy cost among checked compatible parts; unit prices at reel quantity were not used. Example: seven 1 nF C0G capacitors require a 10-piece buy at $0.0043/pc instead of 100 at $0.0068/pc. Preserve RF-critical parts where GHz equivalence is unproven. U12 and U17 were out of stock; U1 and U13 need another supplier.
 
-## Second schematic review
+## Historical review notes — pre-ESP32 revision, superseded
 
 1. **GNSS supply and ground are isolated.** U13 VCC and V_BCKP use `+3.3V`, not the driven `+3V3`. U13 pin 24 and its supply bypass capacitors use `Earth`, not board `GND`. The other U13 ground pins use `GND`. Resolve the net mismatch before power-up; a power flag alone does not fix it.
 2. **GNSS-to-MCU logic high is not guaranteed.** U13 TXD1 goes directly to STM32 PA3; ANT_ON similarly goes to PC13. Quectel specifies 2.1 V minimum output high, below STM32’s 2.31 V guaranteed input high at 3.3 V. R30/R31 already divide the opposite UART direction. Verify or translate the two direct inputs.
