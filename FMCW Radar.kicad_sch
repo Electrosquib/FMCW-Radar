@@ -10901,6 +10901,16 @@
 		)
 		(uuid "03474352-51a1-46e9-92d9-8ad3f1169bd5")
 	)
+	(text "Pull PA_EN low before shutdown (Drone ARM channel triggered)"
+		(exclude_from_sim no)
+		(at 415.036 24.892 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "034c2abc-f39c-48b6-9aff-97448f656daa")
+	)
 	(text "Op amps:\nU6 - VCO Buffer, AA LPF\nU3 - BB Gain 1, Summing Follower\nU4 - BB Gain 2, BB Gain 3"
 		(exclude_from_sim no)
 		(at 235.204 129.286 0)
@@ -11321,6 +11331,16 @@
 			)
 		)
 		(uuid "e8e8e202-acee-40fe-8f71-411474f4456b")
+	)
+	(text "<6dBm!"
+		(exclude_from_sim no)
+		(at 383.794 45.466 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "fb304fea-07d2-4ff7-a9b1-d2959071fcac")
 	)
 	(junction
 		(at 107.95 212.09)
