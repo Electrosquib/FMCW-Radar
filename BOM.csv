@@ -19,7 +19,7 @@ C42 C43,20p,FH,0402CG200J500NT,C1554,Capacitor_SMD:C_0402_1005Metric,2,2,2,No,No
 C45 C46,DNP,,,,Capacitor_SMD:C_0402_1005Metric,2,0,0,Yes,Yes,
 C48,10u,Chinocera,HGC1206R7106K500NSPJ,C33546013,Capacitor_SMD:C_1206_3216Metric,1,1,1,No,No,https://www.lcsc.com/product-detail/C33546013.html
 C49 C50,22u,Samsung Electro-Mechanics,CL31B226KPHNNNE,C87996,Capacitor_SMD:C_1206_3216Metric,2,2,2,No,No,https://www.lcsc.com/product-detail/C87996.html
-C55,680u,Panasonic Industry,EEE-FT1V681UP,,Capacitor_SMD:CP_Elec_10x10.5,1,1,1,No,No,
+C55 C84 C85 C86,220u,Ymin,V3MCC0771V221MVTM,C18208551,Capacitor_SMD:CP_Elec_6.3x7.7,4,4,4,No,No,https://www.lcsc.com/product-detail/C18208551.html
 C58,220u,Panasonic Industry,EEE-FT1C221AL,,Capacitor_SMD:CP_Elec_6.3x5.8,1,1,1,No,No,
 C77,4.7u,Samsung Electro-Mechanics,CL21B475KAFNNNE,C98195,Capacitor_SMD:C_0805_2012Metric,1,1,1,No,No,https://www.lcsc.com/product-detail/C98195.html
 C79 C81,1u,Samsung Electro-Mechanics,CL10B105KA8NNNC,C29936,Capacitor_SMD:C_0603_1608Metric,2,2,2,No,No,https://www.lcsc.com/product-detail/C29936.html
@@ -36,7 +36,7 @@ J3,LNA bias trim (optional),hanxia,HX PZ2.54-1x2P ZZ,C32713268,Connector_PinHead
 J4,GNSS Antenna,Hirose,U.FL-R-SMT-1(80),C88374,Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical,1,1,0,No,Yes,https://www.lcsc.com/product-detail/C88374.html
 J5,SWD Programming Header,hanxia,HX PZ-127WV-2x5P,C42391510,Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical,1,1,1,No,No,https://www.lcsc.com/product-detail/C42391510.html
 J6,5 V OUT,hanxia,HX PZ2.54-1x2P ZZ,C32713268,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,1,1,1,No,No,https://www.lcsc.com/product-detail/C32713268.html
-J7,GPIO,XFCN,PZ254V-11-10P,C492409,Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical,1,1,1,No,No,https://www.lcsc.com/product-detail/C492409.html
+J7,GPIO,JST,SM10B-GHS-TB(LF)(SN),C2683602,Connector_JST:JST_GH_SM10B-GHS-TB_1x10-1MP_P1.25mm_Horizontal,1,1,1,No,No,https://www.lcsc.com/product-detail/C2683602.html
 J8,7-24 V DC IN,hanxia,HX PZ2.54-1x2P ZZ,C32713268,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,1,1,1,No,No,https://www.lcsc.com/product-detail/C32713268.html
 J9,XKTF-015-N,XKB Connection,XKTF-015-N,C381082,FMCW_Radar:microSD_XKB_XKTF-015-N,1,1,1,No,No,https://www.lcsc.com/product-detail/C381082.html
 L1 L4,22n,Murata,LQW15AN22NG8ZD,C2044066,Inductor_SMD:L_0402_1005Metric,2,2,2,No,No,https://www.lcsc.com/product-detail/C2044066.html

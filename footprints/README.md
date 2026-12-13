@@ -1,11 +1,13 @@
 # VCO97S8
 
-Library ID: `FMCW_Radar:VCO97S8`.
+Library ID: `FMCW Footprints:VCO97S8`. The project `fp-lib-table` maps
+`FMCW Footprints` to `footprints/FMCW_Radar.pretty`, the single directory for
+custom footprints. No global library entry is required.
 
 Source: https://www.hcixtal.com/uploads/44524/files/VCO97S8.pdf, page 2.
 Uses the manufacturer land-pattern drawing, with pin 1 at upper left.
 This is a 180-degree rotation of the package top-view drawing.
-Body: 7 x 9 mm. No 3D model supplied.
+Body: 7 x 9 mm. A simplified 3D viewer model is linked.
 
 | Pads | Function | Center coordinates, mm | Size, mm |
 |---|---|---|---|
@@ -28,21 +30,32 @@ The schematic uses the same land pattern for the Innotion YSGM233008,
 verified against [its datasheet, page 4](https://www.lcsc.com/datasheet/C52043363.pdf).
 All ground pads, including pad 4, are represented and connected.
 
+## 3D models
+
+`3dmodels/` contains simplified KiCad VRML models for component visualization,
+not manufacturer CAD or STEP clearance data. The USB-C and CD542 mixer
+footprints are from the [KiCad footprint library](https://gitlab.com/kicad/libraries/kicad-footprints),
+licensed under [CC BY-SA 4.0 with the KiCad library exception](https://www.kicad.org/libraries/license/).
+Only their model paths were changed.
+The HRO USB-C STEP file is copied unmodified from KiCad's RoyalBlue54L Feather
+demo under [CERN-OHL-P-2.0](3dmodels/CERN-OHL-P-2.0.txt).
+Board outlines and the bare solder-pad header have no separate component body.
+
 ## Other project footprints
 
 | Library ID | Source |
 |---|---|
-| `FMCW_Radar:Infineon_PG-TSNP-16-12` | [Infineon land pattern](https://www.infineon.com/package/PG-TSNP-16-12) and [BGAP2S20A datasheet](https://www.infineon.com/assets/row/public/documents/30/49/infineon-bgap2s20a-datasheet-en.pdf). Pad 17 is the exposed ground pad. |
-| `FMCW_Radar:DC2337J5010AHF` | [Anaren mounting footprint and configuration 1](https://www.lcsc.com/datasheet/C509396.pdf). Add ground vias at pads 3 and 4 in layout. |
-| `FMCW_Radar:Mini-Circuits_DZ885` | [MCA1-42+ datasheet, page 1](https://www.lcsc.com/datasheet/C34205268.pdf). Route the ground pads and 50 Ω traces per the reference layout. |
-| `FMCW_Radar:SKY67183-396LF` | [Skyworks Figure 35](https://www.lcsc.com/datasheet/C1870735.pdf). Pad 9 is ground; the two unnumbered shapes are paste openings. |
+| `FMCW Footprints:Infineon_PG-TSNP-16-12` | [Infineon land pattern](https://www.infineon.com/package/PG-TSNP-16-12) and [BGAP2S20A datasheet](https://www.infineon.com/assets/row/public/documents/30/49/infineon-bgap2s20a-datasheet-en.pdf). Pad 17 is the exposed ground pad. |
+| `FMCW Footprints:DC2337J5010AHF` | [Anaren mounting footprint and configuration 1](https://www.lcsc.com/datasheet/C509396.pdf). Add ground vias at pads 3 and 4 in layout. |
+| `FMCW Footprints:Mini-Circuits_DZ885` | [MCA1-42+ datasheet, page 1](https://www.lcsc.com/datasheet/C34205268.pdf). Route the ground pads and 50 Ω traces per the reference layout. |
+| `FMCW Footprints:SKY67183-396LF` | [Skyworks Figure 35](https://www.lcsc.com/datasheet/C1870735.pdf). Pad 9 is ground; the two unnumbered shapes are paste openings. |
 
 ## Board outlines
 
 | Footprint | Board size | Mounting |
 |---|---|---|
-| `FMCW_Radar:BoardOutline_30.5x30.5_M3` | 40 × 40 mm | Four holes on a 30.5 × 30.5 mm square |
-| `FMCW_Radar:BoardOutline_2x3_30.5mm_M3` | 70.5 × 40 mm | Six holes on a 30.5 mm grid, two rows by three columns (61 × 30.5 mm across the outer hole centers) |
-| `FMCW_Radar:BoardOutline_Dual_30.5x30.5_M3` | 80 × 40 mm | Eight holes: two 30.5 × 30.5 mm squares, 40 mm center-to-center (9.5 mm between the inner columns) |
+| `FMCW Footprints:BoardOutline_30.5x30.5_M3` | 40 × 40 mm | Four holes on a 30.5 × 30.5 mm square |
+| `FMCW Footprints:BoardOutline_2x3_30.5mm_M3` | 70.5 × 40 mm | Six holes on a 30.5 mm grid, two rows by three columns (61 × 30.5 mm across the outer hole centers) |
+| `FMCW Footprints:BoardOutline_Dual_30.5x30.5_M3` | 80 × 40 mm | Eight holes: two 30.5 × 30.5 mm squares, 40 mm center-to-center (9.5 mm between the inner columns) |
 
 All have Ø3.2 mm non-plated M3 clearance holes, 3 × 3 mm corner chamfers, and a centered origin. Place **one** outline in PCB Editor: its `Edge.Cuts` lines are the actual board perimeter.

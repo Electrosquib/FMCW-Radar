@@ -216,7 +216,7 @@
 		(uuid "f04580e5-0934-4073-ac53-8ece13ce9aa2")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3dmodels/TS-1806SA-2x4x3.8DY-160X.wrl"
+	(model "${KIPRJMOD}/footprints/3dmodels/TS-1806SA-2x4x3.8DY-160X.wrl"
 		(offset
 			(xyz 0 0 0)
 		)

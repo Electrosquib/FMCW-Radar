@@ -31,4 +31,7 @@
 	(pad "SH" smd rect (at 8.7 -0.4) (size 1.2 2.2) (layers "F.Cu" "F.Paste" "F.Mask"))
 	(pad "" np_thru_hole circle (at -4 0) (size 1 1) (drill 1) (layers "*.Cu" "*.Mask"))
 	(pad "" np_thru_hole circle (at 4 0) (size 1 1) (drill 1) (layers "*.Cu" "*.Mask"))
+	(model "${KICAD10_3DMODEL_DIR}/Connector_Card.3dshapes/microSD_HC_Hirose_DM3AT-SF-PEJM5.step"
+		(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))
+	)
 )

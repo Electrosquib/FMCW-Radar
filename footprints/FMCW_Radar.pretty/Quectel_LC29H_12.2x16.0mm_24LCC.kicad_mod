@@ -38,4 +38,7 @@
 	(pad "22" smd roundrect (at 6.1 -4.8) (size 2.5 0.8) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.5))
 	(pad "23" smd roundrect (at 6.1 -5.9) (size 2.5 0.8) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.5))
 	(pad "24" smd roundrect (at 6.1 -7) (size 2.5 0.8) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.5))
+	(model "${KICAD10_3DMODEL_DIR}/RF_Module.3dshapes/ESP32-C3-WROOM-02.step"
+		(offset (xyz 0 0 0)) (scale (xyz 0.678 0.8 0.8125)) (rotate (xyz 0 0 0))
+	)
 )

@@ -16,4 +16,7 @@
 	(pad "8" smd rect (at 0 -2.68) (size 0.76 2.16) (layers "F.Cu" "F.Paste" "F.Mask"))
 	(pad "9" smd rect (at -1.27 -2.68) (size 0.76 2.16) (layers "F.Cu" "F.Paste" "F.Mask"))
 	(pad "10" smd rect (at -2.54 -2.68) (size 0.76 2.16) (layers "F.Cu" "F.Paste" "F.Mask"))
+	(model "${KIPRJMOD}/footprints/3dmodels/Mini-Circuits_DZ885.wrl"
+		(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))
+	)
 )

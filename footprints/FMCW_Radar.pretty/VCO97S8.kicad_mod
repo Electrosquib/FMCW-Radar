@@ -261,5 +261,8 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "49f7b3d8-972c-4f6b-b195-10ec969f3376")
 	)
+	(model "${KICAD10_3DMODEL_DIR}/Oscillator.3dshapes/Oscillator_SMD_Abracon_ASV-4Pin_7.0x5.1mm.step"
+		(offset (xyz 0 0 0)) (scale (xyz 1.0 1.765 2.6)) (rotate (xyz 0 0 0))
+	)
 	(embedded_fonts no)
 )

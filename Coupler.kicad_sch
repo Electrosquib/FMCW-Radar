@@ -171,7 +171,7 @@
 					)
 				)
 			)
-			(property "Footprint" "FMCW_Radar:DC2337J5010AHF"
+			(property "Footprint" "FMCW Footprints:DC2337J5010AHF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -815,7 +815,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FMCW_Radar:DC2337J5010AHF"
+		(property "Footprint" "FMCW Footprints:DC2337J5010AHF"
 			(at 88.9 76.2 0)
 			(hide yes)
 			(show_name no)
