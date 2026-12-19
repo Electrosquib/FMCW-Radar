@@ -57,5 +57,6 @@ Board outlines and the bare solder-pad header have no separate component body.
 | `FMCW Footprints:BoardOutline_30.5x30.5_M3` | 40 × 40 mm | Four holes on a 30.5 × 30.5 mm square |
 | `FMCW Footprints:BoardOutline_2x3_30.5mm_M3` | 70.5 × 40 mm | Six holes on a 30.5 mm grid, two rows by three columns (61 × 30.5 mm across the outer hole centers) |
 | `FMCW Footprints:BoardOutline_Dual_30.5x30.5_M3` | 80 × 40 mm | Eight holes: two 30.5 × 30.5 mm squares, 40 mm center-to-center (9.5 mm between the inner columns) |
+| `FMCW Footprints:BoardOutline_4x2_30.5mm_M3` | 101 × 40 mm | Eight holes on a 30.5 mm grid, two rows by four columns (91.5 × 30.5 mm across the outer hole centers; three 30.5 × 30.5 mm sections) |
 
-All have Ø3.2 mm non-plated M3 clearance holes, 3 × 3 mm corner chamfers, and a centered origin. Place **one** outline in PCB Editor: its `Edge.Cuts` lines are the actual board perimeter.
+All have Ø3.2 mm non-plated M3 clearance holes, 3 × 3 mm corner chamfers, and a centered origin. The `4x2` outline also carries 0.3 mm F.SilkS + B.SilkS rings (1.75 mm radius, Ø3.5 mm) around each hole. Place **one** outline in PCB Editor: its `Edge.Cuts` lines are the actual board perimeter.
