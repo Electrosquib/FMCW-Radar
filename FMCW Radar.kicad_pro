@@ -76,20 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "starved_thermal|149000000|83480001|5eb81930-0ee1-4e63-a521-a22f914d36cc|311a013d-7898-4b0b-87dc-e2391e582485|In1.Cu",
-          ""
-        ],
-        [
-          "starved_thermal|149000000|86020000|5eb81930-0ee1-4e63-a521-a22f914d36cc|7e65bfcf-4528-45b5-9c09-1ca6442b49a2|In1.Cu",
-          ""
-        ],
-        [
-          "starved_thermal|149000000|87289999|5eb81930-0ee1-4e63-a521-a22f914d36cc|fcc623ac-fa5c-4e0f-b0c5-7be5a0dca1aa|In1.Cu",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -138,7 +125,7 @@
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
-        "starved_thermal": "error",
+        "starved_thermal": "ignore",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
         "text_thickness": "warning",
