@@ -1,0 +1,12 @@
+{
+  "cmake.generator": "Ninja",
+  "cmake.buildDirectory": "${workspaceFolder}/build",
+  "cmake.configureOnOpen": true,
+  "cmake.cmakePath": "cmake",
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+  "cortex-debug.openocdPath": "C:/Users/Levi Farinas/scoop/shims/openocd.exe",
+  "cortex-debug.armToolchainPath": "C:/Users/Levi Farinas/AppData/Local/Arm/bin",
+  "files.associations": {
+    "*.ld": "linker-script"
+  }
+}

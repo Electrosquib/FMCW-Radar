@@ -1,0 +1,59 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Configure (CMake)",
+      "type": "process",
+      "command": "cmake",
+      "args": ["-S", "${workspaceFolder}", "-B", "${workspaceFolder}/build", "-G", "Ninja"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Build (CMake)",
+      "type": "process",
+      "command": "cmake",
+      "args": ["--build", "${workspaceFolder}/build"],
+      "dependsOn": "Configure (CMake)",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Flash (ST-Link via OpenOCD)",
+      "type": "process",
+      "command": "openocd",
+      "args": [
+        "-f", "interface/stlink.cfg",
+        "-f", "target/stm32g4x.cfg",
+        "-c", "program build/stm32g474cb-firmware.elf verify reset exit"
+      ],
+      "dependsOn": "Build (CMake)",
+      "problemMatcher": []
+    },
+    {
+      "label": "Simulator: start (Renode GUI)",
+      "type": "process",
+      "command": "python",
+      "args": ["sim/run_sim.py"],
+      "dependsOn": "Build (CMake)",
+      "problemMatcher": []
+    },
+    {
+      "label": "Simulator: trace 1 s (headless)",
+      "type": "process",
+      "command": "python",
+      "args": ["sim/verify.py", "1"],
+      "dependsOn": "Build (CMake)",
+      "problemMatcher": []
+    },
+    {
+      "label": "Simulator: stop (Renode)",
+      "type": "process",
+      "command": "powershell",
+      "args": [
+        "-NoProfile", "-Command",
+        "Get-Process renode -ErrorAction SilentlyContinue | Stop-Process -Force"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

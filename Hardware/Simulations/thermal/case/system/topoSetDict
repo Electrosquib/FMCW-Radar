@@ -1,0 +1,28 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      topoSetDict;
+}
+
+actions
+(
+    { name boardSet; type cellSet; action new; source boxToCell;
+      box (0.0001 0.0001 -0.00159) (0.1009 0.0399 -0.0001); }
+    { name board; type cellZoneSet; action new; source setToCellZone; set boardSet; }
+    { name airSet; type cellSet; action new; source boxToCell;
+      box (-0.020 -0.020 -0.026) (0.121 0.060 -0.0017); }
+    { name airSet; type cellSet; action add; source boxToCell;
+      box (-0.020 -0.020 0.0001) (0.121 0.060 0.044); }
+    { name airSet; type cellSet; action add; source boxToCell;
+      box (-0.020 -0.020 -0.0017) (-0.0001 0.060 0.0001); }
+    { name airSet; type cellSet; action add; source boxToCell;
+      box (0.1011 -0.020 -0.0017) (0.121 0.060 0.0001); }
+    { name airSet; type cellSet; action add; source boxToCell;
+      box (0.0 -0.020 -0.0017) (0.101 -0.0001 0.0001); }
+    { name airSet; type cellSet; action add; source boxToCell;
+      box (0.0 0.0401 -0.0017) (0.101 0.060 0.0001); }
+    { name air; type cellZoneSet; action new; source setToCellZone; set airSet; }
+);

@@ -1,0 +1,42 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "system/board";
+    object      topoSetDict;
+}
+
+actions
+(
+    { name src_U5Set; type cellSet; action new; source boxToCell;
+      box (0.07740 0.00960 -0.00085) (0.08750 0.01840 -1e-06); }
+    { name src_U19Set; type cellSet; action new; source boxToCell;
+      box (0.00967 0.01460 -0.00085) (0.02583 0.02540 -1e-06); }
+    { name src_U17Set; type cellSet; action new; source boxToCell;
+      box (0.02881 0.02705 -0.00085) (0.03241 0.02955 -1e-06); }
+    { name src_U1Set; type cellSet; action new; source boxToCell;
+      box (0.08381 0.00349 -0.00085) (0.08700 0.00669 -1e-06); }
+    { name src_U10Set; type cellSet; action new; source boxToCell;
+      box (0.08693 0.03220 -0.00085) (0.08888 0.03430 -1e-06); }
+    { name src_U2Set; type cellSet; action new; source boxToCell;
+      box (0.09372 0.01318 -0.00085) (0.09832 0.01778 -1e-06); }
+    { name src_U8Set; type cellSet; action new; source boxToCell;
+      box (0.09212 0.00755 -0.00085) (0.09360 0.01145 -1e-06); }
+    { name src_U22Set; type cellSet; action new; source boxToCell;
+      box (0.02380 0.01180 -0.00085) (0.03070 0.01620 -1e-06); }
+    { name src_U16Set; type cellSet; action new; source boxToCell;
+      box (0.01585 0.02410 -0.00085) (0.02565 0.03390 -1e-06); }
+    { name src_U18Set; type cellSet; action new; source boxToCell;
+      box (0.01106 0.01100 -0.00085) (0.01466 0.01350 -1e-06); }
+    { name src_U5; type cellZoneSet; action new; source setToCellZone; set src_U5Set; }
+    { name src_U19; type cellZoneSet; action new; source setToCellZone; set src_U19Set; }
+    { name src_U17; type cellZoneSet; action new; source setToCellZone; set src_U17Set; }
+    { name src_U1; type cellZoneSet; action new; source setToCellZone; set src_U1Set; }
+    { name src_U10; type cellZoneSet; action new; source setToCellZone; set src_U10Set; }
+    { name src_U2; type cellZoneSet; action new; source setToCellZone; set src_U2Set; }
+    { name src_U8; type cellZoneSet; action new; source setToCellZone; set src_U8Set; }
+    { name src_U22; type cellZoneSet; action new; source setToCellZone; set src_U22Set; }
+    { name src_U16; type cellZoneSet; action new; source setToCellZone; set src_U16Set; }
+    { name src_U18; type cellZoneSet; action new; source setToCellZone; set src_U18Set; }
+);

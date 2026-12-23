@@ -1,0 +1,69 @@
+References,MPN,LCSC Part Number,Need (3 boards),Stock,MOQ,Order Multiple,Order Qty,USD per piece,USD line total,Status,Source
+C1 C30 C38 C40 C51 C54 C61 C63 C65 C71,CL21A106KAYNNNE,C15850,30,1179160,20,20,40,0.0222,0.89,OK,https://www.lcsc.com/product-detail/C15850.html
+C2 C6 C29 C39 C41 C47 C52 C53 C59 C60 C62 C64 C66 C70 C73 C74 C75 C76 C78 C80,CL05B104KO5NNNC,C1525,60,28689226,100,100,100,0.0022,0.22,OK,https://www.lcsc.com/product-detail/C1525.html
+C3 C4 C5 C9 C10 C13 C20 C37 C83,GRM1555C1H101JA01D,C77177,27,1201600,100,100,100,0.0099,0.99,OK,https://www.lcsc.com/product-detail/C77177.html
+C7 C11,CL05B103KB5NNNC,C15195,6,4616114,100,100,100,0.0030,0.30,OK,https://www.lcsc.com/product-detail/C15195.html
+C8 C12 C22 C72,CC0603KRX5R9BB105,C128624,12,23220,20,20,20,0.0204,0.41,OK,https://www.lcsc.com/product-detail/C128624.html
+C14 C15 C16 C17 C18 C19 C21,TCC0402COG102J500AT,C18164599,21,11170,10,10,30,0.0043,0.13,OK,https://www.lcsc.com/product-detail/C18164599.html
+C23,0402CG1R8C500NT,C1553,3,96100,100,100,100,0.0026,0.26,OK,https://www.lcsc.com/product-detail/C1553.html
+C24,GRM1555C1H220JA01D,C76960,3,206400,100,100,100,0.0044,0.44,OK,https://www.lcsc.com/product-detail/C76960.html
+C25,GJM1555C1H5R0BB01D,C161328,3,11200,50,50,50,0.0206,1.03,OK,https://www.lcsc.com/product-detail/C161328.html
+C26,CC0603JRNPO9BN561,C107054,3,204700,100,100,100,0.0064,0.64,OK,https://www.lcsc.com/product-detail/C107054.html
+C28,GJM1555C1HR40WB01D,C88900,3,8970,10,10,10,0.0767,0.77,OK,https://www.lcsc.com/product-detail/C88900.html
+C31,GRM1555C1H100JA01D,C76946,3,299600,100,100,100,0.0077,0.77,OK,https://www.lcsc.com/product-detail/C76946.html
+C33,GRM155C80J475MEAAD,C464981,3,1,20,20,0,0.0410,,OOS at LCSC -> drop-in quoted,https://www.lcsc.com/product-detail/C464981.html
+C33,GRM155C80J475MEAAD,C380302,3,238050,50,50,50,0.0047,0.24,OK (drop-in for GRM155C80J475MEAAD),https://www.lcsc.com/product-detail/C380302.html
+C42 C43,0402CG200J500NT,C1554,6,556800,100,100,100,0.0017,0.17,OK,https://www.lcsc.com/product-detail/C1554.html
+C48,HGC1206R7106K500NSPJ,C33546013,3,261290,5,5,5,0.0943,0.47,OK,https://www.lcsc.com/product-detail/C33546013.html
+C49 C50,CL31B226KPHNNNE,C87996,6,158615,5,5,10,0.0669,0.67,OK,https://www.lcsc.com/product-detail/C87996.html
+C55 C84 C85 C86,V3MCC0771V221MVTM,C18208551,12,5250,5,5,15,0.4005,6.01,OK,https://www.lcsc.com/product-detail/C18208551.html
+C58,EEE-FT1C221AL,C1881587,3,0,1,1,0,0.2344,,OOS at LCSC -> drop-in quoted,https://www.lcsc.com/product-detail/C1881587.html
+C58,EEE-FT1C221AL,C42400405,3,130,5,5,5,0.1689,0.84,OK (drop-in for EEE-FT1C221AL),https://www.lcsc.com/product-detail/C42400405.html
+C77,CL21B475KAFNNNE,C98195,3,135600,20,20,20,0.0361,0.72,OK,https://www.lcsc.com/product-detail/C98195.html
+C79 C81,CL10B105KA8NNNC,C29936,6,4530970,10,10,10,0.0083,0.08,OK,https://www.lcsc.com/product-detail/C29936.html
+D1 D2,PESD24VF1BLYL,C2443373,6,456040,20,20,20,0.0348,0.70,OK,https://www.lcsc.com/product-detail/C2443373.html
+D4,SS56,C65009,3,210610,10,10,10,0.0515,0.52,OK,https://www.lcsc.com/product-detail/C65009.html
+J1,U.FL-R-SMT-1(80),C88374,3,245020,5,5,5,0.1016,0.51,OK,https://www.lcsc.com/product-detail/C88374.html
+J2,U.FL-R-SMT-1(80),C88374,3,245020,5,5,5,0.1016,0.51,OK,https://www.lcsc.com/product-detail/C88374.html
+J4,TYPE-C-31-M-12,C165948,3,213210,5,5,5,0.1888,0.94,OK,https://www.lcsc.com/product-detail/C165948.html
+J5,HX PZ-127WV-2x5P,C42391510,3,1500,5,5,5,0.0803,0.40,OK,https://www.lcsc.com/product-detail/C42391510.html
+J6,HX PZ2.54-1x2P ZZ,C32713268,3,162710,5,5,5,0.0157,0.08,OK,https://www.lcsc.com/product-detail/C32713268.html
+J7,SM10B-GHS-TB(LF)(SN),C2683602,3,31965,5,5,5,0.3917,1.96,OK,https://www.lcsc.com/product-detail/C2683602.html
+J8,HX PZ2.54-1x2P ZZ,C32713268,3,162710,5,5,5,0.0157,0.08,OK,https://www.lcsc.com/product-detail/C32713268.html
+J9,XKTF-015-N,C381082,3,18195,5,5,5,0.1473,0.74,OK,https://www.lcsc.com/product-detail/C381082.html
+J10,SM10B-GHS-TB(LF)(SN),C2683602,3,31965,5,5,5,0.3917,1.96,OK,https://www.lcsc.com/product-detail/C2683602.html
+L1 L4,LQW15AN22NG8ZD,C2044066,6,20190,5,5,10,0.1075,1.07,OK,https://www.lcsc.com/product-detail/C2044066.html
+L2,LQG15HS2N7C02D,C2043511,3,5100,20,20,20,0.0233,0.47,OK,https://www.lcsc.com/product-detail/C2043511.html
+L3,LQG15HS5N6S02D,C85670,3,312000,50,50,50,0.0203,1.01,OK,https://www.lcsc.com/product-detail/C85670.html
+L6,LQG15HS3N3S02D,C86064,3,61700,50,50,50,0.0213,1.06,OK,https://www.lcsc.com/product-detail/C86064.html
+L8,SRN6045TA-6R8M,C2041457,3,2645,1,1,3,0.5433,1.63,OK,https://www.lcsc.com/product-detail/C2041457.html
+L9,CDRH127/LDNP-330MC,C2452956,3,3813,1,1,3,0.7246,2.17,OK,https://www.lcsc.com/product-detail/C2452956.html
+R1 R7 R11 R14 R15 R19 R23 R32 R41 R52 R53 R54 R55 R56 R57,0402WGF1002TCE,C25744,45,12576500,100,100,100,0.0010,0.10,OK,https://www.lcsc.com/product-detail/C25744.html
+R2 R3 R4 R12 R13 R21 R26 R27,0402WGF1001TCE,C11702,24,8933200,100,100,100,0.0010,0.10,OK,https://www.lcsc.com/product-detail/C11702.html
+R5,0402WGF1500TCE,C25082,3,304500,100,100,100,0.0012,0.12,OK,https://www.lcsc.com/product-detail/C25082.html
+R6 R22 R25 R28 R29,0402WGF5101TCE,C25905,15,5735400,100,100,100,0.0008,0.08,OK,https://www.lcsc.com/product-detail/C25905.html
+R8 R9 R10,0402WGF4700TCE,C25117,9,1046400,100,100,100,0.0010,0.10,OK,https://www.lcsc.com/product-detail/C25117.html
+R16,TC0325D499JT5F,C2989143,3,4500,10,10,10,0.0108,0.11,OK,https://www.lcsc.com/product-detail/C2989143.html
+R17,PS02W8F1000TCE,C2784782,3,3500,10,10,10,0.0030,0.03,OK,https://www.lcsc.com/product-detail/C2784782.html
+R20 R24 R31,TC0350F8201T5F,C2989289,9,2650,10,10,10,0.0057,0.06,OK,https://www.lcsc.com/product-detail/C2989289.html
+R30,0402WGF2001TCE,C4109,3,5948700,100,100,100,0.0019,0.19,OK,https://www.lcsc.com/product-detail/C4109.html
+R35 R36 R37 R38 R39 R40 R42 R43,CQ02WGF4701TCE,C2765614,24,94000,100,100,100,0.0010,0.10,OK,https://www.lcsc.com/product-detail/C2765614.html
+R58,FRC0402F1963TS,C3013157,3,37600,100,100,100,0.0009,0.09,OK,https://www.lcsc.com/product-detail/C3013157.html
+R59,FRC0402F6202TS,C2909375,3,256900,100,100,100,0.0009,0.09,OK,https://www.lcsc.com/product-detail/C2909375.html
+U2,ARW621A,C49842520,3,1758,1,1,3,1.0608,3.18,OK,https://www.lcsc.com/product-detail/C49842520.html
+U3 U4 U6,GS8626-SR,C5179660,9,1825,5,5,10,0.2061,2.06,OK,https://www.lcsc.com/product-detail/C5179660.html
+U5,YSGM233008,C52043363,3,1818,1,1,3,1.5460,4.64,OK,https://www.lcsc.com/product-detail/C52043363.html
+U7 U9,FM8625H,C2857391,6,45970,10,10,10,0.0832,0.83,OK,https://www.lcsc.com/product-detail/C2857391.html
+U8,PGA-102+,C3193264,3,63,1,1,3,3.4926,10.48,OK,https://www.lcsc.com/product-detail/C3193264.html
+U11 U14 U15,CAT5171TBI-50GT3,C154777,9,4262,1,1,9,0.6924,6.23,OK,https://www.lcsc.com/product-detail/C154777.html
+U13,USBLC6-2SC6,C7519,3,35485,5,5,5,0.1628,0.81,OK,https://www.lcsc.com/product-detail/C7519.html
+U16,STM32G474CBT6,C730123,3,980,1,1,3,4.3585,13.08,OK,https://www.lcsc.com/product-detail/C730123.html
+U17,AP63200WU-7,C2071868,3,10794,1,1,3,1.1757,3.53,OK,https://www.lcsc.com/product-detail/C2071868.html
+U18,AP2112K-2.5TRG1,C176945,3,1720,5,5,5,0.2209,1.10,OK,https://www.lcsc.com/product-detail/C176945.html
+U19,LM2596S-5.0/NOPB,C116713,3,1933,1,1,3,1.6529,4.96,OK,https://www.lcsc.com/product-detail/C116713.html
+U20,TCA9546APWR,C201653,3,10826,1,1,3,0.9518,2.86,OK,https://www.lcsc.com/product-detail/C201653.html
+U22,APS6404L-3SQR-SN,C5333729,3,777,1,1,3,4.2963,12.89,OK,https://www.lcsc.com/product-detail/C5333729.html
+Y1,XC32M4-8.000-F20NJDT,C2916927,3,20645,5,5,5,0.1983,0.99,OK,https://www.lcsc.com/product-detail/C2916927.html
+U1,BGAP2S20AE6327XTSA1,,3,0,,,0,,,Not orderable at LCSC - buy at Digikey (price not scraped),https://www.digikey.com/en/products/detail/infineon-technologies/BGAP2S20AE6327XTSA1/20841908
+U10,SKY67183-396LF,C1870735,3,0,,,0,3.0174,,Not orderable at LCSC - buy at Digikey (price not scraped),https://www.digikey.com/en/products/detail/skyworks-solutions-inc/SKY67183-396LF/12179912
+U12,ADE-30+,C258836,3,0,,,0,10.9332,,Not orderable at LCSC - buy at Digikey (price not scraped),https://www.digikey.com/en/products/detail/mini-circuits/ADE-30/13926997?s=N4IgTCBcDaIIYBMCmBaAzCAugXyA

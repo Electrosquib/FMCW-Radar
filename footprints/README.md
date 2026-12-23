@@ -47,6 +47,7 @@ Board outlines and the bare solder-pad header have no separate component body.
 |---|---|
 | `FMCW Footprints:Infineon_PG-TSNP-16-12` | [Infineon land pattern](https://www.infineon.com/package/PG-TSNP-16-12) and [BGAP2S20A datasheet](https://www.infineon.com/assets/row/public/documents/30/49/infineon-bgap2s20a-datasheet-en.pdf). Pad 17 is the exposed ground pad. |
 | `FMCW Footprints:DC2337J5010AHF` | [Anaren mounting footprint and configuration 1](https://www.lcsc.com/datasheet/C509396.pdf). Add ground vias at pads 3 and 4 in layout. |
+| `FMCW Footprints:BD2130J5050AHF` | [TTM/Anaren mounting footprint](https://cdn.ttm.com/repository/products/wireless-xinger/balun-transformers/BD2130J5050AHF/BD2130J5050AHF.pdf) for the 2.1–3.0 GHz 50:50 Ω 0805 balun. Same 6-pad J-package land pattern as `DC2337J5010AHF`: pads 0.41 × 0.33 mm, 0.66 mm column pitch, 0.99 mm row spacing. Pin 1 is bottom-left, marker at left; pads 2 (GND/DC) and 5 (GND) are the middle column where the ground vias go. Pin 6 is NC. |
 | `FMCW Footprints:Mini-Circuits_DZ885` | [MCA1-42+ datasheet, page 1](https://www.lcsc.com/datasheet/C34205268.pdf). Route the ground pads and 50 Ω traces per the reference layout. |
 | `FMCW Footprints:SKY67183-396LF` | [Skyworks Figure 35](https://www.lcsc.com/datasheet/C1870735.pdf). Pad 9 is ground; the two unnumbered shapes are paste openings. |
 

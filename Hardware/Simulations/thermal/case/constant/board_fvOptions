@@ -1,0 +1,139 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "constant/board";
+    object      fvOptions;
+}
+
+
+src_U5
+{
+    type            scalarSemiImplicitSource;
+    active          true;
+    selectionMode   cellZone;
+    cellZone        src_U5;
+    volumeMode      absolute;
+    injectionRateSuSp
+    {
+        h   ( 0.0173702 0 );
+    }
+}
+
+src_U19
+{
+    type            scalarSemiImplicitSource;
+    active          true;
+    selectionMode   cellZone;
+    cellZone        src_U19;
+    volumeMode      absolute;
+    injectionRateSuSp
+    {
+        h   ( 0.00542817 0 );
+    }
+}
+
+src_U17
+{
+    type            scalarSemiImplicitSource;
+    active          true;
+    selectionMode   cellZone;
+    cellZone        src_U17;
+    volumeMode      absolute;
+    injectionRateSuSp
+    {
+        h   ( 0.0260552 0 );
+    }
+}
+
+src_U1
+{
+    type            scalarSemiImplicitSource;
+    active          true;
+    selectionMode   cellZone;
+    cellZone        src_U1;
+    volumeMode      absolute;
+    injectionRateSuSp
+    {
+        h   ( 0.0338718 0 );
+    }
+}
+
+src_U10
+{
+    type            scalarSemiImplicitSource;
+    active          true;
+    selectionMode   cellZone;
+    cellZone        src_U10;
+    volumeMode      absolute;
+    injectionRateSuSp
+    {
+        h   ( 0.0312663 0 );
+    }
+}
+
+src_U2
+{
+    type            scalarSemiImplicitSource;
+    active          true;
+    selectionMode   cellZone;
+    cellZone        src_U2;
+    volumeMode      absolute;
+    injectionRateSuSp
+    {
+        h   ( 0.00390829 0 );
+    }
+}
+
+src_U8
+{
+    type            scalarSemiImplicitSource;
+    active          true;
+    selectionMode   cellZone;
+    cellZone        src_U8;
+    volumeMode      absolute;
+    injectionRateSuSp
+    {
+        h   ( 0.0781657 0 );
+    }
+}
+
+src_U22
+{
+    type            scalarSemiImplicitSource;
+    active          true;
+    selectionMode   cellZone;
+    cellZone        src_U22;
+    volumeMode      absolute;
+    injectionRateSuSp
+    {
+        h   ( 0.00347403 0 );
+    }
+}
+
+src_U16
+{
+    type            scalarSemiImplicitSource;
+    active          true;
+    selectionMode   cellZone;
+    cellZone        src_U16;
+    volumeMode      absolute;
+    injectionRateSuSp
+    {
+        h   ( 0.00390829 0 );
+    }
+}
+
+src_U18
+{
+    type            scalarSemiImplicitSource;
+    active          true;
+    selectionMode   cellZone;
+    cellZone        src_U18;
+    volumeMode      absolute;
+    injectionRateSuSp
+    {
+        h   ( 0.00781657 0 );
+    }
+}

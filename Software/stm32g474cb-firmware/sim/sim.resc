@@ -1,0 +1,22 @@
+# Renode script: STM32G474CB simulator — GUI/free-run session with GDB server.
+# Started by VS Code task "Simulator: start (Renode GUI)" (sim/run_sim.py),
+# which runs Renode from the project root so these relative paths resolve.
+# Headless trace run: sim/verify.resc (sim/verify.py).
+
+mach create "stm32g474cb"
+machine LoadPlatformDescription @sim/stm32g474cb.repl
+sysbus LoadELF @build/stm32g474cb-firmware.elf
+
+# Flow tracing: every register access to these peripherals goes to the console.
+# gpioPortA shows each LED toggle (BitSet/Reset writes); rcc shows clock enables.
+sysbus LogPeripheralAccess gpioPortA
+sysbus LogPeripheralAccess rcc
+# sysbus LogPeripheralAccess usart1
+# showAnalyzer usart1      # UART terminal window (for the GUI session)
+
+# GDB server for VS Code "Debug in simulator (Renode)" (cortex-debug, external).
+machine StartGdbServer 3333
+
+# Free-run right away. Renode GUI: pause/step from the toolbar; the monitor
+# window takes commands like `sysbus.gpioPortA`, `peripherals`, `pause`.
+start

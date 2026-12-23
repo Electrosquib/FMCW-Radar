@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Levi Farinas/Documents/GitHub/FMCW Radar/FMCW Radar/Software/stm32-firmware/build/Debug/cmake_install.cmake",
+		"C:/Users/Levi Farinas/Documents/GitHub/FMCW Radar/FMCW Radar/Software/stm32-firmware/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

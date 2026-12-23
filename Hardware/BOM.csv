@@ -1,0 +1,72 @@
+References,Value,Manufacturer,MPN,LCSC Part Number,LCSC Link,Digikey Link,KiCad Footprint,Design Qty,Fitted Qty (1 board),BOM Qty (1 board),Qty for 3 boards,DNP,Exclude From BOM
+C1 C30 C38 C40 C51 C54 C61 C63 C65 C71,10u,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,https://www.lcsc.com/product-detail/C15850.html,,Capacitor_SMD:C_0805_2012Metric,10,10,10,30,No,No
+C2 C6 C29 C39 C41 C47 C52 C53 C59 C60 C62 C64 C66 C70 C73 C74 C75 C76 C78 C80,100n,Samsung Electro-Mechanics,CL05B104KO5NNNC,C1525,https://www.lcsc.com/product-detail/C1525.html,,Capacitor_SMD:C_0402_1005Metric,20,20,20,60,No,No
+C3 C4 C5 C9 C10 C13 C20 C37 C83,100p,Murata,GRM1555C1H101JA01D,C77177,https://www.lcsc.com/product-detail/C77177.html,,Capacitor_SMD:C_0402_1005Metric,9,9,9,27,No,No
+C7 C11,10n,Samsung Electro-Mechanics,CL05B103KB5NNNC,C15195,https://www.lcsc.com/product-detail/C15195.html,,Capacitor_SMD:C_0402_1005Metric,2,2,2,6,No,No
+C8 C12 C22 C72,1u,Yageo,CC0603KRX5R9BB105,C128624,https://www.lcsc.com/product-detail/C128624.html,,Capacitor_SMD:C_0603_1608Metric,4,4,4,12,No,No
+C14 C15 C16 C17 C18 C19 C21,1n,CCTC,TCC0402COG102J500AT,C18164599,https://www.lcsc.com/product-detail/C18164599.html,,Capacitor_SMD:C_0402_1005Metric,7,7,7,21,No,No
+C23,1.8p,FH,0402CG1R8C500NT,C1553,https://www.lcsc.com/product-detail/C1553.html,,Capacitor_SMD:C_0402_1005Metric,1,1,1,3,No,No
+C24,22p,Murata,GRM1555C1H220JA01D,C76960,https://www.lcsc.com/product-detail/C76960.html,,Capacitor_SMD:C_0402_1005Metric,1,1,1,3,No,No
+C25,5p,Murata,GJM1555C1H5R0BB01D,C161328,https://www.lcsc.com/product-detail/C161328.html,,Capacitor_SMD:C_0402_1005Metric,1,1,1,3,No,No
+C26,560p,Yageo,CC0603JRNPO9BN561,C107054,https://www.lcsc.com/product-detail/C107054.html,,Capacitor_SMD:C_0603_1608Metric,1,1,1,3,No,No
+C27,1.8p,FH,0402CG1R8C500NT,C1553,https://www.lcsc.com/product-detail/C1553.html,,Capacitor_SMD:C_0402_1005Metric,1,0,0,0,Yes,Yes
+C28,.4p,Murata,GJM1555C1HR40WB01D,C88900,https://www.lcsc.com/product-detail/C88900.html,,Capacitor_SMD:C_0402_1005Metric,1,1,1,3,No,No
+C31,10p,Murata,GRM1555C1H100JA01D,C76946,https://www.lcsc.com/product-detail/C76946.html,,Capacitor_SMD:C_0402_1005Metric,1,1,1,3,No,No
+C32,100n,Samsung Electro-Mechanics,CL05B104KO5NNNC,C1525,https://www.lcsc.com/product-detail/C1525.html,,Capacitor_SMD:C_0402_1005Metric,1,0,0,0,Yes,Yes
+C33,4.7u,Murata,GRM155C80J475MEAAD,C464981,https://www.lcsc.com/product-detail/C464981.html,,Capacitor_SMD:C_0402_1005Metric,1,1,1,3,No,No
+C42 C43,20p,FH,0402CG200J500NT,C1554,https://www.lcsc.com/product-detail/C1554.html,,Capacitor_SMD:C_0402_1005Metric,2,2,2,6,No,No
+C48,10u,Chinocera,HGC1206R7106K500NSPJ,C33546013,https://www.lcsc.com/product-detail/C33546013.html,,Capacitor_SMD:C_1206_3216Metric,1,1,1,3,No,No
+C49 C50,22u,Samsung Electro-Mechanics,CL31B226KPHNNNE,C87996,https://www.lcsc.com/product-detail/C87996.html,,Capacitor_SMD:C_1206_3216Metric,2,2,2,6,No,No
+C55 C84 C85 C86,220u,Ymin,V3MCC0771V221MVTM,C18208551,https://www.lcsc.com/product-detail/C18208551.html,,Capacitor_SMD:CP_Elec_6.3x7.7,4,4,4,12,No,No
+C58,220u,Panasonic Industry,EEE-FT1C221AL,C1881587,https://www.lcsc.com/product-detail/C1881587.html,,Capacitor_SMD:CP_Elec_6.3x5.8,1,1,1,3,No,No
+C77,4.7u,Samsung Electro-Mechanics,CL21B475KAFNNNE,C98195,https://www.lcsc.com/product-detail/C98195.html,,Capacitor_SMD:C_0805_2012Metric,1,1,1,3,No,No
+C79 C81,1u,Samsung Electro-Mechanics,CL10B105KA8NNNC,C29936,https://www.lcsc.com/product-detail/C29936.html,,Capacitor_SMD:C_0603_1608Metric,2,2,2,6,No,No
+D1 D2,PESD24VF1BLYL,Nexperia,PESD24VF1BLYL,C2443373,https://www.lcsc.com/product-detail/C2443373.html,,Diode_SMD:D_SOD-882,2,2,2,6,No,No
+D4,SS56,MDD,SS56,C65009,https://www.lcsc.com/product-detail/C65009.html,,Diode_SMD:D_SMA,1,1,1,3,No,No
+J1,TX,Hirose,U.FL-R-SMT-1(80),C88374,https://www.lcsc.com/product-detail/C88374.html,,Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical,1,1,1,3,No,No
+J2,RX,Hirose,U.FL-R-SMT-1(80),C88374,https://www.lcsc.com/product-detail/C88374.html,,Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical,1,1,1,3,No,No
+J3,LNA bias trim (optional),hanxia,HX PZ2.54-1x2P ZZ,C32713268,https://www.lcsc.com/product-detail/C32713268.html,,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,1,0,0,0,Yes,No
+J4,USB_C_Receptacle_USB2.0_16P,Korean Hroparts Elec,TYPE-C-31-M-12,C165948,https://www.lcsc.com/product-detail/C165948.html,,FMCW Footprints:USB_C_Receptacle_HRO_TYPE-C-31-M-12,1,1,1,3,No,No
+J5,SWD Programming Header,hanxia,HX PZ-127WV-2x5P,C42391510,https://www.lcsc.com/product-detail/C42391510.html,,Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical,1,1,1,3,No,No
+J6,5 V OUT,hanxia,HX PZ2.54-1x2P ZZ,C32713268,https://www.lcsc.com/product-detail/C32713268.html,,FMCW Footprints:5V Header,1,1,1,3,No,No
+J7,JST-GH,JST,SM10B-GHS-TB(LF)(SN),C2683602,https://www.lcsc.com/product-detail/C2683602.html,,Connector_JST:JST_GH_SM10B-GHS-TB_1x10-1MP_P1.25mm_Horizontal,1,1,1,3,No,No
+J8,7-24 V DC IN,hanxia,HX PZ2.54-1x2P ZZ,C32713268,https://www.lcsc.com/product-detail/C32713268.html,,FMCW Footprints:Power Header,1,1,1,3,No,No
+J9,XKTF-015-N,XKB Connection,XKTF-015-N,C381082,https://www.lcsc.com/product-detail/C381082.html,,FMCW Footprints:microSD_XKB_XKTF-015-N,1,1,1,3,No,No
+J10,Solder,JST,SM10B-GHS-TB(LF)(SN),C2683602,https://www.lcsc.com/product-detail/C2683602.html,,FMCW Footprints:Solder Header,1,1,1,3,No,No
+L1 L4,22n,Murata,LQW15AN22NG8ZD,C2044066,https://www.lcsc.com/product-detail/C2044066.html,,Inductor_SMD:L_0402_1005Metric,2,2,2,6,No,No
+L2,2.7n,Murata,LQG15HS2N7C02D,C2043511,https://www.lcsc.com/product-detail/C2043511.html,,Inductor_SMD:L_0402_1005Metric,1,1,1,3,No,No
+L3,5.6n,Murata,LQG15HS5N6S02D,C85670,https://www.lcsc.com/product-detail/C85670.html,,Inductor_SMD:L_0402_1005Metric,1,1,1,3,No,No
+L5,5.6n,Murata,LQG15HS5N6S02D,C85670,https://www.lcsc.com/product-detail/C85670.html,,Inductor_SMD:L_0402_1005Metric,1,0,0,0,Yes,No
+L6,3.3n,Murata,LQG15HS3N3S02D,C86064,https://www.lcsc.com/product-detail/C86064.html,,Inductor_SMD:L_0402_1005Metric,1,1,1,3,No,No
+L8,6.8u,Bourns,SRN6045TA-6R8M,C2041457,https://www.lcsc.com/product-detail/C2041457.html,,Inductor_SMD:L_Bourns_SRN6045TA,1,1,1,3,No,No
+L9,33u,Sumida,CDRH127/LDNP-330MC,C2452956,https://www.lcsc.com/product-detail/C2452956.html,,FMCW Footprints:L_Sumida_CDRH127-LD,1,1,1,3,No,No
+R1 R7 R11 R14 R15 R19 R23 R32 R41 R52 R53 R54 R55 R56 R57,10k,UNI-ROYAL,0402WGF1002TCE,C25744,https://www.lcsc.com/product-detail/C25744.html,,Resistor_SMD:R_0402_1005Metric,15,15,15,45,No,No
+R2 R3 R4 R12 R13 R21 R26 R27,1k,UNI-ROYAL,0402WGF1001TCE,C11702,https://www.lcsc.com/product-detail/C11702.html,,Resistor_SMD:R_0402_1005Metric,8,8,8,24,No,No
+R5,150,UNI-ROYAL,0402WGF1500TCE,C25082,https://www.lcsc.com/product-detail/C25082.html,,Resistor_SMD:R_0402_1005Metric,1,1,1,3,No,No
+R6 R22 R25 R28 R29,5.1k,UNI-ROYAL,0402WGF5101TCE,C25905,https://www.lcsc.com/product-detail/C25905.html,,Resistor_SMD:R_0402_1005Metric,5,5,5,15,No,No
+R8 R9 R10,470,UNI-ROYAL,0402WGF4700TCE,C25117,https://www.lcsc.com/product-detail/C25117.html,,Resistor_SMD:R_0402_1005Metric,3,3,3,9,No,No
+R16,49.9,UNI-ROYAL,TC0325D499JT5F,C2989143,https://www.lcsc.com/product-detail/C2989143.html,,Resistor_SMD:R_0603_1608Metric,1,1,1,3,No,No
+R17,100,UNI-ROYAL,PS02W8F1000TCE,C2784782,https://www.lcsc.com/product-detail/C2784782.html,,Resistor_SMD:R_0402_1005Metric,1,1,1,3,No,No
+R18,0,UNI-ROYAL,0402WGF0000TCE,C17168,https://www.lcsc.com/product-detail/C17168.html,,Resistor_SMD:R_0402_1005Metric,1,0,0,0,Yes,Yes
+R20 R24 R31,8k2,UNI-ROYAL,TC0350F8201T5F,C2989289,https://www.lcsc.com/product-detail/C2989289.html,,Resistor_SMD:R_0603_1608Metric,3,3,3,9,No,No
+R30,2k,UNI-ROYAL,0402WGF2001TCE,C4109,https://www.lcsc.com/product-detail/C4109.html,,Resistor_SMD:R_0402_1005Metric,1,1,1,3,No,No
+R35 R36 R37 R38 R39 R40 R42 R43,4.7k,UNI-ROYAL,CQ02WGF4701TCE,C2765614,https://www.lcsc.com/product-detail/C2765614.html,,Resistor_SMD:R_0402_1005Metric,8,8,8,24,No,No
+R58,196k,FOJAN,FRC0402F1963TS,C3013157,https://www.lcsc.com/product-detail/C3013157.html,,Resistor_SMD:R_0402_1005Metric,1,1,1,3,No,No
+R59,62k,FOJAN,FRC0402F6202TS,C2909375,https://www.lcsc.com/product-detail/C2909375.html,,Resistor_SMD:R_0402_1005Metric,1,1,1,3,No,No
+U1,BGAP2S20AE6327XTSA1,Infineon,BGAP2S20AE6327XTSA1,,,https://www.digikey.com/en/products/detail/infineon-technologies/BGAP2S20AE6327XTSA1/20841908,FMCW Footprints:Infineon_PG-TSNP-16-12,1,1,1,3,No,No
+U2,ARW621A,Archiwave,ARW621A,C49842520,https://www.lcsc.com/product-detail/C49842520.html,,FMCW Footprints:ARW621A_QFN-20-1EP_4x4mm_P0.5mm_EP2.2x2.2mm,1,1,1,3,No,No
+U3 U4 U6,GS8626-SR,Gainsil,GS8626-SR,C5179660,https://www.lcsc.com/product-detail/C5179660.html,,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,3,3,3,9,No,No
+U5,YSGM233008,Innotion,YSGM233008,C52043363,https://www.lcsc.com/product-detail/C52043363.html,,FMCW Footprints:VCO97S8,1,1,1,3,No,No
+U7 U9,FM8625H,FM,FM8625H,C2857391,https://www.lcsc.com/product-detail/C2857391.html,,FMCW Footprints:FM8625H_DFN-6_0.7x1.1mm_P0.4mm,2,2,2,6,No,No
+U8,PGA-102,Mini-Circuits,PGA-102+,C3193264,https://www.lcsc.com/product-detail/C3193264.html,,Package_TO_SOT_SMD:SOT-89-3,1,1,1,3,No,No
+U10,SKY67183-396LF,Skyworks,SKY67183-396LF,C1870735,https://www.lcsc.com/product-detail/C1870735.html,https://www.digikey.com/en/products/detail/skyworks-solutions-inc/SKY67183-396LF/12179912,FMCW Footprints:SKY67183-396LF,1,1,1,3,No,No
+U11 U14 U15,CAT5171TBI-50GT3,onsemi,CAT5171TBI-50GT3,C154777,https://www.lcsc.com/product-detail/C154777.html,,Package_TO_SOT_SMD:SOT-23-8,3,3,3,9,No,No
+U12,ADE-30+,Mini-Circuits,ADE-30+,C258836,https://www.lcsc.com/product-detail/C258836.html,https://www.digikey.com/en/products/detail/mini-circuits/ADE-30/13926997?s=N4IgTCBcDaIIYBMCmBaAzCAugXyA,FMCW Footprints:Mini-Circuits_CD542_LandPatternPL-052,1,1,1,3,No,No
+U13,USBLC6-2SC6,STMicroelectronics,USBLC6-2SC6,C7519,https://www.lcsc.com/product-detail/C7519.html,,Package_TO_SOT_SMD:SOT-23-6,1,1,1,3,No,No
+U16,STM32G474CBT6,STMicroelectronics,STM32G474CBT6,C730123,https://www.lcsc.com/product-detail/C730123.html,,Package_QFP:LQFP-48_7x7mm_P0.5mm,1,1,1,3,No,No
+U17,AP63200WU,Diodes Inc.,AP63200WU-7,C2071868,https://www.lcsc.com/product-detail/C2071868.html,,Package_TO_SOT_SMD:TSOT-23-6,1,1,1,3,No,No
+U18,AP2112K-2.5TRG1,Diodes Inc.,AP2112K-2.5TRG1,C176945,https://www.lcsc.com/product-detail/C176945.html,,Package_TO_SOT_SMD:SOT-23-5,1,1,1,3,No,No
+U19,LM2596S-5,Texas Instruments,LM2596S-5.0/NOPB,C116713,https://www.lcsc.com/product-detail/C116713.html,,Package_TO_SOT_SMD:TO-263-5_TabPin3,1,1,1,3,No,No
+U20,TCA9546APWR,Texas Instruments,TCA9546APWR,C201653,https://www.lcsc.com/product-detail/C201653.html,,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,1,1,1,3,No,No
+U22,APS6404L-3SQRx-SN,AP Memory,APS6404L-3SQR-SN,C5333729,https://www.lcsc.com/product-detail/C5333729.html,,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,1,1,1,3,No,No
+Y1,8MHz,HCI,XC32M4-8.000-F20NJDT,C2916927,https://www.lcsc.com/product-detail/C2916927.html,,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,1,1,1,3,No,No

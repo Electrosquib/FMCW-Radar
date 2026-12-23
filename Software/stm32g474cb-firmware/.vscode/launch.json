@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug (ST-Link / OpenOCD)",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/stm32g474cb-firmware.elf",
+      "device": "STM32G474CB",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32g4x.cfg"
+      ],
+      "svdFile": "${workspaceFolder}/STM32G474.svd",
+      "runToEntryPoint": "main",
+      "preLaunchTask": "Build (CMake)",
+      "showDevDebugOutput": "none"
+    },
+    {
+      "name": "Debug in simulator (Renode)",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "external",
+      "gdbTarget": "localhost:3333",
+      "gdbPath": "C:/Users/Levi Farinas/AppData/Local/Arm/bin/arm-none-eabi-gdb.exe",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/stm32g474cb-firmware.elf",
+      "device": "STM32G474CB",
+      "svdFile": "${workspaceFolder}/STM32G474.svd",
+      "runToEntryPoint": "main",
+      "preLaunchTask": "Simulator: start (Renode GUI)",
+      "showDevDebugOutput": "none"
+    }
+  ]
+}

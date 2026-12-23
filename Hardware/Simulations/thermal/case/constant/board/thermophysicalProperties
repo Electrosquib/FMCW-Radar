@@ -1,0 +1,36 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "constant/board";
+    object      thermophysicalProperties;
+}
+
+thermoType
+{
+    type            heSolidThermo;
+    mixture         pureMixture;
+    transport       constAnIso;
+    thermo          hConst;
+    equationOfState rhoConst;
+    specie          specie;
+    energy          sensibleEnthalpy;
+}
+coordinateSystem
+{
+    origin  (0 0 0);
+    rotation
+    {
+        type  axes;
+        e1    (1 0 0);
+        e2    (0 1 0);
+    }
+}
+mixture
+{
+    specie        { molWeight 50; }
+    transport     { kappa (13.0 13.0 0.27); }
+    thermodynamics { Hf 0; Cp 1000.0; }
+    equationOfState { rho 1900.0; }
+}

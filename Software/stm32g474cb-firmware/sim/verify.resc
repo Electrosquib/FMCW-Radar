@@ -1,0 +1,8 @@
+# Headless trace session: load the platform and firmware, log peripheral
+# accesses, but do NOT start. sim/verify.py appends `emulation RunFor ...`.
+mach create "stm32g474cb"
+machine LoadPlatformDescription @sim/stm32g474cb.repl
+sysbus LoadELF @build/stm32g474cb-firmware.elf
+
+sysbus LogPeripheralAccess gpioPortA
+sysbus LogPeripheralAccess rcc

@@ -17,3 +17,6 @@ fp-info-cache
 __pycache__/
 *.pyc
 .venv/
+
+# Firmware build output
+Software/stm32g474cb-firmware/build/

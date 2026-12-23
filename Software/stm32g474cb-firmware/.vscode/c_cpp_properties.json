@@ -1,0 +1,27 @@
+{
+  "configurations": [
+    {
+      "name": "STM32G474CB",
+      "compilerPath": "C:/Users/Levi Farinas/AppData/Local/Arm/bin/arm-none-eabi-gcc.exe",
+      "compilerArgs": ["-mcpu=cortex-m4", "-mthumb", "-mfpu=fpv4-sp-d16", "-mfloat-abi=hard"],
+      "intelliSenseMode": "gcc-arm",
+      "cStandard": "c11",
+      "includePath": [
+        "${workspaceFolder}/Core/Inc",
+        "${workspaceFolder}/../STM32CubeG4/Drivers/CMSIS/Include",
+        "${workspaceFolder}/../STM32CubeG4/Drivers/CMSIS/Device/ST/STM32G4xx/Include",
+        "${workspaceFolder}/../STM32CubeG4/Drivers/STM32G4xx_HAL_Driver/Inc",
+        "${workspaceFolder}/../STM32CubeG4/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy"
+      ],
+      "defines": ["USE_HAL_DRIVER", "STM32G474xx"],
+      "browse": {
+        "path": [
+          "${workspaceFolder}",
+          "${workspaceFolder}/../STM32CubeG4/Drivers"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      }
+    }
+  ],
+  "version": 4
+}
